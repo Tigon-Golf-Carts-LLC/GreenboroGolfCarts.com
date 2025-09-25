@@ -25,33 +25,33 @@ import FinancingPage from "@/pages/FinancingPage";
 
 // Raleigh area Pages
 
-// Raleigh area Location Pages
+// Wake County Location Pages
 import {
-  BayvillePage,
-  TomsRiverPage,
-  BeachwoodPage,
-  OceanGatePage,
-  PineBeachPage,
-  IslandHeightsPage,
-  SouthTomsRiverPage,
-  SeasideHeightsPage,
-  SeasideParkPage,
-  LanokaHarborPage,
-  BerkeleyShoresPage,
-  BarnegatPage,
-  LaceyTownshipPage,
-  ManchesterTownshipPage,
-  OceanTownshipPage,
-  LittleEggHarborPage,
-  TuckertonPage,
-  BarnegatLightPage,
-  BeachHavenPage,
-  SurfCityPage,
-  ShipBottomPage,
-  LongBeachTownshipPage,
-  StaffordTownshipPage,
-  BerkeleyTownshipPage
-} from "@/pages/locations/OceanCountyLocationPages";
+  RaleighPage,
+  DowntownRaleighPage,
+  EastRaleighPage,
+  MidtownRaleighPage,
+  NorthRaleighPage,
+  RDUBrierCreekPage,
+  SouthRaleighPage,
+  WestRaleighPage,
+  ApexPage,
+  CaryPage,
+  FuquayVarinaPage,
+  GarnerPage,
+  HollySpringsPage,
+  KnightdalePage,
+  MorrisvillePage,
+  RolesvillePage,
+  WakeForestPage,
+  WendellPage,
+  ZebulonPage,
+  AngierPage,
+  DurhamPage,
+  ClaytonPage,
+  SanfordPage,
+  MorrisvilleRTPPage
+} from "@/pages/locations/WakeCountyLocationPages";
 
 
 
@@ -122,10 +122,10 @@ export default function App() {
             <Route path="/privacy" component={PrivacyPolicyPage} />
             <Route path="/terms" component={TermsOfServicePage} />
             
-            {/* Raleigh area Pages */}
-            <Route path="/cary-golf-carts" component={TomsRiverPage} />
-            <Route path="/apex-golf-carts" component={SeasideHeightsPage} />
-            <Route path="/garner-golf-carts" component={BeachwoodPage} />
+            {/* Wake County Pages - Top Routes */}
+            <Route path="/cary-golf-carts" component={CaryPage} />
+            <Route path="/apex-golf-carts" component={ApexPage} />
+            <Route path="/garner-golf-carts" component={GarnerPage} />
 
             {/* Policy Pages */}
             <Route path="/policies/terms-conditions" component={TermsConditionsPage} />
@@ -140,31 +140,28 @@ export default function App() {
             <Route path="/policies/ethics-policy" component={EthicsPolicyPage} />
             <Route path="/policies/staffing-report" component={StaffingReportPage} />
 
-            {/* Raleigh area Municipality Pages - All locations */}
-            <Route path="/raleigh-golf-carts" component={BayvillePage} />
-            <Route path="/cary-golf-carts" component={TomsRiverPage} />
-            <Route path="/apex-golf-carts" component={BeachwoodPage} />
-            <Route path="/durham-golf-carts" component={OceanGatePage} />
-            <Route path="/garner-golf-carts" component={PineBeachPage} />
-            <Route path="/wake-forest-golf-carts" component={IslandHeightsPage} />
-            <Route path="/holly-springs-golf-carts" component={SouthTomsRiverPage} />
-            <Route path="/fuquay-varina-golf-carts" component={SeasideHeightsPage} />
-            <Route path="/morrisville-golf-carts" component={SeasideParkPage} />
-            <Route path="/knightdale-golf-carts" component={LanokaHarborPage} />
-            <Route path="/rolesville-golf-carts" component={BerkeleyShoresPage} />
-            <Route path="/wendell-golf-carts" component={BarnegatPage} />
-            <Route path="/zebulon-golf-carts" component={LaceyTownshipPage} />
-            <Route path="/clayton-golf-carts" component={ManchesterTownshipPage} />
-            <Route path="/angier-golf-carts" component={OceanTownshipPage} />
-            <Route path="/north-raleigh-golf-carts" component={LittleEggHarborPage} />
-            <Route path="/east-raleigh-golf-carts" component={TuckertonPage} />
-            <Route path="/south-raleigh-golf-carts" component={BarnegatLightPage} />
-            <Route path="/west-raleigh-golf-carts" component={BeachHavenPage} />
-            <Route path="/downtown-raleigh-golf-carts" component={SurfCityPage} />
-            <Route path="/midtown-raleigh-golf-carts" component={ShipBottomPage} />
-            <Route path="/rdu-brier-creek-golf-carts" component={LongBeachTownshipPage} />
-            <Route path="/morrisville-rtp-golf-carts" component={StaffordTownshipPage} />
-            <Route path="/sanford-golf-carts" component={BerkeleyTownshipPage} />
+            {/* Wake County Municipality Pages - All locations */}
+            <Route path="/raleigh-golf-carts" component={RaleighPage} />
+            <Route path="/durham-golf-carts" component={DurhamPage} />
+            <Route path="/wake-forest-golf-carts" component={WakeForestPage} />
+            <Route path="/holly-springs-golf-carts" component={HollySpringsPage} />
+            <Route path="/fuquay-varina-golf-carts" component={FuquayVarinaPage} />
+            <Route path="/morrisville-golf-carts" component={MorrisvillePage} />
+            <Route path="/knightdale-golf-carts" component={KnightdalePage} />
+            <Route path="/rolesville-golf-carts" component={RolesvillePage} />
+            <Route path="/wendell-golf-carts" component={WendellPage} />
+            <Route path="/zebulon-golf-carts" component={ZebulonPage} />
+            <Route path="/clayton-golf-carts" component={ClaytonPage} />
+            <Route path="/angier-golf-carts" component={AngierPage} />
+            <Route path="/north-raleigh-golf-carts" component={NorthRaleighPage} />
+            <Route path="/east-raleigh-golf-carts" component={EastRaleighPage} />
+            <Route path="/south-raleigh-golf-carts" component={SouthRaleighPage} />
+            <Route path="/west-raleigh-golf-carts" component={WestRaleighPage} />
+            <Route path="/downtown-raleigh-golf-carts" component={DowntownRaleighPage} />
+            <Route path="/midtown-raleigh-golf-carts" component={MidtownRaleighPage} />
+            <Route path="/rdu-brier-creek-golf-carts" component={RDUBrierCreekPage} />
+            <Route path="/morrisville-rtp-golf-carts" component={MorrisvilleRTPPage} />
+            <Route path="/sanford-golf-carts" component={SanfordPage} />
 
 
 
