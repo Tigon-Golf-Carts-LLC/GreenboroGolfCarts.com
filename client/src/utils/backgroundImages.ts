@@ -1,12 +1,12 @@
 // Raleigh Golf Carts - Professional Dealership Background Images  
 // 6 new professional Raleigh golf cart dealership images for dynamic backgrounds
 
-import image1 from "@assets/EVOLUTIOND5MAVERICK4PLUS_1751893115781_1753135231312.jpg";
-import image2 from "@assets/EVOLUTIOND5MAVERICK4_1751893115780_1753135231312.jpg";
-import image3 from "@assets/DENAGONEVCITY_1751893047472_1753135231313.jpg";
-import image4 from "@assets/DENAGONEVNOMAD_1751893047472_1753135231313.jpg";
-import image5 from "@assets/DENAGONEVROVERXL_1751893047473_1753135231313.jpg";
-import image6 from "@assets/DENAGONEVROVERXL6_1751893047473_1753135231313.jpg";
+import image1 from "@assets/Raleigh Golf Carts - North Carolina Golf cart Dealership - United States Golf Carts_1758815671910.jpeg";
+import image2 from "@assets/Raleigh Golf Carts - North Carolina Golf cart Dealership - United States Golf Carts 1_1758815671910.jpeg";
+import image3 from "@assets/Raleigh Golf Carts - North Carolina Golf cart Dealership - United States Golf Carts 2_1758815671909.jpeg";
+import image4 from "@assets/Raleigh Golf Carts - North Carolina Golf cart Dealership - United States Golf Carts 3_1758815671909.jpeg";
+import image5 from "@assets/Raleigh Golf Carts - North Carolina Golf cart Dealership - United States Golf Carts 4_1758815671908.jpeg";
+import image6 from "@assets/Raleigh Golf Carts - North Carolina Golf cart Dealership - United States Golf Carts 5_1758815671908.jpeg";
 
 export const backgroundImages = [
   image1,
@@ -19,20 +19,32 @@ export const backgroundImages = [
 
 // Page-specific background image assignments for consistency
 export const pageBackgrounds = {
-  home: image1,           // Raleigh Golf Carts main dealership for homepage
-  inventory: image2,      // Raleigh Golf Carts showroom display
-  rentals: image3,        // Raleigh Golf Carts service-focused view
-  services: image4,       // Raleigh Golf Carts professional service area
-  about: image5,          // Raleigh Golf Carts welcoming interior
-  contact: image6,        // Raleigh Golf Carts customer service area
-  showroom: image1,       // Raleigh Golf Carts premium showroom
-  denago: image4,         // Raleigh Golf Carts service area for Denago vehicles
-  evolution: image5,      // Raleigh Golf Carts interior for Evolution vehicles
-  vehicle: image3,        // Raleigh Golf Carts individual vehicle display
-  vehicleDetail: image2,  // Raleigh Golf Carts premium vehicle showcase
-  counties: image2,       // Raleigh Golf Carts for county pages
-  locations: image6,      // Raleigh Golf Carts for location pages
-  default: image1,        // Raleigh Golf Carts main dealership as fallback
+  home: image1,                    // Raleigh Golf Carts main dealership for homepage
+  inventory: image2,               // Raleigh Golf Carts showroom display
+  rentals: image3,                 // Raleigh Golf Carts service-focused view
+  services: image4,                // Raleigh Golf Carts professional service area
+  about: image5,                   // Raleigh Golf Carts welcoming interior
+  contact: image6,                 // Raleigh Golf Carts customer service area
+  showroom: image1,                // Raleigh Golf Carts premium showroom
+  denago: image2,                  // Raleigh Golf Carts for Denago vehicles
+  evolution: image3,               // Raleigh Golf Carts for Evolution vehicles
+  vehicle: image4,                 // Raleigh Golf Carts individual vehicle display
+  vehicleDetail: image5,           // Raleigh Golf Carts premium vehicle showcase
+  counties: image6,                // Raleigh Golf Carts for county pages
+  locations: image1,               // Raleigh Golf Carts for location pages
+  "thank-you": image2,            // Raleigh Golf Carts thank you page
+  "policy-corrections": image3,   // Raleigh Golf Carts policy pages
+  "policy-delivery": image4,      // Raleigh Golf Carts delivery policy
+  "policy-ethics": image5,        // Raleigh Golf Carts ethics policy
+  "policy-feedback": image6,      // Raleigh Golf Carts feedback policy
+  "policy-publishing": image1,    // Raleigh Golf Carts publishing policy
+  "policy-rental": image2,        // Raleigh Golf Carts rental policy
+  "policy-return": image3,        // Raleigh Golf Carts return policy
+  "policy-staffing": image4,      // Raleigh Golf Carts staffing policy
+  "policy-storage": image5,       // Raleigh Golf Carts storage policy
+  "policy-terms": image6,         // Raleigh Golf Carts terms policy
+  "policy-diversity": image1,     // Raleigh Golf Carts diversity policy
+  default: image1,                 // Raleigh Golf Carts main dealership as fallback
 };
 
 // Function to get background image for a specific page
