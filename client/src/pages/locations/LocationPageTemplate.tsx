@@ -48,7 +48,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
     <>
       <SEOHead 
         title={`${name} Golf Carts`}
-        description={`Get professional golf cart sales, rentals and service in ${name}, North Carolina with DENAGO and EVOLUTION electric vehicles from Raleigh area specialists. Call 919-803-4500.`}
+        description={`Get professional golf cart sales, rentals and service in ${name}, North Carolina with DENAGO and EVOLUTION electric vehicles from Raleigh area specialists. Call 919-824-1433.`}
         keywords={`${name} golf carts, ${slug} golf cart sales, Raleigh area golf cart rentals, DENAGO ${name}, EVOLUTION ${name}, North Carolina golf carts`}
         canonicalUrl={`https://raleighgolfcarts.com${municipality.url}`}
         heroBackgroundImage="/attached_assets/Raleigh Golf Carts - Golf Carts In Raleigh North Carolina 4_1756238390939.jpeg"
@@ -73,10 +73,10 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
               in {name}, North Carolina. Your trusted Raleigh area golf cart specialists.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:919-803-4500">
+              <a href="tel:919-824-1433">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call 919-803-4500
+                  Call 919-824-1433
                 </Button>
               </a>
               <Link href="/inventory">
@@ -96,8 +96,8 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                 Golf Cart Services in {name}
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Comprehensive golf cart solutions for residents and businesses in {name}, New Jersey. 
-                From sales to service, we're your local Bayville area golf cart experts.
+                Comprehensive golf cart solutions for residents and businesses in {name}, North Carolina. 
+                From sales to service, we're your local Wake County area golf cart experts.
               </p>
             </div>
 
@@ -146,7 +146,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                       <Phone className="w-5 h-5 text-theme-orange mr-3" />
                       <div>
                         <p className="font-semibold">Phone</p>
-                        <p className="text-gray-600">919-803-4500</p>
+                        <p className="text-gray-600">919-824-1433</p>
                       </div>
                     </div>
                     <div className="flex items-center">
@@ -167,7 +167,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                       <MapPin className="w-5 h-5 text-theme-orange mr-3" />
                       <div>
                         <p className="font-semibold">Service Area</p>
-                        <p className="text-gray-600">{name} & Bayville area</p>
+                        <p className="text-gray-600">{name} & Wake County area</p>
                       </div>
                     </div>
                   </div>
@@ -185,7 +185,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                 Find Us in {name}
               </h2>
               <p className="text-xl text-gray-600">
-                We serve {name} and all surrounding areas in Bayville, New Jersey
+                We serve {name} and all surrounding areas in Wake County, North Carolina
               </p>
             </div>
             
@@ -201,7 +201,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                         <MapPin className="w-5 h-5 text-theme-orange mr-3" />
                         <div>
                           <p className="font-semibold">Primary Service Location</p>
-                          <p className="text-gray-600">{name}, New Jersey</p>
+                          <p className="text-gray-600">{name}, North Carolina</p>
                         </div>
                       </div>
                       <div className="flex items-center">
@@ -215,7 +215,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                         <Star className="w-5 h-5 text-theme-orange mr-3" />
                         <div>
                           <p className="font-semibold">Coverage Area</p>
-                          <p className="text-gray-600">Bayville and surrounding areas</p>
+                          <p className="text-gray-600">Wake County and surrounding areas</p>
                         </div>
                       </div>
                     </div>
@@ -232,7 +232,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title={`Map of ${name}, New Jersey - Bayville Golf Carts Service Area`}
+                  title={`Map of ${name}, North Carolina - Raleigh Golf Carts Service Area`}
                 />
               </div>
             </div>
@@ -246,14 +246,14 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
               Ready to Get Started in {name}?
             </h2>
             <p className="text-xl mb-8">
-              Contact Bayville Golf Carts today for expert golf cart sales, rentals, and service 
-              throughout {name} and all of Bayville area.
+              Contact Raleigh Golf Carts today for expert golf cart sales, rentals, and service 
+              throughout {name} and all of Wake County area.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:919-803-4500">
+              <a href="tel:919-824-1433">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call Now: 919-803-4500
+                  Call Now: 919-824-1433
                 </Button>
               </a>
               <Link href="/contact">
