@@ -1,5 +1,5 @@
 import { Link } from "wouter";
-import { DELAWARE_MUNICIPALITIES_LIST } from "@/data/allDelawareMunicipalities";
+import { RALEIGH_AREA_LOCATIONS } from "@/data/raleighAreaLocations";
 
 export default function Footer() {
   return (
@@ -137,13 +137,13 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Towns Served - Lackawanna County */}
+        {/* Towns Served - Wake County */}
         <div className="border-t border-gray-200 pt-8 mb-8">
           <h3 className="text-lg font-semibold text-gray-900 mb-6 text-center">
             Raleigh area Locations We Serve
           </h3>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-center">
-            {DELAWARE_MUNICIPALITIES_LIST.map((municipality, index) => (
+            {RALEIGH_AREA_LOCATIONS.map((municipality, index) => (
               <Link 
                 key={`${municipality.slug}-${index}`}
                 href={municipality.url} 
