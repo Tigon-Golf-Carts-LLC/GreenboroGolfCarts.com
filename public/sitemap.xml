@@ -1,327 +1,445 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  
+
   <!-- Homepage - Maximum Priority -->
   <url>
-    <loc>https://bayvillegolfcarts.com/</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://bayvillegolfcarts.com/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png</image:loc>
-      <image:title>Bayville Golf Carts Logo</image:title>
-      <image:caption>New Jersey's premier electric golf cart dealership serving Ocean County</image:caption>
-      <image:geo_location>Bayville, New Jersey, USA</image:geo_location>
+      <image:loc>https://raleighgolfcarts.com/attached_assets/Raleigh Golf Carts - Golf Carts In Raleigh North Carolina 1_1756238390939.jpeg</image:loc>
+      <image:title>Raleigh Golf Carts - Premier Golf Cart Dealership</image:title>
+      <image:caption>North Carolina's premier electric golf cart dealership serving Wake County</image:caption>
+      <image:geo_location>Raleigh, North Carolina, USA</image:geo_location>
     </image:image>
   </url>
 
   <!-- Main Navigation Pages -->
   <url>
-    <loc>https://bayvillegolfcarts.com/inventory</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/inventory</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://bayvillegolfcarts.com/showroom</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/showroom</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://bayvillegolfcarts.com/services</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/services</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://bayvillegolfcarts.com/rentals</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/rentals</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://bayvillegolfcarts.com/contact</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/contact</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://bayvillegolfcarts.com/about</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/about</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
 
+  <!-- Brand Pages -->
+  <url>
+    <loc>https://raleighgolfcarts.com/denago</loc>
+    <lastmod>2025-01-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://raleighgolfcarts.com/attached_assets/DENAGONEVCITY_1751893047472_1753135231313.jpg</image:loc>
+      <image:title>DENAGO Electric Golf Carts</image:title>
+      <image:caption>Premium DENAGO electric golf cart models available in Raleigh</image:caption>
+      <image:geo_location>Raleigh, North Carolina</image:geo_location>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://raleighgolfcarts.com/evolution</loc>
+    <lastmod>2025-01-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://raleighgolfcarts.com/attached_assets/EVOLUTIOND5RANGER4PLUS_1751893115782_1753135350622.jpg</image:loc>
+      <image:title>EVOLUTION Golf Carts</image:title>
+      <image:caption>EVOLUTION electric golf cart collection in North Carolina</image:caption>
+      <image:geo_location>Raleigh, North Carolina</image:geo_location>
+    </image:image>
+  </url>
+
   <!-- DENAGO Vehicle Models -->
   <url>
-    <loc>https://bayvillegolfcarts.com/vehicles/denago-ev-city</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/vehicles/denago-ev-city</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://bayvillegolfcarts.com/attached_assets/denago-ev-city.jpg</image:loc>
+      <image:loc>https://raleighgolfcarts.com/attached_assets/DENAGONEVCITY_1751893047472_1753135231313.jpg</image:loc>
       <image:title>DENAGO EV City Golf Cart</image:title>
-      <image:caption>Premium electric golf cart for urban use</image:caption>
-      <image:geo_location>Bayville, New Jersey</image:geo_location>
+      <image:caption>Street-legal electric golf cart for urban transportation in Raleigh</image:caption>
+      <image:geo_location>Raleigh, North Carolina</image:geo_location>
     </image:image>
   </url>
 
   <url>
-    <loc>https://bayvillegolfcarts.com/vehicles/denago-ev-rover-xl</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/vehicles/denago-ev-nomad</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://bayvillegolfcarts.com/attached_assets/denago-ev-rover-xl.jpg</image:loc>
+      <image:loc>https://raleighgolfcarts.com/attached_assets/DENAGONEVNOMAD_1751893047472_1753135231313.jpg</image:loc>
+      <image:title>DENAGO EV Nomad Golf Cart</image:title>
+      <image:caption>Versatile electric golf cart for multiple terrain types</image:caption>
+      <image:geo_location>Raleigh, North Carolina</image:geo_location>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://raleighgolfcarts.com/vehicles/denago-ev-nomad-xl</loc>
+    <lastmod>2025-01-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://raleighgolfcarts.com/attached_assets/DENAGONEVNOMADXL_1751893047472_1753135231313.jpg</image:loc>
+      <image:title>DENAGO EV Nomad XL Golf Cart</image:title>
+      <image:caption>Extended family electric golf cart with enhanced seating</image:caption>
+      <image:geo_location>Raleigh, North Carolina</image:geo_location>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://raleighgolfcarts.com/vehicles/denago-ev-rover-xl</loc>
+    <lastmod>2025-01-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://raleighgolfcarts.com/attached_assets/DENAGONEVROVERXL_1751893047473_1753135231313.jpg</image:loc>
       <image:title>DENAGO EV Rover XL Golf Cart</image:title>
-      <image:caption>Extended range electric golf cart</image:caption>
-      <image:geo_location>Bayville, New Jersey</image:geo_location>
+      <image:caption>Rugged electric golf cart for outdoor adventures</image:caption>
+      <image:geo_location>Raleigh, North Carolina</image:geo_location>
     </image:image>
   </url>
 
-  <!-- Evolution Vehicle Models -->
   <url>
-    <loc>https://bayvillegolfcarts.com/vehicles/evolution-d5-ranger-22-plus</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/vehicles/denago-ev-rover-xl6</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://bayvillegolfcarts.com/attached_assets/evolution-d5-ranger-22-plus.jpg</image:loc>
-      <image:title>Evolution D5 Ranger 22+ Golf Cart</image:title>
-      <image:caption>High-performance 6-passenger golf cart</image:caption>
-      <image:geo_location>Bayville, New Jersey</image:geo_location>
+      <image:loc>https://raleighgolfcarts.com/attached_assets/DENAGONEVROVERXL6_1751893047473_1753135231313.jpg</image:loc>
+      <image:title>DENAGO EV Rover XL6 Golf Cart</image:title>
+      <image:caption>6-passenger electric golf cart for large groups</image:caption>
+      <image:geo_location>Raleigh, North Carolina</image:geo_location>
     </image:image>
   </url>
 
   <url>
-    <loc>https://bayvillegolfcarts.com/vehicles/evolution-d5-ranger-6-plus</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/vehicles/denago-ev-rover-xxl</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://bayvillegolfcarts.com/attached_assets/evolution-d5-ranger-6-plus.jpg</image:loc>
-      <image:title>Evolution D5 Ranger 6+ Golf Cart</image:title>
-      <image:caption>6-passenger premium electric golf cart</image:caption>
-      <image:geo_location>Bayville, New Jersey</image:geo_location>
+      <image:loc>https://raleighgolfcarts.com/attached_assets/DENAGONEVROVERXXL_1751893047473_1753135231313.jpg</image:loc>
+      <image:title>DENAGO EV Rover XXL Golf Cart</image:title>
+      <image:caption>Maximum capacity family electric golf cart</image:caption>
+      <image:geo_location>Raleigh, North Carolina</image:geo_location>
     </image:image>
   </url>
 
+  <!-- EVOLUTION Vehicle Models -->
   <url>
-    <loc>https://bayvillegolfcarts.com/vehicles/evolution-forester-4-plus</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/vehicles/evolution-classic-4-plus</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://bayvillegolfcarts.com/attached_assets/evolution-forester-4-plus.jpg</image:loc>
-      <image:title>Evolution Forester 4+ Golf Cart</image:title>
-      <image:caption>4-passenger utility golf cart</image:caption>
-      <image:geo_location>Bayville, New Jersey</image:geo_location>
+      <image:loc>https://raleighgolfcarts.com/attached_assets/EVOLUTIONCLASSIC4PLUS_1751893115779_1753135231314.jpg</image:loc>
+      <image:title>EVOLUTION Classic 4 Plus Golf Cart</image:title>
+      <image:caption>Premium 4-passenger electric golf cart</image:caption>
+      <image:geo_location>Raleigh, North Carolina</image:geo_location>
     </image:image>
   </url>
 
   <url>
-    <loc>https://bayvillegolfcarts.com/vehicles/evolution-d6-max-gt4</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/vehicles/evolution-carrier-6-plus</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://bayvillegolfcarts.com/attached_assets/evolution-d6-max-gt4.jpg</image:loc>
-      <image:title>Evolution D6 MAX GT4 Golf Cart</image:title>
-      <image:caption>Maximum performance 4-passenger golf cart</image:caption>
-      <image:geo_location>Bayville, New Jersey</image:geo_location>
+      <image:loc>https://raleighgolfcarts.com/attached_assets/EVOLUTIONCARRIER6PLUS_1751893115778_1753135231314.jpg</image:loc>
+      <image:title>EVOLUTION Carrier 6 Plus Golf Cart</image:title>
+      <image:caption>6-passenger utility electric golf cart</image:caption>
+      <image:geo_location>Raleigh, North Carolina</image:geo_location>
     </image:image>
   </url>
 
-  <!-- Ocean County Location Pages -->
   <url>
-    <loc>https://bayvillegolfcarts.com/locations/bayville-nj</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/vehicles/evolution-d5-maverick-4-plus</loc>
+    <lastmod>2025-01-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://raleighgolfcarts.com/attached_assets/EVOLUTIOND5MAVERICK4PLUS_1751893115781_1753135231312.jpg</image:loc>
+      <image:title>EVOLUTION D5 Maverick 4 Plus Golf Cart</image:title>
+      <image:caption>Premium 4-passenger performance electric golf cart</image:caption>
+      <image:geo_location>Raleigh, North Carolina</image:geo_location>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://raleighgolfcarts.com/vehicles/evolution-d5-ranger-4-plus</loc>
+    <lastmod>2025-01-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://raleighgolfcarts.com/attached_assets/EVOLUTIOND5RANGER4PLUS_1751893115782_1753135350622.jpg</image:loc>
+      <image:title>EVOLUTION D5 Ranger 4 Plus Golf Cart</image:title>
+      <image:caption>Premium 4-passenger utility electric golf cart</image:caption>
+      <image:geo_location>Raleigh, North Carolina</image:geo_location>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://raleighgolfcarts.com/vehicles/evolution-d5-ranger-6</loc>
+    <lastmod>2025-01-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://raleighgolfcarts.com/attached_assets/EVOLUTIOND5RANGER6_1751893159004_1753135350623.jpg</image:loc>
+      <image:title>EVOLUTION D5 Ranger 6 Golf Cart</image:title>
+      <image:caption>6-passenger utility electric golf cart</image:caption>
+      <image:geo_location>Raleigh, North Carolina</image:geo_location>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://raleighgolfcarts.com/vehicles/evolution-d6-max-xt4</loc>
+    <lastmod>2025-01-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://raleighgolfcarts.com/attached_assets/EVOLUTIOND6MAXXT4_1751893159005_1753135437836.jpg</image:loc>
+      <image:title>EVOLUTION D6 MAX XT4 Golf Cart</image:title>
+      <image:caption>Maximum performance 4-passenger electric golf cart</image:caption>
+      <image:geo_location>Raleigh, North Carolina</image:geo_location>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://raleighgolfcarts.com/vehicles/evolution-forester-4-plus</loc>
+    <lastmod>2025-01-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://raleighgolfcarts.com/attached_assets/EVOLUTIONFORESTER4PLUS_1751893159005_1753135437836.jpg</image:loc>
+      <image:title>EVOLUTION Forester 4 Plus Golf Cart</image:title>
+      <image:caption>4-passenger off-road electric golf cart</image:caption>
+      <image:geo_location>Raleigh, North Carolina</image:geo_location>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://raleighgolfcarts.com/vehicles/evolution-turfman-1000</loc>
+    <lastmod>2025-01-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://raleighgolfcarts.com/attached_assets/EVOLUTIONTURFMAN1000_1751893159006_1753135437836.jpg</image:loc>
+      <image:title>EVOLUTION Turfman 1000 Golf Cart</image:title>
+      <image:caption>Commercial turf maintenance electric golf cart</image:caption>
+      <image:geo_location>Raleigh, North Carolina</image:geo_location>
+    </image:image>
+  </url>
+
+  <!-- Wake County Location Pages -->
+  <url>
+    <loc>https://raleighgolfcarts.com/locations/raleigh-nc</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://bayvillegolfcarts.com/locations/toms-river-nj</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/locations/cary-nc</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://bayvillegolfcarts.com/locations/seaside-heights-nj</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/locations/apex-nc</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://bayvillegolfcarts.com/locations/brick-nj</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/locations/durham-nc</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://bayvillegolfcarts.com/locations/lacey-nj</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/locations/wake-forest-nc</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://bayvillegolfcarts.com/locations/jackson-nj</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/locations/holly-springs-nc</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://bayvillegolfcarts.com/locations/berkeley-nj</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/locations/fuquay-varina-nc</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://bayvillegolfcarts.com/locations/beachwood-nj</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/locations/garner-nc</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://bayvillegolfcarts.com/locations/ocean-gate-nj</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/locations/knightdale-nc</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://bayvillegolfcarts.com/locations/point-pleasant-nj</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/locations/morrisville-nc</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://bayvillegolfcarts.com/locations/barnegat-nj</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/locations/rolesville-nc</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://bayvillegolfcarts.com/locations/forked-river-nj</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/locations/wendell-nc</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://bayvillegolfcarts.com/locations/island-heights-nj</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/locations/zebulon-nc</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://bayvillegolfcarts.com/locations/lavallette-nj</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/locations/angier-nc</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://bayvillegolfcarts.com/locations/mantoloking-nj</loc>
-    <lastmod>2025-01-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://bayvillegolfcarts.com/locations/pine-beach-nj</loc>
-    <lastmod>2025-01-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://bayvillegolfcarts.com/locations/seaside-park-nj</loc>
-    <lastmod>2025-01-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://bayvillegolfcarts.com/locations/south-toms-river-nj</loc>
-    <lastmod>2025-01-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://bayvillegolfcarts.com/locations/dover-nj</loc>
-    <lastmod>2025-01-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://bayvillegolfcarts.com/locations/manchester-nj</loc>
-    <lastmod>2025-01-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://bayvillegolfcarts.com/locations/little-egg-harbor-nj</loc>
-    <lastmod>2025-01-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://bayvillegolfcarts.com/locations/eagleswood-nj</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/locations/clayton-nc</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- Rental Service Pages -->
   <url>
-    <loc>https://bayvillegolfcarts.com/rentals/beach-golf-cart-rentals</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/rentals/event-golf-cart-rentals</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://bayvillegolfcarts.com/rentals/vacation-golf-cart-rentals</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/rentals/vacation-golf-cart-rentals</loc>
+    <lastmod>2025-01-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://raleighgolfcarts.com/rentals/corporate-golf-cart-rentals</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <!-- Legal and Policy Pages -->
   <url>
-    <loc>https://bayvillegolfcarts.com/terms-of-service</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/terms-of-service</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
 
   <url>
-    <loc>https://bayvillegolfcarts.com/privacy-policy</loc>
-    <lastmod>2025-01-27</lastmod>
+    <loc>https://raleighgolfcarts.com/privacy-policy</loc>
+    <lastmod>2025-01-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://raleighgolfcarts.com/rental-policy</loc>
+    <lastmod>2025-01-26</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://raleighgolfcarts.com/delivery-policy</loc>
+    <lastmod>2025-01-26</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://raleighgolfcarts.com/return-policy</loc>
+    <lastmod>2025-01-26</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <!-- Utility Page -->
+  <url>
+    <loc>https://raleighgolfcarts.com/thank-you</loc>
+    <lastmod>2025-01-26</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
   </url>
 
 </urlset>
