@@ -240,9 +240,9 @@ export default function EthicsPolicyPage() {
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Contact Ethics Department</h2>
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Ethics and Compliance</strong></p>
-                <p className="mb-2">Lackawanna County Golf Carts</p>
-                <p className="mb-2">Email: info@lackawannagolfcarts.com (Confidential Ethics Reports)</p>
-                <p className="mb-2">Phone: 609-929-0998</p>
+                <p className="mb-2">Raleigh Golf Carts</p>
+                <p className="mb-2">Email: info@raleighgolfcarts.com (Confidential Ethics Reports)</p>
+                <p className="mb-2">Phone: 919-824-1433</p>
                 <p className="mb-2">Serving Lackawanna County, Pennsylvania</p>
                 <p className="mb-2">Website: lackawannagolfcarts.com</p>
                 <p>Confidential and anonymous reporting available</p>

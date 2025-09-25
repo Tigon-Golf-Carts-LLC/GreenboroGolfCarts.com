@@ -1,5 +1,5 @@
 # Ads.txt - Authorized Digital Sellers
-# Lackawanna County Golf Carts - Advertising Authorization
+# Raleigh Golf Carts - Advertising Authorization
 
 ## AUTHORIZED DIGITAL SELLER INFORMATION
 # This file declares authorized digital advertising sellers

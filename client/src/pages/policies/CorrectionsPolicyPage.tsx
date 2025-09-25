@@ -201,9 +201,9 @@ export default function CorrectionsPolicyPage() {
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Contact Corrections Department</h2>
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Corrections and Content Accuracy Team</strong></p>
-                <p className="mb-2">Lackawanna County Golf Carts</p>
-                <p className="mb-2">Email: info@lackawannagolfcarts.com (Subject: Correction Request)</p>
-                <p className="mb-2">Phone: 609-929-0998</p>
+                <p className="mb-2">Raleigh Golf Carts</p>
+                <p className="mb-2">Email: info@raleighgolfcarts.com (Subject: Correction Request)</p>
+                <p className="mb-2">Phone: 919-824-1433</p>
                 <p className="mb-2">Serving Lackawanna County, Pennsylvania</p>
                 <p className="mb-2">Website: lackawannagolfcarts.com</p>
                 <p>Thank you for helping us maintain accuracy!</p>

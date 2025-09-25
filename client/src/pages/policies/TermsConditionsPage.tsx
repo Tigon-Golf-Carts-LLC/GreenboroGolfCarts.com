@@ -87,7 +87,7 @@ export default function TermsConditionsPage() {
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Limitation of Liability</h2>
               <p className="mb-6">
-                To the maximum extent permitted by Pennsylvania law, Lackawanna County Golf Carts shall not be 
+                To the maximum extent permitted by Pennsylvania law, Raleigh Golf Carts shall not be 
                 liable for any indirect, incidental, special, or consequential damages. Our total liability 
                 shall not exceed the amount paid for the specific product or service in question.
               </p>
@@ -100,10 +100,10 @@ export default function TermsConditionsPage() {
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Contact Information</h2>
               <div className="bg-gray-50 p-6 rounded-lg">
-                <p className="mb-2"><strong>Lackawanna County Golf Carts</strong></p>
-                <p className="mb-2">Email: info@lackawannagolfcarts.com</p>
-                <p className="mb-2">Phone: 609-929-0998</p>
-                <p className="mb-2">Serving Lackawanna County, Pennsylvania</p>
+                <p className="mb-2"><strong>Raleigh Golf Carts</strong></p>
+                <p className="mb-2">Email: info@raleighgolfcarts.com</p>
+                <p className="mb-2">Phone: 919-824-1433</p>
+                <p className="mb-2">Serving Wake County, North Carolina</p>
                 <p>Website: lackawannagolfcarts.com</p>
               </div>
             </div>

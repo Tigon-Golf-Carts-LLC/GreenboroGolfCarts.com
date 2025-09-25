@@ -229,7 +229,7 @@ export default function StaffingReportPage() {
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Contact Human Resources</h2>
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Human Resources Department</strong></p>
-                <p className="mb-2">Lackawanna County Golf Carts</p>
+                <p className="mb-2">Raleigh Golf Carts</p>
                 <p className="mb-2">Email: info@lackawannagolfcarts.com</p>
                 <p className="mb-2">Phone: 609-929-0998</p>
                 <p className="mb-2">Serving Lackawanna County, Pennsylvania</p>

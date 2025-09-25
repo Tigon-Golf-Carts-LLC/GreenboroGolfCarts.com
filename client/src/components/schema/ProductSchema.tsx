@@ -57,7 +57,7 @@ export default function ProductSchema({
       "description": description,
       "image": {
         "@type": "ImageObject",
-        "url": `https://lackawannagolfcarts.com/attached_assets/${image}`,
+        "url": `https://raleighgolfcarts.com/attached_assets/${image}`,
         "width": 800,
         "height": 600
       },
@@ -79,13 +79,13 @@ export default function ProductSchema({
         ...(priceValidUntil && { "priceValidUntil": priceValidUntil }),
         "seller": {
           "@type": "Organization",
-          "name": "Lackawanna County Golf Carts",
-          "telephone": "609-929-0998",
-          "email": "info@lackawannagolfcarts.com",
+          "name": "Raleigh Golf Carts",
+          "telephone": "919-824-1433",
+          "email": "info@raleighgolfcarts.com",
           "address": {
             "@type": "PostalAddress",
-            "addressLocality": "Lackawanna County",
-            "addressRegion": "PA",
+            "addressLocality": "Raleigh",
+            "addressRegion": "NC",
             "addressCountry": "US"
           }
         },

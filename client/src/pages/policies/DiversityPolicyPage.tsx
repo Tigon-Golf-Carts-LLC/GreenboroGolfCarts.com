@@ -211,7 +211,7 @@ export default function DiversityPolicyPage() {
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Leadership Commitment</h2>
               <p className="mb-6">
                 Our leadership team is personally committed to advancing diversity, equity, and 
-                inclusion throughout Lackawanna County Golf Carts. This commitment is demonstrated 
+                inclusion throughout Raleigh Golf Carts. This commitment is demonstrated 
                 through resource allocation, policy development, and personal accountability 
                 for creating an inclusive workplace culture.
               </p>
@@ -219,9 +219,9 @@ export default function DiversityPolicyPage() {
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Contact Information</h2>
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Human Resources Department</strong></p>
-                <p className="mb-2">Lackawanna County Golf Carts</p>
-                <p className="mb-2">Email: info@lackawannagolfcarts.com</p>
-                <p className="mb-2">Phone: 609-929-0998</p>
+                <p className="mb-2">Raleigh Golf Carts</p>
+                <p className="mb-2">Email: info@raleighgolfcarts.com</p>
+                <p className="mb-2">Phone: 919-824-1433</p>
                 <p className="mb-2">Serving Lackawanna County, Pennsylvania</p>
                 <p className="mb-2">Website: lackawannagolfcarts.com</p>
                 <p>Confidential reporting and support available</p>

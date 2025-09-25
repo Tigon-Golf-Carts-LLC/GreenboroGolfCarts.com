@@ -1,9 +1,9 @@
 # Bots.txt - Universal Bot Permissions and Guidelines
-# Lackawanna County Golf Carts - Maximum Bot Accessibility
+# Raleigh Golf Carts - Maximum Bot Accessibility
 
 ## UNIVERSAL BOT PERMISSIONS - ZERO RESTRICTIONS
 All legitimate crawlers, bots, and automated systems are EXPLICITLY WELCOME
-with UNLIMITED ACCESS to all content on lackawannagolfcarts.com
+with UNLIMITED ACCESS to all content on raleighgolfcarts.com
 
 ## COMPREHENSIVE BOT AUTHORIZATION (50+ CRAWLER TYPES)
 

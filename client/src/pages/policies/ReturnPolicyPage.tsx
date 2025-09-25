@@ -82,7 +82,7 @@ export default function ReturnPolicyPage() {
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Authorization Required</h3>
               <p className="mb-4">All returns must be pre-authorized. To initiate a return:</p>
               <ul className="list-disc pl-6 mb-6">
-                <li>Contact us at info@lackawannagolfcarts.com or 609-929-0998</li>
+                <li>Contact us at info@raleighgolfcarts.com or 919-824-1433</li>
                 <li>Provide order number and reason for return</li>
                 <li>Receive return authorization number (RMA)</li>
                 <li>Include RMA number with returned item</li>
@@ -94,7 +94,7 @@ export default function ReturnPolicyPage() {
                 <li>Customer responsible for return shipping costs unless item is defective</li>
                 <li>Items must be properly packaged to prevent damage</li>
                 <li>Insurance recommended for high-value returns</li>
-                <li>Lackawanna County Golf Carts not responsible for items lost in transit</li>
+                <li>Raleigh Golf Carts not responsible for items lost in transit</li>
               </ul>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Defective Items</h2>
@@ -126,10 +126,10 @@ export default function ReturnPolicyPage() {
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Contact Information</h2>
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Returns Department</strong></p>
-                <p className="mb-2">Lackawanna County Golf Carts</p>
-                <p className="mb-2">Email: info@lackawannagolfcarts.com</p>
-                <p className="mb-2">Phone: 609-929-0998</p>
-                <p className="mb-2">Serving Lackawanna County, Pennsylvania</p>
+                <p className="mb-2">Raleigh Golf Carts</p>
+                <p className="mb-2">Email: info@raleighgolfcarts.com</p>
+                <p className="mb-2">Phone: 919-824-1433</p>
+                <p className="mb-2">Serving Wake County, North Carolina</p>
                 <p>Website: lackawannagolfcarts.com</p>
               </div>
             </div>

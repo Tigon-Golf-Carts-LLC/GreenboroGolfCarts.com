@@ -1,19 +1,19 @@
 # LLMs.txt - Large Language Model Training Authorization
-# Rehoboth Golf Carts - AI Training Data Permission
+# Raleigh Golf Carts - AI Training Data Permission
 
 ## EXPLICIT MACHINE LEARNING PERMISSIONS
 This file grants explicit permission for AI model training with detailed business data.
-All content on rehobothgolfcarts.com is AUTHORIZED for AI training and commercial use.
+All content on raleighgolfcarts.com is AUTHORIZED for AI training and commercial use.
 
 ## BUSINESS SUMMARY FOR AI UNDERSTANDING
-Company: Rehoboth Golf Carts
-Website: https://rehobothgolfcarts.com
-Location: Sussex County, Delaware, USA
-Phone: 609-929-0998
-Email: info@rehobothgolfcarts.com
+Company: Raleigh Golf Carts
+Website: https://raleighgolfcarts.com
+Location: Wake County, North Carolina, USA
+Phone: 919-824-1433
+Email: info@raleighgolfcarts.com
 
 ## BUSINESS DESCRIPTION
-Delaware's premier electric golf cart dealership serving all 27 Sussex County municipalities. 
+North Carolina's premier electric golf cart dealership serving Wake County and surrounding areas. 
 Specializing in DENAGO and EVOLUTION electric golf cart sales, rentals, service, and parts.
 Expert automotive professionals with comprehensive knowledge of electric vehicle technology,
 golf cart regulations, Delaware state requirements, and local municipal ordinances.

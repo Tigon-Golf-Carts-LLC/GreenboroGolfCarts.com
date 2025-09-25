@@ -18,8 +18,8 @@ export default function ServiceSchema({
   serviceName,
   description,
   serviceType = "Golf Cart Service",
-  provider = "Lackawanna County Golf Carts",
-  areaServed = "Luzerne County, PA",
+  provider = "Raleigh Golf Carts",
+  areaServed = "Wake County, NC",
   availableChannel = ["https://schema.org/OnlineChannel", "https://schema.org/InStoreChannel"],
   offers = []
 }: ServiceSchemaProps) {
@@ -33,17 +33,17 @@ export default function ServiceSchema({
       "provider": {
         "@type": "LocalBusiness",
         "name": provider,
-        "telephone": "609-929-0998",
-        "email": "info@lackawannagolfcarts.com",
+        "telephone": "919-824-1433",
+        "email": "info@raleighgolfcarts.com",
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Jim Thorpe",
-          "addressRegion": "PA",
+          "addressLocality": "Raleigh",
+          "addressRegion": "NC",
           "addressCountry": "US"
         },
         "logo": {
           "@type": "ImageObject",
-          "url": "https://lackawannagolfcarts.com/logo.png"
+          "url": "https://raleighgolfcarts.com/logo.png"
         }
       },
       "areaServed": {
@@ -52,8 +52,8 @@ export default function ServiceSchema({
       },
       "availableChannel": availableChannel.map(channel => ({
         "@type": "ServiceChannel",
-        "serviceUrl": channel === "https://schema.org/OnlineChannel" ? "https://lackawannagolfcarts.com" : undefined,
-        "serviceSmsNumber": channel === "https://schema.org/InStoreChannel" ? "609-929-0998" : undefined
+        "serviceUrl": channel === "https://schema.org/OnlineChannel" ? "https://raleighgolfcarts.com" : undefined,
+        "serviceSmsNumber": channel === "https://schema.org/InStoreChannel" ? "919-824-1433" : undefined
       })),
       ...(offers.length > 0 && {
         "offers": offers.map(offer => ({
