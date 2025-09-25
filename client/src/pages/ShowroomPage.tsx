@@ -9,28 +9,28 @@ import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 export default function ShowroomPage() {
   const locations = [
     {
-      name: "Bayville Golf Carts",
-      address: "Bayville, NJ 08721",
-      phone: "1-844-844-6638",
-      coordinates: "39.9127,-74.1627",
-      googleMapsUrl: "https://www.google.com/maps/search/Bayville+Golf+Carts+NJ",
+      name: "Raleigh Golf Carts",
+      address: "Raleigh, NC 27601",
+      phone: "919-824-1433",
+      coordinates: "35.7796,-78.6382",
+      googleMapsUrl: "https://www.google.com/maps/search/Raleigh+Golf+Carts+NC",
       facebookUrl: "#",
       youtubeUrl: "#",
-      websiteUrl: "https://bayvillegolfcarts.com",
+      websiteUrl: "https://raleighgolfcarts.com",
       reviewUrl: "#",
-      city: "Bayville",
+      city: "Raleigh",
       type: "physical"
     },
     {
-      name: "Bayville Golf Carts Service Center",
-      address: "Ocean County, NJ",
-      phone: "1-844-844-6638",
-      coordinates: "39.9127,-74.1627",
-      googleMapsUrl: "https://www.google.com/maps/search/Ocean+County+Golf+Cart+Service+NJ",
+      name: "Raleigh Golf Carts Service Center",
+      address: "Wake County, NC",
+      phone: "919-824-1433",
+      coordinates: "35.7796,-78.6382",
+      googleMapsUrl: "https://www.google.com/maps/search/Wake+County+Golf+Cart+Service+NC",
       youtubeUrl: "#",
-      websiteUrl: "https://bayvillegolfcarts.com/services",
+      websiteUrl: "https://raleighgolfcarts.com/services",
       reviewUrl: "#",
-      city: "Ocean County",
+      city: "Wake County",
       type: "service"
     }
   ];
@@ -38,11 +38,11 @@ export default function ShowroomPage() {
   return (
     <>
       <SEOHead 
-        title="Bayville Golf Carts New Jersey Showroom"
-        description="Visit Bayville Golf Carts, New Jersey's premier golf cart showroom with complete DENAGO and EVOLUTION lineup serving all Bayville area municipalities. Call 1-844-844-6638."
-        keywords="Bayville golf carts showroom, golf cart dealership New Jersey, DENAGO EVOLUTION Bayville, New Jersey golf cart sales, Bayville NJ"
-        canonicalUrl="https://bayvillegolfcarts.com/showroom"
-        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 1_1756238390938.jpeg"
+        title="Raleigh Golf Carts North Carolina Showroom"
+        description="Visit Raleigh Golf Carts, North Carolina's premier golf cart showroom with complete DENAGO and EVOLUTION lineup serving all Raleigh area municipalities. Call 919-824-1433."
+        keywords="Raleigh golf carts showroom, golf cart dealership North Carolina, DENAGO EVOLUTION Raleigh, North Carolina golf cart sales, Raleigh NC"
+        canonicalUrl="https://raleighgolfcarts.com/showroom"
+        heroBackgroundImage="/attached_assets/Raleigh Golf Carts - Golf Carts In Raleigh North Carolina 1_1756238390938.jpeg"
         ogType="website"
       />
       <div className="min-h-screen bg-gray-50">
@@ -50,11 +50,11 @@ export default function ShowroomPage() {
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("showroom")}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">
-            Bayville Golf Carts New Jersey Showroom
+            Raleigh Golf Carts North Carolina Showroom
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Visit our premier New Jersey showroom featuring the complete lineup of DENAGO and EVOLUTION electric vehicles. 
-            Serving all Bayville area municipalities from Bayville to Seaside Heights.
+            Visit our premier North Carolina showroom featuring the complete lineup of DENAGO and EVOLUTION electric vehicles. 
+            Serving all Raleigh area municipalities from Raleigh to Seaside Heights.
           </p>
           <div className="flex justify-center">
             <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
@@ -70,7 +70,7 @@ export default function ShowroomPage() {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4 text-theme-primary">Our Locations</h2>
-            <p className="text-xl text-gray-600">Serving all of Bayville area with expert golf cart sales and service</p>
+            <p className="text-xl text-gray-600">Serving all of Raleigh area with expert golf cart sales and service</p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-8">

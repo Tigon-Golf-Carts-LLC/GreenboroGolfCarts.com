@@ -139,10 +139,10 @@ export default function DenagoPage() {
     <>
       <SEOHead 
         title="DENAGO Electric Golf Carts"
-        description="Discover DENAGO electric golf carts in Bayville, New Jersey with premium EV CITY, EV NOMAD, and EV ROVER series featuring advanced all-wheel drive technology. Call 1-844-844-6638."
-        keywords="DENAGO golf carts Bayville NJ, electric golf carts New Jersey, DENAGO EV CITY, DENAGO EV NOMAD, DENAGO EV ROVER, off-road golf carts"
-        canonicalUrl="https://bayvillegolfcarts.com/denago"
-        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 4_1756238390939.jpeg"
+        description="Discover DENAGO electric golf carts in Raleigh, North Carolina with premium EV CITY, EV NOMAD, and EV ROVER series featuring advanced all-wheel drive technology. Call 919-824-1433."
+        keywords="DENAGO golf carts Raleigh NJ, electric golf carts North Carolina, DENAGO EV CITY, DENAGO EV NOMAD, DENAGO EV ROVER, off-road golf carts"
+        canonicalUrl="https://raleighgolfcarts.com/denago"
+        heroBackgroundImage="/attached_assets/Raleigh Golf Carts - Golf Carts In Raleigh North Carolina 4_1756238390939.jpeg"
         ogType="product.group"
       />
 
@@ -161,13 +161,13 @@ export default function DenagoPage() {
             </h1>
             <p className="text-2xl mb-8 max-w-4xl mx-auto">
               Experience the ultimate in electric off-road performance. DENAGO vehicles combine cutting-edge 
-              technology with rugged durability for unmatched adventure capability in Sussex County, Delaware.
+              technology with rugged durability for unmatched adventure capability in Wake County, North Carolina.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:609-929-0998">
+              <a href="tel:919-824-1433">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call 609-929-0998
+                  Call 919-824-1433
                 </Button>
               </a>
               <Link href="/inventory">
@@ -419,10 +419,10 @@ export default function DenagoPage() {
               about DENAGO's revolutionary electric vehicle technology.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:609-929-0998">
+              <a href="tel:919-824-1433">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call 609-929-0998
+                  Call 919-824-1433
                 </Button>
               </a>
               <Link href="/contact">

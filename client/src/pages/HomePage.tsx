@@ -10,7 +10,7 @@ import BrandsSection from "@/components/BrandsSection";
 import OrganizationSchema from "@/components/OrganizationSchema";
 import SEOHead from "@/components/SEOHead";
 import AllSchemas from "@/components/schema/AllSchemas";
-import { BAYVILLE_AREA_LOCATIONS_LIST, type Municipality } from "@/data/allOceanCountyMunicipalities";
+import { RALEIGH_AREA_LOCATIONS, type Municipality } from "@/data/raleighAreaLocations";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 
 export default function HomePage() {
@@ -24,31 +24,31 @@ export default function HomePage() {
     <div className="min-h-screen">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Bayville Golf Carts - Bayville area Premier Dealership"
-        description="Get premium electric golf carts from Evolution and Denago at Bayville's premier dealership with expert sales, service, and rental solutions. Call 1-844-844-6638."
-        keywords="golf carts Bayville NJ, electric golf carts Bayville, Denago golf carts New Jersey, Evolution golf carts NJ, Bayville golf cart sales service rentals, Toms River Seaside Heights"
-        canonicalUrl="https://bayvillegolfcarts.com/"
-        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey_1756238390938.jpeg"
+        title="Raleigh Golf Carts - Raleigh area Premier Dealership"
+        description="Get premium electric golf carts from Evolution and Denago at Raleigh's premier dealership with expert sales, service, and rental solutions. Call 919-824-1433."
+        keywords="golf carts Raleigh NC, electric golf carts Raleigh, Denago golf carts North Carolina, Evolution golf carts NC, Raleigh golf cart sales service rentals, Wake County Durham Apex"
+        canonicalUrl="https://raleighgolfcarts.com/"
+        heroBackgroundImage="/attached_assets/Raleigh Golf Carts - Golf Carts In Raleigh North Carolina_1756238390938.jpeg"
         ogType="website"
       />
       <AllSchemas 
         pageType="home" 
         pageData={{
-          title: "Bayville Golf Carts - Bayville area Premier Dealership",
-          description: "Get premium electric golf carts from Evolution and Denago at Bayville's premier dealership with expert sales, service, and rental solutions.",
-          url: "https://bayvillegolfcarts.com/",
-          breadcrumbs: [{ name: "Home", url: "https://bayvillegolfcarts.com/" }],
+          title: "Raleigh Golf Carts - Raleigh area Premier Dealership",
+          description: "Get premium electric golf carts from Evolution and Denago at Raleigh's premier dealership with expert sales, service, and rental solutions.",
+          url: "https://raleighgolfcarts.com/",
+          breadcrumbs: [{ name: "Home", url: "https://raleighgolfcarts.com/" }],
           reviews: [
             {
               author: "John Smith",
-              reviewBody: "Excellent service and quality golf carts. The team at Bayville Golf Carts helped me find the perfect cart for my needs in Bayville area.",
+              reviewBody: "Excellent service and quality golf carts. The team at Raleigh Golf Carts helped me find the perfect cart for my needs in Raleigh area.",
               reviewRating: 5,
               datePublished: "2025-01-15",
               headline: "Outstanding service and selection"
             },
             {
               author: "Maria Garcia",
-              reviewBody: "Professional staff and great prices. Highly recommend for anyone looking for golf carts in New Jersey.",
+              reviewBody: "Professional staff and great prices. Highly recommend for anyone looking for golf carts in North Carolina.",
               reviewRating: 5,
               datePublished: "2025-01-20",
               headline: "Professional and affordable"
@@ -69,11 +69,11 @@ export default function HomePage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h1 className="text-5xl font-bold mb-6 leading-tight">
-                Bayville Golf Carts - Bayville area Premier Dealership
+                Raleigh Golf Carts - Raleigh area Premier Dealership
               </h1>
               <p className="text-xl mb-8 text-gray-100">
-                Serving all Bayville area communities with premium electric golf carts from Evolution and Denago. Professional sales, service, and rental solutions from Bayville to Seaside Heights. 
-                Serving Berkeley Township, Toms River, Beachwood, and all Bayville area towns and communities throughout New Jersey.
+                Serving all Raleigh area communities with premium electric golf carts from Evolution and Denago. Professional sales, service, and rental solutions from Raleigh to Durham. 
+                Serving Apex, Cary, Garner, and all Raleigh area towns and communities throughout North Carolina.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/inventory" className="w-full sm:w-auto">
@@ -81,9 +81,9 @@ export default function HomePage() {
                     View Inventory
                   </Button>
                 </Link>
-                <a href="tel:1-844-844-6638">
+                <a href="tel:919-824-1433">
                   <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100 hover:text-gray-900 w-full sm:w-auto">
-                    Call Now 1-844-844-6638
+                    Call Now 919-824-1433
                   </Button>
                 </a>
               </div>
@@ -103,7 +103,7 @@ export default function HomePage() {
       <section className="py-16 px-4 bg-gray-50">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Why Choose Bayville Golf Carts?
+            Why Choose Raleigh Golf Carts?
           </h2>
           <p className="text-xl text-gray-600 mb-12 max-w-3xl mx-auto">
             We're more than just a dealership - we're your partner in golf cart ownership 
@@ -158,7 +158,7 @@ export default function HomePage() {
       <section className="py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Bayville Golf Carts - Top Golf Cart and LSV Brands
+            Raleigh Golf Carts - Top Golf Cart and LSV Brands
           </h2>
           <p className="text-xl text-gray-600 mb-12">
             We carry the most trusted names in Golf Carts and Low Speed Vehicles
@@ -338,10 +338,10 @@ export default function HomePage() {
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             <div className="order-2 lg:order-1">
               <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-4 md:mb-6 text-gray-900">
-                About Bayville Golf Carts
+                About Raleigh Golf Carts
               </h2>
               <p className="text-base md:text-lg text-gray-600 mb-6 md:mb-8">
-                With over 15 years of experience in the golf cart industry, we've built our reputation on providing exceptional service and quality products to customers throughout Bayville area and surrounding New Jersey areas.
+                With over 15 years of experience in the golf cart industry, we've built our reputation on providing exceptional service and quality products to customers throughout Raleigh area and surrounding North Carolina areas.
               </p>
               
               <div className="grid grid-cols-2 gap-4 md:gap-8 mb-6 md:mb-8">
@@ -371,7 +371,7 @@ export default function HomePage() {
                   allowFullScreen={true} 
                   loading="lazy" 
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Bayville, New Jersey Map"
+                  title="Raleigh, North Carolina Map"
                 />
               </div>
             </div>
@@ -383,14 +383,14 @@ export default function HomePage() {
       <section className="py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Golf Carts for Every Bayville area Municipality
+            Golf Carts for Every Raleigh area Municipality
           </h2>
           <p className="text-xl text-gray-600 mb-12">
-            Professional golf cart services delivered to your town or city throughout Bayville, New Jersey
+            Professional golf cart services delivered to your town or city throughout Raleigh, North Carolina
           </p>
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-3 mb-12">
             {/* Complete Ocean County Municipality List - dynamically generated */}
-            {BAYVILLE_AREA_LOCATIONS_LIST.slice(0, 24).map((municipality: Municipality) => (
+            {RALEIGH_AREA_LOCATIONS.slice(0, 24).map((municipality: Municipality) => (
               <Link 
                 key={municipality.slug} 
                 href={municipality.url} 
@@ -404,7 +404,7 @@ export default function HomePage() {
           </div>
           
           <p className="text-gray-600 mb-8">
-            Serving all {BAYVILLE_AREA_LOCATIONS_LIST.length} Bayville area municipalities! Professional golf cart sales, service, and rentals delivered throughout Bayville, New Jersey.
+            Serving all {RALEIGH_AREA_LOCATIONS.length} Raleigh area municipalities! Professional golf cart sales, service, and rentals delivered throughout Raleigh, North Carolina.
           </p>
         </div>
       </section>
@@ -424,7 +424,7 @@ export default function HomePage() {
               <MapPin className="w-8 h-8 text-theme-orange mx-auto mb-3" />
               <h3 className="font-semibold text-gray-900 mb-2">Toms River Area</h3>
               <p className="text-sm text-gray-600 mb-2">Toms River, Beachwood, Pine Beach and surrounding areas</p>
-              <p className="text-theme-orange font-semibold">Central Bayville area</p>
+              <p className="text-theme-orange font-semibold">Central Raleigh area</p>
             </div>
             
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
@@ -437,14 +437,14 @@ export default function HomePage() {
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
               <MapPin className="w-8 h-8 text-theme-orange mx-auto mb-3" />
               <h3 className="font-semibold text-gray-900 mb-2">Barnegat Bay Area</h3>
-              <p className="text-sm text-gray-600 mb-2">Barnegat, Lacey Township, and southern Bayville area</p>
-              <p className="text-theme-orange font-semibold">Southern Bayville area</p>
+              <p className="text-sm text-gray-600 mb-2">Durham, Apex, and southern Raleigh area</p>
+              <p className="text-theme-orange font-semibold">Southern Raleigh area</p>
             </div>
           </div>
 
           <div className="bg-white p-8 rounded-lg shadow-sm">
             <h3 className="text-2xl font-bold text-gray-900 mb-4">Main Contact</h3>
-            <p className="text-gray-600 mb-4">For general inquiries and support throughout Bayville, New Jersey</p>
+            <p className="text-gray-600 mb-4">For general inquiries and support throughout Raleigh, North Carolina</p>
             <div className="flex flex-col md:flex-row justify-center items-center gap-4">
               <a href="tel:1-844-844-6638" className="text-2xl font-bold text-theme-orange hover:underline">1-844-844-6638</a>
               <Link href="/contact">

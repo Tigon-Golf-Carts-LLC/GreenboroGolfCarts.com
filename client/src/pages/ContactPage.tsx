@@ -76,18 +76,18 @@ export default function ContactPage() {
       icon: MapPin,
       label: "Raleigh Golf Carts - Main Location",
       value: "Serving Wake County, Raleigh, NC 27601",
-      phone: "919-803-4500",
+      phone: "919-824-1433",
     },
     {
       icon: MapPin,
       label: "Raleigh area Service Area",
       value: "Serving all Wake County municipalities and communities",
-      phone: "919-803-4500",
+      phone: "919-824-1433",
     },
     {
       icon: Phone,
       label: "Main Phone Line",
-      value: "919-803-4500",
+      value: "919-824-1433",
     },
     {
       icon: Mail,
@@ -112,7 +112,7 @@ export default function ContactPage() {
     <>
       <SEOHead 
         title="Contact Raleigh Golf Carts"
-        description="Connect with Raleigh Golf Carts for premier sales, service, and support throughout North Carolina with expert assistance in Wake County. Call 919-803-4500."
+        description="Connect with Raleigh Golf Carts for premier sales, service, and support throughout North Carolina with expert assistance in Wake County. Call 919-824-1433."
         keywords="contact Raleigh golf carts, golf cart sales North Carolina, Raleigh area golf cart service, Raleigh showroom"
         canonicalUrl="https://raleighgolfcarts.com/contact"
         heroBackgroundImage="/attached_assets/Raleigh Golf Carts - Golf Carts In Raleigh North Carolina 6_1756238390940.jpeg"
@@ -131,10 +131,10 @@ export default function ContactPage() {
               Serving Wake County and surrounding areas. Call us today.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:919-803-4500">
+              <a href="tel:919-824-1433">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call 919-803-4500
+                  Call 919-824-1433
                 </Button>
               </a>
               <a href="mailto:info@raleighgolfcarts.com">

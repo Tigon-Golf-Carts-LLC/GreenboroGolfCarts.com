@@ -10,7 +10,7 @@ export default function DenagoEvCityPage() {
       price="$15,000"
       image={denagoEvCityImage}
       seoTitle="DENAGO EV CITY"
-      seoDescription="Discover the DENAGO EV CITY electric golf cart in Raleigh, North Carolina with street legal ready urban mobility and efficient performance. Call 919-803-4500."
+      seoDescription="Discover the DENAGO EV CITY electric golf cart in Raleigh, North Carolina with street legal ready urban mobility and efficient performance. Call 919-824-1433."
       seoKeywords="DENAGO EV CITY, urban electric golf cart, street legal golf cart, Raleigh NC, North Carolina, electric vehicle"
       canonicalUrl="https://raleighgolfcarts.com/vehicles/denago-ev-city"
       seats="2"

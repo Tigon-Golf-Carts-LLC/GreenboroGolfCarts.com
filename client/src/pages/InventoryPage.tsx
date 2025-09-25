@@ -48,30 +48,30 @@ export default function InventoryPage() {
   }
 
   const breadcrumbItems = [
-    { name: "Home", url: "https://bayvillegolfcarts.com" },
-    { name: "Inventory", url: "https://bayvillegolfcarts.com/inventory" }
+    { name: "Home", url: "https://raleighgolfcarts.com" },
+    { name: "Inventory", url: "https://raleighgolfcarts.com/inventory" }
   ];
 
   return (
     <div className="min-h-screen">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Golf Cart Inventory - Bayville Golf Carts"
-        description="Browse premium electric golf carts from DENAGO and Evolution at Bayville Golf Carts with expert service throughout New Jersey. Call 1-844-844-6638."
-        keywords="golf cart inventory Bayville NJ, electric golf carts for sale, DENAGO golf carts, Evolution golf carts, new golf carts New Jersey"
-        canonicalUrl="https://bayvillegolfcarts.com/inventory"
-        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 2_1756238390939.jpeg"
+        title="Golf Cart Inventory - Raleigh Golf Carts"
+        description="Browse premium electric golf carts from DENAGO and Evolution at Raleigh Golf Carts with expert service throughout North Carolina. Call 919-824-1433."
+        keywords="golf cart inventory Raleigh NC, electric golf carts for sale, DENAGO golf carts, Evolution golf carts, new golf carts North Carolina"
+        canonicalUrl="https://raleighgolfcarts.com/inventory"
+        heroBackgroundImage="/attached_assets/Raleigh Golf Carts - Golf Carts In Raleigh North Carolina 2_1756238390939.jpeg"
       />
       <AllSchemas 
         pageType="inventory" 
         pageData={{
-          title: "Golf Cart Inventory - Bayville Golf Carts",
-          description: "Browse premium electric golf carts from DENAGO and Evolution at Bayville Golf Carts with expert service throughout New Jersey.",
-          url: "https://bayvillegolfcarts.com/inventory",
+          title: "Golf Cart Inventory - Raleigh Golf Carts",
+          description: "Browse premium electric golf carts from DENAGO and Evolution at Raleigh Golf Carts with expert service throughout North Carolina.",
+          url: "https://raleighgolfcarts.com/inventory",
           breadcrumbs: breadcrumbItems,
           collectionItems: vehicles?.map(vehicle => ({
             name: vehicle.name,
-            url: `https://bayvillegolfcarts.com/vehicle/${vehicle.id}`,
+            url: `https://raleighgolfcarts.com/vehicle/${vehicle.id}`,
             description: `${vehicle.brand} ${vehicle.name} electric golf cart`,
             image: vehicle.images[0]
           })) || [],
@@ -179,8 +179,8 @@ export default function InventoryPage() {
                 Contact Our Team
               </Button>
             </Link>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-blue-600 w-full sm:w-auto" onClick={() => window.open("tel:1-844-844-6638")}>
-              Call 1-844-844-6638
+            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-blue-600 w-full sm:w-auto" onClick={() => window.open("tel:919-824-1433")}>
+              Call 919-824-1433
             </Button>
           </div>
         </div>

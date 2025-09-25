@@ -15,34 +15,34 @@ export default function SchemaMarkup({ schema }: SchemaMarkupProps) {
 export const generateOrganizationSchema = () => ({
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "Bayville Golf Carts",
+  "name": "Raleigh Golf Carts",
   "alternateName": "CCGC",
-  "description": "Premier golf cart dealer in Bayville, New Jersey specializing in DENAGO and EVOLUTION electric vehicles with sales, service, and rentals.",
-  "url": "https://bayvillegolfcarts.com",
-  "logo": "https://bayvillegolfcarts.com/attached_assets/Luzerne%20County%20Golf%20Carts_1753809066045.png",
+  "description": "Premier golf cart dealer in Raleigh, North Carolina specializing in DENAGO and EVOLUTION electric vehicles with sales, service, and rentals.",
+  "url": "https://raleighgolfcarts.com",
+  "logo": "https://raleighgolfcarts.com/attached_assets/Luzerne%20County%20Golf%20Carts_1753809066045.png",
   "image": [
-    "https://bayvillegolfcarts.com/attached_assets/Luzerne%20County%20Golf%20Carts_1753809066045.png",
-    "https://bayvillegolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+    "https://raleighgolfcarts.com/attached_assets/Luzerne%20County%20Golf%20Carts_1753809066045.png",
+    "https://raleighgolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
   ],
-  "telephone": "609-929-0998",
-  "email": "sales@bayvillegolfcarts.com",
+  "telephone": "919-824-1433",
+  "email": "sales@raleighgolfcarts.com",
   "address": {
     "@type": "PostalAddress",
-    "addressRegion": "NJ",
+    "addressRegion": "NC",
     "addressCountry": "US",
-    "addressLocality": "Bayville",
-    "postalCode": "08721"
+    "addressLocality": "Raleigh",
+    "postalCode": "27601"
   },
   "areaServed": {
     "@type": "State",
-    "name": "New Jersey"
+    "name": "North Carolina"
   },
   "serviceArea": {
     "@type": "GeoCircle",
     "geoMidpoint": {
       "@type": "GeoCoordinates",
-      "latitude": 39.9106,
-      "longitude": -74.1569
+      "latitude": 35.7796,
+      "longitude": -78.6382
     },
     "geoRadius": "25000"
   },
@@ -86,12 +86,12 @@ export const generateOrganizationSchema = () => ({
 export const generateLocalBusinessSchema = () => ({
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": "https://bayvillegolfcarts.com/#localbusiness",
-  "name": "Bayville Golf Carts",
-  "description": "Premier golf cart dealer serving all 24 Bayville area municipalities with electric vehicle sales, service, and rentals.",
-  "url": "https://bayvillegolfcarts.com",
-  "telephone": "609-929-0998",
-  "email": "sales@bayvillegolfcarts.com",
+  "@id": "https://raleighgolfcarts.com/#localbusiness",
+  "name": "Raleigh Golf Carts",
+  "description": "Premier golf cart dealer serving all 24 Raleigh area municipalities with electric vehicle sales, service, and rentals.",
+  "url": "https://raleighgolfcarts.com",
+  "telephone": "919-824-1433",
+  "email": "sales@raleighgolfcarts.com",
   "priceRange": "$$$",
   "currenciesAccepted": "USD",
   "paymentAccepted": "Cash, Credit Card, Financing",
@@ -101,9 +101,9 @@ export const generateLocalBusinessSchema = () => ({
   ],
   "address": {
     "@type": "PostalAddress",
-    "addressRegion": "NJ",
+    "addressRegion": "NC",
     "addressCountry": "US",
-    "addressLocality": "Bayville area"
+    "addressLocality": "Raleigh area"
   },
   "geo": {
     "@type": "GeoCoordinates",
@@ -145,21 +145,21 @@ export const generateLocalBusinessSchema = () => ({
 export const generateWebsiteSchema = () => ({
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "@id": "https://bayvillegolfcarts.com/#website",
-  "name": "Bayville Golf Carts",
-  "description": "Official website for Bayville Golf Carts - New Jersey's premier electric golf cart dealer",
-  "url": "https://bayvillegolfcarts.com",
+  "@id": "https://raleighgolfcarts.com/#website",
+  "name": "Raleigh Golf Carts",
+  "description": "Official website for Raleigh Golf Carts - North Carolina's premier electric golf cart dealer",
+  "url": "https://raleighgolfcarts.com",
   "potentialAction": {
     "@type": "SearchAction",
     "target": {
       "@type": "EntryPoint",
-      "urlTemplate": "https://bayvillegolfcarts.com/inventory?search={search_term_string}"
+      "urlTemplate": "https://raleighgolfcarts.com/inventory?search={search_term_string}"
     },
     "query-input": "required name=search_term_string"
   },
   "publisher": {
     "@type": "Organization",
-    "name": "Bayville Golf Carts"
+    "name": "Raleigh Golf Carts"
   }
 });
 
@@ -177,7 +177,7 @@ export const generateBreadcrumbSchema = (items: Array<{name: string, url: string
 export const generateProductSchema = (vehicle: any) => ({
   "@context": "https://schema.org",
   "@type": "Product",
-  "@id": `https://bayvillegolfcarts.com/vehicles/${vehicle.id}#product`,
+  "@id": `https://raleighgolfcarts.com/vehicles/${vehicle.id}#product`,
   "name": vehicle.name,
   "description": vehicle.description,
   "brand": {
@@ -185,7 +185,7 @@ export const generateProductSchema = (vehicle: any) => ({
     "name": vehicle.brand
   },
   "category": vehicle.category,
-  "image": vehicle.images?.map((img: string) => `https://bayvillegolfcarts.com${img}`) || [],
+  "image": vehicle.images?.map((img: string) => `https://raleighgolfcarts.com${img}`) || [],
   "offers": {
     "@type": "Offer",
     "price": vehicle.price,
@@ -193,11 +193,11 @@ export const generateProductSchema = (vehicle: any) => ({
     "availability": vehicle.inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
     "seller": {
       "@type": "Organization",
-      "name": "Bayville Golf Carts",
-      "telephone": "609-929-0998",
-      "email": "info@bayvillegolfcarts.com"
+      "name": "Raleigh Golf Carts",
+      "telephone": "919-824-1433",
+      "email": "info@raleighgolfcarts.com"
     },
-    "url": `https://bayvillegolfcarts.com/vehicles/${vehicle.id}`
+    "url": `https://raleighgolfcarts.com/vehicles/${vehicle.id}`
   },
   "aggregateRating": {
     "@type": "AggregateRating",
@@ -238,14 +238,14 @@ export const generateServiceSchema = () => ({
   "@context": "https://schema.org",
   "@type": "Service",
   "name": "Golf Cart Services",
-  "description": "Comprehensive golf cart sales, service, repair, and rental services in Bayville, New Jersey",
+  "description": "Comprehensive golf cart sales, service, repair, and rental services in Raleigh, North Carolina",
   "provider": {
     "@type": "LocalBusiness",
-    "name": "Bayville Golf Carts"
+    "name": "Raleigh Golf Carts"
   },
   "areaServed": {
     "@type": "State",
-    "name": "New Jersey"
+    "name": "North Carolina"
   },
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -298,35 +298,35 @@ export const generateOfferCatalogSchema = (vehicles: any[]) => ({
       "@type": "Product",
       "name": vehicle.name,
       "brand": vehicle.brand,
-      "image": vehicle.images?.[0] ? `https://bayvillegolfcarts.com${vehicle.images[0]}` : undefined
+      "image": vehicle.images?.[0] ? `https://raleighgolfcarts.com${vehicle.images[0]}` : undefined
     },
     "price": vehicle.price,
     "priceCurrency": "USD",
     "availability": vehicle.inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
-    "url": `https://bayvillegolfcarts.com/vehicles/${vehicle.id}`
+    "url": `https://raleighgolfcarts.com/vehicles/${vehicle.id}`
   }))
 });
 
 export const generateContactPageSchema = () => ({
   "@context": "https://schema.org",
   "@type": "ContactPage",
-  "name": "Contact Bayville area Golf Carts",
-  "description": "Get in touch with Bayville area Golf Carts for sales, service, rentals, and support",
-  "url": "https://bayvillegolfcarts.com/contact",
+  "name": "Contact Raleigh area Golf Carts",
+  "description": "Get in touch with Raleigh area Golf Carts for sales, service, rentals, and support",
+  "url": "https://raleighgolfcarts.com/contact",
   "mainEntity": {
     "@type": "Organization",
-    "name": "Bayville area Golf Carts",
+    "name": "Raleigh area Golf Carts",
     "contactPoint": [
       {
         "@type": "ContactPoint",
-        "telephone": "609-929-0998",
+        "telephone": "919-824-1433",
         "contactType": "customer service",
         "areaServed": "US",
         "availableLanguage": "English"
       },
       {
         "@type": "ContactPoint",
-        "email": "sales@bayvillegolfcarts.com",
+        "email": "sales@raleighgolfcarts.com",
         "contactType": "sales",
         "areaServed": "US"
       }
@@ -338,20 +338,20 @@ export const generateTownPageSchema = (townName: string) => ({
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": `Golf Carts in ${townName}`,
-  "description": `Professional golf cart sales, service, and rentals delivered to ${townName}, Bayville, New Jersey`,
-  "url": `https://bayvillegolfcarts.com/towns/${townName.toLowerCase().replace(/\s+/g, '-')}`,
+  "description": `Professional golf cart sales, service, and rentals delivered to ${townName}, Raleigh, North Carolina`,
+  "url": `https://raleighgolfcarts.com/towns/${townName.toLowerCase().replace(/\s+/g, '-')}`,
   "mainEntity": {
     "@type": "LocalBusiness",
-    "name": "Bayville Golf Carts",
+    "name": "Raleigh Golf Carts",
     "areaServed": {
       "@type": "City",
       "name": townName,
       "containedInPlace": {
         "@type": "AdministrativeArea",
-        "name": "Bayville area",
+        "name": "Raleigh area",
         "containedInPlace": {
           "@type": "State",
-          "name": "New Jersey"
+          "name": "North Carolina"
         }
       }
     }
@@ -363,13 +363,13 @@ export const generateTownPageSchema = (townName: string) => ({
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://bayvillegolfcarts.com"
+        "item": "https://raleighgolfcarts.com"
       },
       {
         "@type": "ListItem", 
         "position": 2,
         "name": `${townName} Golf Carts`,
-        "item": `https://bayvillegolfcarts.com/towns/${townName.toLowerCase().replace(/\s+/g, '-')}`
+        "item": `https://raleighgolfcarts.com/towns/${townName.toLowerCase().replace(/\s+/g, '-')}`
       }
     ]
   }

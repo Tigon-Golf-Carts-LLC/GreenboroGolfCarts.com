@@ -227,10 +227,10 @@ export default function EvolutionPage() {
     <>
       <SEOHead 
         title="EVOLUTION Golf Carts"
-        description="Discover EVOLUTION golf carts in Bayville, New Jersey with complete D5 RANGER, MAVERICK, CLASSIC, CARRIER, FORESTER, TURFMAN and D6 MAX series lineup. Call 1-844-844-6638."
-        keywords="EVOLUTION golf carts Bayville NJ, electric golf carts New Jersey, EVOLUTION D5 RANGER, EVOLUTION MAVERICK, EVOLUTION CLASSIC, golf cart sales New Jersey"
-        canonicalUrl="https://bayvillegolfcarts.com/evolution"
-        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 5_1756238390939.jpeg"
+        description="Discover EVOLUTION golf carts in Raleigh, North Carolina with complete D5 RANGER, MAVERICK, CLASSIC, CARRIER, FORESTER, TURFMAN and D6 MAX series lineup. Call 919-824-1433."
+        keywords="EVOLUTION golf carts Raleigh NJ, electric golf carts North Carolina, EVOLUTION D5 RANGER, EVOLUTION MAVERICK, EVOLUTION CLASSIC, golf cart sales North Carolina"
+        canonicalUrl="https://raleighgolfcarts.com/evolution"
+        heroBackgroundImage="/attached_assets/Raleigh Golf Carts - Golf Carts In Raleigh North Carolina 5_1756238390939.jpeg"
         ogType="product.group"
       />
 
@@ -249,13 +249,13 @@ export default function EvolutionPage() {
             </h1>
             <p className="text-2xl mb-8 max-w-4xl mx-auto">
               Experience the evolution of electric vehicle excellence. EVOLUTION golf carts deliver 
-              premium quality, innovative design, and reliable performance for Sussex County, Delaware.
+              premium quality, innovative design, and reliable performance for Wake County, North Carolina.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:609-929-0998">
+              <a href="tel:919-824-1433">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call 609-929-0998
+                  Call 919-824-1433
                 </Button>
               </a>
               <Link href="/inventory">
@@ -481,7 +481,7 @@ export default function EvolutionPage() {
                 <h3 className="text-xl font-bold text-gray-900 mb-4">Reliable Performance</h3>
                 <p className="text-gray-600">
                   Count on EVOLUTION's dependable electric systems and robust construction 
-                  for years of reliable service in New Jersey's coastal conditions.
+                  for years of reliable service in North Carolina's coastal conditions.
                 </p>
               </div>
 
@@ -508,10 +508,10 @@ export default function EvolutionPage() {
               and find the perfect electric vehicle for your needs.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:609-929-0998">
+              <a href="tel:919-824-1433">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call 609-929-0998
+                  Call 919-824-1433
                 </Button>
               </a>
               <Link href="/contact">

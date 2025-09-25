@@ -184,7 +184,7 @@ export default function RentalsPage() {
                   </div>
                 </div>
 
-                <a href="tel:1-844-844-6638">
+                <a href="tel:919-824-1433">
                   <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
                     <Phone className="w-4 h-4 mr-2" />
                     RESERVE TODAY
@@ -201,11 +201,11 @@ export default function RentalsPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Rentals in Bayville"
-        description="Rent premium golf carts in Bayville, New Jersey with daily, weekly and monthly options including full insurance and delivery service. Call 1-844-844-6638."
-        keywords="golf cart rental, Bayville NJ rentals, golf cart hire, New Jersey golf cart rental"
-        canonicalUrl="https://bayvillegolfcarts.com/rentals"
-        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 3_1756238390939.jpeg"
+        title="Golf Cart Rentals in Raleigh"
+        description="Rent premium golf carts in Raleigh, North Carolina with daily, weekly and monthly options including full insurance and delivery service. Call 919-824-1433."
+        keywords="golf cart rental, Raleigh NC rentals, golf cart hire, North Carolina golf cart rental"
+        canonicalUrl="https://raleighgolfcarts.com/rentals"
+        heroBackgroundImage="/attached_assets/Raleigh Golf Carts - Golf Carts In Raleigh North Carolina 3_1756238390939.jpeg"
         ogType="website"
       />
 
@@ -214,14 +214,14 @@ export default function RentalsPage() {
         <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("rentals")}>
           <div className="max-w-7xl mx-auto text-center">
             <h1 className="text-5xl font-bold mb-6">
-              Golf Cart Rentals in Bayville
+              Golf Cart Rentals in Raleigh
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
-              Rent premium electric golf carts throughout Bayville, New Jersey. Perfect for events, vacations, and special occasions.
+              Rent premium electric golf carts throughout Raleigh, North Carolina. Perfect for events, vacations, and special occasions.
             </p>
-            <a href="tel:1-844-844-6638">
+            <a href="tel:919-824-1433">
               <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
-                Call 1-844-844-6638
+                Call 919-824-1433
               </Button>
             </a>
           </div>
@@ -232,7 +232,7 @@ export default function RentalsPage() {
           <div className="max-w-6xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-4xl font-bold mb-8 text-gray-900">
-                Why Choose Bayville Golf Cart Rentals?
+                Why Choose Raleigh Golf Cart Rentals?
               </h2>
             </div>
 
@@ -280,9 +280,9 @@ export default function RentalsPage() {
             <p className="text-lg text-gray-600 mb-8 max-w-3xl mx-auto">
               Our friendly team is here to help you select the perfect golf cart rental for your needs. Whether it's for a special event, vacation, or business use, we have the right cart at the right price.
             </p>
-            <a href="tel:1-844-844-6638">
+            <a href="tel:919-824-1433">
               <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
-                Call Now 1-844-844-6638
+                Call Now 919-824-1433
               </Button>
             </a>
           </div>

@@ -10,7 +10,7 @@ export default function DenagoEvNomadPage() {
       price="$8,495"
       image={denagoEvNomadImage}
       seoTitle="DENAGO EV NOMAD"
-      seoDescription="Explore with the DENAGO EV NOMAD electric golf cart in Raleigh, North Carolina - adventure-ready vehicles built for exploration and off-road adventures. Call 919-803-4500."
+      seoDescription="Explore with the DENAGO EV NOMAD electric golf cart in Raleigh, North Carolina - adventure-ready vehicles built for exploration and off-road adventures. Call 919-824-1433."
       seoKeywords="DENAGO EV NOMAD, adventure golf cart, off-road electric vehicle, Raleigh, North Carolina, all-terrain"
       canonicalUrl="https://raleighgolfcarts.com/vehicles/denago-ev-nomad"
       seats="4"

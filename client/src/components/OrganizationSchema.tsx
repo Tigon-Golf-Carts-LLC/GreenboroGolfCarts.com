@@ -14,7 +14,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
       "url": "https://raleighgolfcarts.com",
       "logo": "https://raleighgolfcarts.com/attached_assets/Raleigh_Golf_Carts_logo.png",
       "image": "https://raleighgolfcarts.com/attached_assets/Raleigh_Golf_Carts_logo.png",
-      "telephone": "919-803-4500",
+      "telephone": "919-824-1433",
       "email": "info@raleighgolfcarts.com",
       "address": {
         "@type": "PostalAddress",
@@ -121,7 +121,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
         "@type": "Organization",
         "contactPoint": {
           "@type": "ContactPoint",
-          "telephone": "919-803-4500",
+          "telephone": "919-824-1433",
           "contactType": "customer service",
           "availableLanguage": "English"
         }

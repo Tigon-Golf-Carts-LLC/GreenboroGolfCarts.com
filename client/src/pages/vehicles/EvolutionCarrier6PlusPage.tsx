@@ -10,7 +10,7 @@ export default function EvolutionCarrier6PlusPage() {
       price="$9,595"
       image={evolutionCarrier6PlusImage}
       seoTitle="EVOLUTION CARRIER 6 PLUS"
-      seoDescription="Discover the EVOLUTION CARRIER 6 PLUS electric golf cart in Raleigh, North Carolina - 6-passenger utility vehicle with enhanced cargo capacity and work features. Call 919-803-4500."
+      seoDescription="Discover the EVOLUTION CARRIER 6 PLUS electric golf cart in Raleigh, North Carolina - 6-passenger utility vehicle with enhanced cargo capacity and work features. Call 919-824-1433."
       seoKeywords="EVOLUTION CARRIER 6 PLUS, utility golf cart, 6-passenger, cargo capacity, Raleigh, North Carolina"
       canonicalUrl="https://raleighgolfcarts.com/vehicles/evolution-carrier-6-plus"
       seats="6"

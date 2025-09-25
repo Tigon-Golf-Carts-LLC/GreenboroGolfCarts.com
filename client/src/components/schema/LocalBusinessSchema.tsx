@@ -37,7 +37,7 @@ export default function LocalBusinessSchema({
     latitude: "35.7796",
     longitude: "-78.6382"
   },
-  telephone = "919-803-4500",
+  telephone = "919-824-1433",
   email = "info@raleighgolfcarts.com",
   url = "https://raleighgolfcarts.com",
   openingHours = [

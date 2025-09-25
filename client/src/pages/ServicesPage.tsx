@@ -87,24 +87,24 @@ export default function ServicesPage() {
     <div className="min-h-screen bg-white">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Golf Cart Services in Bayville"
-        description="Professional golf cart maintenance, repair, customization and warranty services in Bayville, New Jersey with certified technicians and quality care. Call 1-844-844-6638."
-        keywords="golf cart service Bayville NJ, golf cart repair New Jersey, golf cart maintenance, battery service, customization"
-        canonicalUrl="https://bayvillegolfcarts.com/services"
-        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 4_1756238390939.jpeg"
+        title="Golf Cart Services in Raleigh"
+        description="Professional golf cart maintenance, repair, customization and warranty services in Raleigh, North Carolina with certified technicians and quality care. Call 919-824-1433."
+        keywords="golf cart service Raleigh NC, golf cart repair North Carolina, golf cart maintenance, battery service, customization"
+        canonicalUrl="https://raleighgolfcarts.com/services"
+        heroBackgroundImage="/attached_assets/Raleigh Golf Carts - Golf Carts In Raleigh North Carolina 4_1756238390939.jpeg"
       />
       <AllSchemas 
         pageType="services" 
         pageData={{
-          title: "Golf Cart Services in Bayville",
-          description: "Professional golf cart maintenance, repair, customization and warranty services in Bayville, New Jersey with certified technicians and quality care.",
-          url: "https://bayvillegolfcarts.com/services",
+          title: "Golf Cart Services in Raleigh",
+          description: "Professional golf cart maintenance, repair, customization and warranty services in Raleigh, North Carolina with certified technicians and quality care.",
+          url: "https://raleighgolfcarts.com/services",
           breadcrumbs: [
-            { name: "Home", url: "https://bayvillegolfcarts.com/" },
-            { name: "Services", url: "https://bayvillegolfcarts.com/services" }
+            { name: "Home", url: "https://raleighgolfcarts.com/" },
+            { name: "Services", url: "https://raleighgolfcarts.com/services" }
           ],
           serviceName: "Golf Cart Services",
-          serviceDescription: "Comprehensive golf cart maintenance, repair, customization, and warranty services in Bayville, New Jersey",
+          serviceDescription: "Comprehensive golf cart maintenance, repair, customization, and warranty services in Raleigh, North Carolina",
           serviceOffers: [
             { price: "Contact for pricing", description: "Maintenance & Repair Services" },
             { price: "Contact for pricing", description: "Battery Service & Replacement" },
@@ -118,10 +118,10 @@ export default function ServicesPage() {
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("services")}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">
-              Golf Cart Services in Bayville
+              Golf Cart Services in Raleigh
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
-              Professional maintenance, repair, and customization services for all golf cart brands throughout Bayville, New Jersey.
+              Professional maintenance, repair, and customization services for all golf cart brands throughout Raleigh, North Carolina.
             </p>
           <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
             Schedule Service

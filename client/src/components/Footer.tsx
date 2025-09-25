@@ -10,7 +10,7 @@ export default function Footer() {
           {/* Company Description */}
           <div className="md:hidden">
             <p className="text-gray-600 text-sm leading-relaxed">
-              New Jersey's premier golf cart dealership serving Bayville area at 385 Atlantic City Blvd, Bayville, NJ 08721 with quality carts and expert service.
+              North Carolina's premier golf cart dealership serving Raleigh area at Serving Wake County, Raleigh, NC 27601 with quality carts and expert service.
             </p>
           </div>
 
@@ -49,9 +49,9 @@ export default function Footer() {
           {/* Mobile: Contact Info */}
           <div className="md:hidden">
             <div className="space-y-2">
-              <p className="text-gray-900 font-semibold text-sm">Phone: <a href="tel:609-929-0998" className="hover:text-blue-600">609-929-0998</a></p>
-              <p className="text-gray-600 text-sm">Email: info@bayvillegolfcarts.com | bayvillegolfcarts@gmail.com</p>
-              <p className="text-gray-600 text-sm">Address: 385 Atlantic City Blvd, Bayville, NJ 08721</p>
+              <p className="text-gray-900 font-semibold text-sm">Phone: <a href="tel:919-824-1433" className="hover:text-blue-600">919-824-1433</a></p>
+              <p className="text-gray-600 text-sm">Email: info@raleighgolfcarts.com | raleighgolfcarts@gmail.com</p>
+              <p className="text-gray-600 text-sm">Address: Serving Wake County, Raleigh, NC 27601</p>
               <div className="text-gray-600 text-sm">
                 <p>Mon-Fri: 9AM-5PM</p>
                 <p>Sat: 9AM-5PM</p>
@@ -65,7 +65,7 @@ export default function Footer() {
             {/* Company Description */}
             <div className="md:col-span-1">
               <p className="text-gray-600 text-sm leading-relaxed">
-                New Jersey's premier golf cart dealership serving Bayville area at 385 Atlantic City Blvd, Bayville, NJ 08721 with quality carts and expert service.
+                North Carolina's premier golf cart dealership serving Raleigh area at Serving Wake County, Raleigh, NC 27601 with quality carts and expert service.
               </p>
             </div>
 
@@ -124,9 +124,9 @@ export default function Footer() {
                 <li><Link href="/policies/staffing-report" className="text-gray-600 hover:text-gray-900 text-sm">Staffing Report</Link></li>
               </ul>
               <div className="space-y-2">
-                <p className="text-gray-900 font-semibold text-sm">Phone: <a href="tel:609-929-0998" className="hover:text-blue-600">609-929-0998</a></p>
-                <p className="text-gray-600 text-sm">Email: info@bayvillegolfcarts.com | bayvillegolfcarts@gmail.com</p>
-                <p className="text-gray-600 text-sm">Address: 385 Atlantic City Blvd, Bayville, NJ 08721</p>
+                <p className="text-gray-900 font-semibold text-sm">Phone: <a href="tel:919-824-1433" className="hover:text-blue-600">919-824-1433</a></p>
+                <p className="text-gray-600 text-sm">Email: info@raleighgolfcarts.com | raleighgolfcarts@gmail.com</p>
+                <p className="text-gray-600 text-sm">Address: Serving Wake County, Raleigh, NC 27601</p>
                 <div className="text-gray-600 text-sm">
                   <p>Mon-Fri: 9AM-5PM</p>
                   <p>Sat: 9AM-5PM</p>
@@ -140,7 +140,7 @@ export default function Footer() {
         {/* Towns Served - Lackawanna County */}
         <div className="border-t border-gray-200 pt-8 mb-8">
           <h3 className="text-lg font-semibold text-gray-900 mb-6 text-center">
-            Bayville area Locations We Serve
+            Raleigh area Locations We Serve
           </h3>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-center">
             {DELAWARE_MUNICIPALITIES_LIST.map((municipality, index) => (
@@ -159,12 +159,12 @@ export default function Footer() {
         <div className="border-t border-gray-200 pt-6">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <div className="text-gray-600 text-sm">
-              © 2025 Bayville Golf Carts. All rights reserved. | 
+              © 2025 Raleigh Golf Carts. All rights reserved. | 
               <Link href="/privacy-policy" className="hover:text-gray-900 ml-1">Privacy Policy</Link> | 
               <Link href="/terms-of-service" className="hover:text-gray-900 ml-1">Terms of Service</Link>
             </div>
             <div className="text-gray-600 text-sm">
-              Bayville Golf Carts - Serving all Bayville area locations with premium golf carts and exceptional service.
+              Raleigh Golf Carts - Serving all Raleigh area locations with premium golf carts and exceptional service.
             </div>
           </div>
         </div>

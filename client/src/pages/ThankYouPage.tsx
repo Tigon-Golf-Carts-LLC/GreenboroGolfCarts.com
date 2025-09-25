@@ -10,9 +10,9 @@ export default function ThankYouPage() {
     <div className="min-h-screen bg-gray-50">
       <SEOHead 
         title="Thank You"
-        description="Thank you for contacting Bayville Golf Carts - we'll respond to your inquiry within 24 hours with expert assistance. Call 1-844-844-6638."
-        keywords="thank you, contact confirmation, Bayville Golf Carts, golf cart inquiry"
-        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 6_1756238390940.jpeg"
+        description="Thank you for contacting Raleigh Golf Carts - we'll respond to your inquiry within 24 hours with expert assistance. Call 919-824-1433."
+        keywords="thank you, contact confirmation, Raleigh Golf Carts, golf cart inquiry"
+        heroBackgroundImage="/attached_assets/Raleigh Golf Carts - Golf Carts In Raleigh North Carolina 6_1756238390940.jpeg"
       />
       
       {/* Hero Section */}
@@ -25,7 +25,7 @@ export default function ThankYouPage() {
             Thank You!
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            We've received your message and appreciate your interest in Bayville Golf Carts.
+            We've received your message and appreciate your interest in Raleigh Golf Carts.
             Our team will respond to your inquiry soon.
           </p>
         </div>
@@ -62,10 +62,10 @@ export default function ThankYouPage() {
                 </p>
                 <div className="space-y-3">
                   <a 
-                    href="tel:1-844-844-6638" 
+                    href="tel:919-824-1433" 
                     className="block text-2xl font-bold text-theme-orange hover:text-orange-300 transition-colors"
                   >
-                    1-844-844-6638
+                    919-824-1433
                   </a>
                   <div className="text-sm text-gray-300">
                     <p>Monday-Friday: 9:00 AM - 5:00 PM</p>
@@ -123,19 +123,19 @@ export default function ThankYouPage() {
               </h2>
               <p className="text-lg text-gray-600 mb-6">
                 Professional golf cart sales, rentals, and service delivered to all 33 Ocean County municipalities - 
-                from Bayville to Toms River and throughout New Jersey shore communities.
+                from Raleigh to Toms River and throughout North Carolina shore communities.
               </p>
               <div className="grid md:grid-cols-2 gap-6 text-left">
                 <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">Bayville Golf Carts</h3>
+                  <h3 className="font-semibold text-gray-900 mb-2">Raleigh Golf Carts</h3>
                   <p className="text-gray-600 text-sm mb-1">Serving Ocean County</p>
-                  <p className="text-gray-600 text-sm mb-1">Bayville, NJ 08721</p>
-                  <p className="text-theme-orange font-semibold">1-844-844-6638</p>
+                  <p className="text-gray-600 text-sm mb-1">Raleigh, NJ 08721</p>
+                  <p className="text-theme-orange font-semibold">919-824-1433</p>
                 </div>
                 <div>
                   <h3 className="font-semibold text-gray-900 mb-2">Service Area Coverage</h3>
                   <p className="text-gray-600 text-sm mb-1">Complete Ocean County</p>
-                  <p className="text-gray-600 text-sm mb-1">Bayville to Seaside Heights</p>
+                  <p className="text-gray-600 text-sm mb-1">Raleigh to Seaside Heights</p>
                   <p className="text-theme-orange font-semibold">Toms River • Beachwood • Berkeley</p>
                 </div>
               </div>

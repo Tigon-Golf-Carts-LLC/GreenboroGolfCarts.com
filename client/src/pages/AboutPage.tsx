@@ -30,33 +30,33 @@ export default function AboutPage() {
   ];
 
   const milestones = [
-    { year: "2008", event: "Bayville Golf Carts founded in Ocean County" },
+    { year: "2008", event: "Raleigh Golf Carts founded in Wake County" },
     { year: "2010", event: "Became authorized EVOLUTION dealer" },
-    { year: "2013", event: "Expanded to serve all Ocean County municipalities" },
+    { year: "2013", event: "Expanded to serve all Wake County municipalities" },
     { year: "2016", event: "Added DENAGO to our brand portfolio" },
-    { year: "2019", event: "Opened expanded service center in Bayville" },
-    { year: "2024", event: "Reached 750+ satisfied customers across New Jersey" }
+    { year: "2019", event: "Opened expanded service center in Raleigh" },
+    { year: "2024", event: "Reached 750+ satisfied customers across North Carolina" }
   ];
 
   return (
     <div className="min-h-screen bg-white">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="About Bayville Golf Carts"
-        description="Learn about Bayville Golf Carts, your trusted New Jersey golf cart dealership with expert team, authorized Denago and Evolution dealer services. Call 1-844-844-6638."
-        keywords="about Bayville Golf Carts, golf cart dealership New Jersey, Denago Evolution dealer, golf cart service team"
-        canonicalUrl="https://bayvillegolfcarts.com/about"
-        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 5_1756238390939.jpeg"
+        title="About Raleigh Golf Carts"
+        description="Learn about Raleigh Golf Carts, your trusted North Carolina golf cart dealership with expert team, authorized Denago and Evolution dealer services. Call 919-824-1433."
+        keywords="about Raleigh Golf Carts, golf cart dealership North Carolina, Denago Evolution dealer, golf cart service team"
+        canonicalUrl="https://raleighgolfcarts.com/about"
+        heroBackgroundImage="/attached_assets/Raleigh Golf Carts - Golf Carts In Raleigh North Carolina 5_1756238390939.jpeg"
       />
       <AllSchemas 
         pageType="about" 
         pageData={{
-          title: "About Bayville Golf Carts",
-          description: "Learn about Bayville Golf Carts, your trusted New Jersey golf cart dealership with expert team, authorized Denago and Evolution dealer services.",
-          url: "https://bayvillegolfcarts.com/about",
+          title: "About Raleigh Golf Carts",
+          description: "Learn about Raleigh Golf Carts, your trusted North Carolina golf cart dealership with expert team, authorized Denago and Evolution dealer services.",
+          url: "https://raleighgolfcarts.com/about",
           breadcrumbs: [
-            { name: "Home", url: "https://bayvillegolfcarts.com/" },
-            { name: "About", url: "https://bayvillegolfcarts.com/about" }
+            { name: "Home", url: "https://raleighgolfcarts.com/" },
+            { name: "About", url: "https://raleighgolfcarts.com/about" }
           ],
           people: [
             {
@@ -85,12 +85,12 @@ export default function AboutPage() {
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("about")}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">
-            About Bayville Golf Carts
+            About Raleigh Golf Carts
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Since 2008, we've been Bayville's premier destination for premium golf carts, 
-            exceptional service, and unmatched customer care. Serving all Ocean County municipalities 
-            across New Jersey with pride and professionalism.
+            Since 2008, we've been Raleigh's premier destination for premium golf carts, 
+            exceptional service, and unmatched customer care. Serving all Wake County municipalities 
+            across North Carolina with pride and professionalism.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
@@ -110,12 +110,12 @@ export default function AboutPage() {
             <div>
               <h2 className="text-4xl font-bold mb-6 text-gray-900">Our Story</h2>
               <p className="text-lg text-gray-600 mb-6">
-                Founded in 2008 in Lackawanna County, Pennsylvania, Lackawanna County Golf Carts began with a simple mission: 
-                to provide high-quality golf carts and exceptional service to customers throughout northeastern Pennsylvania.
+                Founded in 2008 in Wake County, North Carolina, Raleigh Golf Carts began with a simple mission: 
+                to provide high-quality golf carts and exceptional service to customers throughout the Raleigh area.
               </p>
               <p className="text-lg text-gray-600 mb-6">
-                Lackawanna County is home to the vibrant city of Scranton, along with thriving communities like 
-                Dunmore, Carbondale, and Clarks Summit. Our location in the heart of northeastern Pennsylvania drives our commitment to excellence 
+                Wake County is home to the vibrant city of Raleigh, along with thriving communities like 
+                Apex, Cary, and Garner. Our location in the heart of North Carolina drives our commitment to excellence 
                 and serves the outdoor recreation and residential communities throughout the area.
               </p>
               <p className="text-lg text-gray-600 mb-6">
