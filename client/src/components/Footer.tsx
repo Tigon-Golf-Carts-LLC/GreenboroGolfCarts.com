@@ -125,7 +125,7 @@ export default function Footer() {
               </ul>
               <div className="space-y-2">
                 <p className="text-gray-900 font-semibold text-sm">Phone: <a href="tel:919-824-1433" className="hover:text-blue-600">919-824-1433</a></p>
-                <p className="text-gray-600 text-sm">Email: info@raleighgolfcarts.com | raleighgolfcarts@gmail.com</p>
+                <p className="text-gray-600 text-sm">Email: info@raleighgolfcarts.com | raleighgolfcarts.com@gmail.com</p>
                 <p className="text-gray-600 text-sm">Address: Serving Wake County, Raleigh, NC 27601</p>
                 <div className="text-gray-600 text-sm">
                   <p>Mon-Fri: 9AM-5PM</p>

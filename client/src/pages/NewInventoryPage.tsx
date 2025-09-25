@@ -46,10 +46,10 @@ export default function NewInventoryPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Inventory - New & Used | Rehoboth Golf Carts"
-        description="Browse our extensive inventory of new and used golf carts from top brands like DENAGO and EVOLUTION. Find the perfect electric vehicle for your needs in Sussex County, Delaware."
-        keywords="golf cart inventory, new golf carts, used golf carts, DENAGO, EVOLUTION, Sussex County golf carts, Delaware golf carts"
-        canonicalUrl="https://rehobothgolfcarts.com/inventory"
+        title="Raleigh Golf Cart Inventory - New & Used | Raleigh Golf Carts"
+        description="Browse our extensive inventory of new and used golf carts from top brands like DENAGO and EVOLUTION. Find the perfect electric vehicle for your needs in Wake County, North Carolina."
+        keywords="golf cart inventory, new golf carts, used golf carts, DENAGO, EVOLUTION, Wake County golf carts, North Carolina golf carts"
+        canonicalUrl="https://raleighgolfcarts.com/inventory"
         ogImage="/attached_assets/a-photograph-of-a-bright-modern-golf-car_iofSws5mRiCxoMwQwuXw4A_Yv-NWBaTQQ6ofRhClJiiIw_1753454023367.png"
         ogType="website"
       />
@@ -60,7 +60,7 @@ export default function NewInventoryPage() {
           <div className="max-w-7xl mx-auto">
             <div className="text-center">
               <h1 className="text-4xl md:text-5xl font-bold mb-6">
-                Golf Cart Inventory
+                Raleigh Golf Cart Inventory
               </h1>
               <p className="text-xl mb-8 max-w-3xl mx-auto">
                 Discover our extensive selection of premium golf carts from leading brands. 
@@ -246,9 +246,9 @@ export default function NewInventoryPage() {
                   Contact Our Team
                 </Button>
               </Link>
-              <a href="tel:609-929-0998">
+              <a href="tel:919-824-1433">
                 <Button size="lg" className="bg-white text-blue-600 hover:bg-gray-100">
-                  Call 609-929-0998
+                  Call 919-824-1433
                 </Button>
               </a>
             </div>
@@ -265,7 +265,7 @@ export default function NewInventoryPage() {
                   <CardTitle>Call Today</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-2xl font-bold text-blue-600 mb-2">609-929-0998</p>
+                  <p className="text-2xl font-bold text-blue-600 mb-2">919-824-1433</p>
                   <p className="text-gray-600">Speak with our golf cart specialists</p>
                 </CardContent>
               </Card>
@@ -287,11 +287,11 @@ export default function NewInventoryPage() {
               <Card className="text-center">
                 <CardHeader>
                   <MapPin className="w-12 h-12 text-purple-500 mx-auto mb-4" />
-                  <CardTitle>Montgomery County Service</CardTitle>
+                  <CardTitle>Wake County Service</CardTitle>
                 </CardHeader>
                 <CardContent>
                   <p className="text-gray-600">
-                    Delivery and pickup available throughout Montgomery County and surrounding areas.
+                    Delivery and pickup available throughout Wake County and surrounding areas.
                   </p>
                 </CardContent>
               </Card>
