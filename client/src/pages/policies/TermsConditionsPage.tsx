@@ -6,8 +6,8 @@ export default function TermsConditionsPage() {
     <>
       <SEOHead 
         title="Terms & Conditions"
-        description="Read the complete terms and conditions for Bayville Golf Carts with clear rights and responsibilities for purchasing, renting, or servicing golf carts. Call 1-844-844-6638."
-        keywords="terms conditions, Bayville golf carts, New Jersey golf cart terms, legal agreement"
+        description="Read the complete terms and conditions for Raleigh Golf Carts with clear rights and responsibilities for purchasing, renting, or servicing golf carts. Call 919-824-1433."
+        keywords="terms conditions, Raleigh golf carts, North Carolina golf cart terms, legal agreement"
         heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 1_1756238390938.jpeg"
       />
       
@@ -18,7 +18,7 @@ export default function TermsConditionsPage() {
             Terms & Conditions
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Our comprehensive terms and conditions for golf cart sales, rentals, and services in Bayville, New Jersey.
+            Our comprehensive terms and conditions for golf cart sales, rentals, and services in Raleigh, North Carolina.
           </p>
         </div>
       </section>
@@ -34,7 +34,7 @@ export default function TermsConditionsPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Agreement Overview</h2>
               <p className="mb-6">
-                These Terms & Conditions ("Terms") govern your use of services provided by Bayville Golf Carts, 
+                These Terms & Conditions ("Terms") govern your use of services provided by Raleigh Golf Carts, 
                 including golf cart sales, rentals, service, and related products. By engaging with our services, 
                 you agree to be bound by these Terms.
               </p>
@@ -46,7 +46,7 @@ export default function TermsConditionsPage() {
                 <li>Prices are subject to change without notice until purchase is finalized</li>
                 <li>Payment terms must be agreed upon prior to delivery</li>
                 <li>Title transfer occurs upon full payment completion</li>
-                <li>New Jersey sales tax applies to all purchases</li>
+                <li>North Carolina sales tax applies to all purchases</li>
               </ul>
 
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Warranties and Returns</h3>

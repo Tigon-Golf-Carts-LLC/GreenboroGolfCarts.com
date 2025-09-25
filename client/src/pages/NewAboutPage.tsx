@@ -4,8 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { Users, Award, Target, Heart, Phone, Mail, MapPin, Calendar } from "lucide-react";
 import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
-import { DELAWARE_MUNICIPALITIES_LIST, type Municipality } from "../data/allDelawareMunicipalities";
-import { DELAWARE_COUNTIES } from "../data/delawareCounties";
+import { RALEIGH_AREA_LOCATIONS, type Municipality } from "../data/raleighAreaLocations";
 import heroImage from "@assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 
@@ -15,7 +14,7 @@ export default function NewAboutPage() {
       name: "Michael Thompson",
       role: "Owner & General Manager",
       experience: "15+ years in recreational vehicle sales",
-      description: "Passionate about providing all Bayville area communities with the best golf cart experience throughout New Jersey."
+      description: "Passionate about providing all Raleigh area communities with the best golf cart experience throughout North Carolina."
     },
     {
       name: "Sarah Martinez",
@@ -51,7 +50,7 @@ export default function NewAboutPage() {
     {
       icon: Target,
       title: "Local Focus",
-      description: "Proud to serve all Delaware counties with personalized, community-focused service."
+      description: "Proud to serve all Wake County and surrounding areas with personalized, community-focused service."
     },
     {
       icon: Heart,
@@ -63,10 +62,10 @@ export default function NewAboutPage() {
   return (
     <>
       <SEOHead 
-        title="About Bayville Golf Carts - Your Premier Bayville area Golf Cart Dealer"
-        description="Learn about Bayville Golf Carts, New Jersey's trusted golf cart dealer serving Bayville area with premium DENAGO and EVOLUTION vehicles at 385 Atlantic City Blvd, Bayville, NJ 08721."
-        keywords="Bayville golf carts, about us, golf cart dealer New Jersey, DENAGO dealer, EVOLUTION dealer, Bayville NJ"
-        canonicalUrl="https://bayvillegolfcarts.com/about"
+        title="About Raleigh Golf Carts - Your Premier Wake County Golf Cart Dealer"
+        description="Learn about Raleigh Golf Carts, North Carolina's trusted golf cart dealer serving Raleigh area with premium DENAGO and EVOLUTION vehicles. Serving Wake County and surrounding areas."
+        keywords="Raleigh golf carts, about us, golf cart dealer North Carolina, DENAGO dealer, EVOLUTION dealer, Wake County NC"
+        canonicalUrl="https://raleighgolfcarts.com/about"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
         ogType="website"
       />
@@ -76,12 +75,12 @@ export default function NewAboutPage() {
         <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat overflow-hidden" style={getHeroBackgroundStyle("about")}>
           <div className="max-w-7xl mx-auto text-center">
             <h1 className="text-4xl md:text-6xl font-bold mb-6 drop-shadow-lg">
-              About Delaware Golf Carts
+              About Raleigh Golf Carts
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto drop-shadow-md">
-              Since 2010, we've been Delaware's premier destination for premium golf carts, 
+              Since 2015, we've been the Raleigh area's premier destination for premium golf carts, 
               exceptional service, and unmatched customer care. Serving all municipalities 
-              across New Castle, Kent, and Sussex Counties with pride and professionalism.
+              across Wake County and surrounding North Carolina areas with pride and professionalism.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
@@ -106,45 +105,45 @@ export default function NewAboutPage() {
                 <h2 className="text-3xl font-bold text-gray-900 mb-6">Our Story</h2>
                 <div className="space-y-4 text-gray-600">
                   <p>
-                    Founded in 2010 in Delaware, Delaware Golf Carts began with a simple mission: 
-                    to provide high-quality golf carts and exceptional service to customers throughout all 
-                    of Delaware's three counties and diverse communities.
+                    Founded in 2015 in Raleigh, Raleigh Golf Carts began with a simple mission: 
+                    to provide high-quality golf carts and exceptional service to customers throughout 
+                    Wake County and the greater Raleigh metropolitan area's diverse communities.
                   </p>
                   <p>
-                    Delaware stands as a unique state with just three counties, encompassing 
-                    everything from Wilmington's urban energy in New Castle County to Dover's political center in Kent County, and from the 
-                    famous resort communities of Rehoboth Beach and Bethany Beach to historic towns like Lewes and New Castle.
+                    The Raleigh area stands as the heart of North Carolina's Research Triangle, encompassing 
+                    everything from downtown Raleigh's vibrant urban energy to Durham's academic excellence, and from 
+                    the thriving suburban communities of Cary and Apex to the historic charm of Wake Forest.
                   </p>
                   <p>
-                    Delaware holds a special place in American history as the "First State" to ratify the Constitution, with communities like Lewes being 
-                    the "First Town in the First State." Today, Delaware is equally 
-                    renowned for its pristine beaches, championship golf courses, beautiful communities from Wilmington to the coast, and thriving businesses that appreciate 
-                    premium recreational vehicles.
+                    North Carolina's capital region holds a special place as a center of innovation and Southern hospitality, 
+                    with communities throughout Wake County representing the perfect blend of modern growth and traditional values. 
+                    Today, the Raleigh area is renowned for its excellent golf courses, beautiful neighborhoods, 
+                    world-class universities, and thriving businesses that appreciate premium recreational vehicles.
                   </p>
                   <p>
-                    With Delaware's excellent highway system including I-95, Route 1, and Route 13, 
-                    and the state's beautiful coastal and inland communities from Wilmington to Rehoboth Beach, Delaware attracts residents and visitors who 
+                    With excellent transportation including I-40, I-440, and I-540, plus the area's beautiful 
+                    parks and golf communities from North Raleigh to Holly Springs, the region attracts residents and visitors who 
                     demand excellence in every aspect of their lives—including their golf cart experience.
                   </p>
                   <p>
-                    From the beach towns of Dewey Beach and Ocean View to the urban centers of Wilmington and Dover, we proudly serve all 
-                    Delaware municipalities with premium EVOLUTION and DENAGO golf carts, understanding that our customers expect nothing 
-                    less than the finest quality and service throughout the First State.
+                    From the growing communities of Garner and Knightdale to the established areas of Cary and Morrisville, we proudly serve all 
+                    Wake County municipalities with premium EVOLUTION and DENAGO golf carts, understanding that our customers expect nothing 
+                    less than the finest quality and service throughout North Carolina's capital region.
                   </p>
                 </div>
 
                 <div className="mt-8 grid grid-cols-3 gap-4">
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-theme-orange">15+</div>
-                    <div className="text-sm text-gray-600">Years Serving Delaware</div>
+                    <div className="text-2xl font-bold text-theme-orange">9+</div>
+                    <div className="text-sm text-gray-600">Years Serving Raleigh</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-theme-orange">1000+</div>
+                    <div className="text-2xl font-bold text-theme-orange">750+</div>
                     <div className="text-sm text-gray-600">Satisfied Customers</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-theme-orange">{DELAWARE_MUNICIPALITIES_LIST.length}</div>
-                    <div className="text-sm text-gray-600">Municipalities Served</div>
+                    <div className="text-2xl font-bold text-theme-orange">{RALEIGH_AREA_LOCATIONS.length}</div>
+                    <div className="text-sm text-gray-600">Areas Served</div>
                   </div>
                 </div>
               </div>
@@ -152,24 +151,24 @@ export default function NewAboutPage() {
               <div className="relative">
                 <div className="w-full h-64 sm:h-80 md:h-96 rounded-2xl overflow-hidden shadow-lg">
                   <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12192!2d-74.1569!3d39.9106!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zQmF5dmlsbGUlMkMlMjBOZXclMjBKZXJzZXklMjAwODcyMQ!5e0!3m2!1sen!2sus!4v${Date.now()}!5m2!1sen!2sus"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12192!2d-78.6382!3d35.7796!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zUmFsZWlnaCUyQyUyME5vcnRoJTIwQ2Fyb2xpbmElMjAyNzYwMQ!5e0!3m2!1sen!2sus!4v${Date.now()}!5m2!1sen!2sus"
                     width="100%"
                     height="100%"
                     style={{ border: 0 }}
                     allowFullScreen
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
-                    title="Bayville, New Jersey Service Area Map"
+                    title="Raleigh, North Carolina Service Area Map"
                   ></iframe>
                 </div>
                 <div className="mt-6 text-center">
-                  <h3 className="text-xl font-semibold mb-2 text-gray-900">Delaware Golf Carts Service</h3>
+                  <h3 className="text-xl font-semibold mb-2 text-gray-900">Raleigh Golf Carts Service</h3>
                   <div className="grid md:grid-cols-1 gap-4 text-sm">
                     <div className="bg-white p-4 rounded-lg shadow">
-                      <h4 className="font-semibold text-theme-orange">Delaware Golf Carts</h4>
-                      <p className="text-gray-600">Serving all Delaware counties</p>
-                      <p className="text-gray-700">609-929-0998</p>
-                      <p className="text-gray-600">info@delawaregolfcarts.com</p>
+                      <h4 className="font-semibold text-theme-orange">Raleigh Golf Carts</h4>
+                      <p className="text-gray-600">Serving all Wake County areas</p>
+                      <p className="text-gray-700">919-824-1433</p>
+                      <p className="text-gray-600">info@raleighgolfcarts.com</p>
                     </div>
                   </div>
                 </div>
@@ -237,52 +236,52 @@ export default function NewAboutPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold text-gray-900 mb-4">Our Service Area</h2>
-              <p className="text-lg text-gray-600">Proudly serving all of Sussex County, Delaware</p>
+              <p className="text-lg text-gray-600">Proudly serving all of Wake County and surrounding North Carolina areas</p>
             </div>
 
             <div className="grid md:grid-cols-3 gap-6 mb-12">
               <Card className="text-center">
                 <CardHeader>
                   <MapPin className="w-12 h-12 text-theme-orange mx-auto mb-4" />
-                  <CardTitle>Northern Sussex County</CardTitle>
+                  <CardTitle>North Wake County</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-600 mb-4">Milford, Milton, Ellendale, and northern inland communities</p>
-                  <Badge variant="secondary">9 Municipalities</Badge>
+                  <p className="text-gray-600 mb-4">Wake Forest, Rolesville, Wendell, and northern communities</p>
+                  <Badge variant="secondary">12 Areas</Badge>
                 </CardContent>
               </Card>
 
               <Card className="text-center">
                 <CardHeader>
                   <MapPin className="w-12 h-12 text-theme-orange mx-auto mb-4" />
-                  <CardTitle>Central Sussex County</CardTitle>
+                  <CardTitle>Central Raleigh Area</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-600 mb-4">Georgetown, Seaford, Bridgeville, and central Delaware towns</p>
-                  <Badge variant="secondary">9 Municipalities</Badge>
+                  <p className="text-gray-600 mb-4">Downtown Raleigh, Midtown, East Raleigh, and central areas</p>
+                  <Badge variant="secondary">15 Areas</Badge>
                 </CardContent>
               </Card>
 
               <Card className="text-center">
                 <CardHeader>
                   <MapPin className="w-12 h-12 text-theme-orange mx-auto mb-4" />
-                  <CardTitle>Delaware Coastal Region</CardTitle>
+                  <CardTitle>South Wake County</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-600 mb-4">Rehoboth Beach, Bethany Beach, Lewes, and all coastal communities</p>
-                  <Badge variant="secondary">9 Municipalities</Badge>
+                  <p className="text-gray-600 mb-4">Cary, Apex, Holly Springs, Garner, and southern communities</p>
+                  <Badge variant="secondary">18 Areas</Badge>
                 </CardContent>
               </Card>
             </div>
 
             <div className="bg-white p-8 rounded-2xl shadow-lg">
-              <h3 className="text-2xl font-bold text-center mb-6">Complete Sussex County Coverage</h3>
+              <h3 className="text-2xl font-bold text-center mb-6">Complete Wake County Coverage</h3>
               <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4 text-sm text-gray-600">
-                {DELAWARE_MUNICIPALITIES_LIST.map((municipality: Municipality, index: number) => (
+                {RALEIGH_AREA_LOCATIONS.map((municipality: Municipality, index: number) => (
                   <div key={index} className="text-center py-2">
                     <Link href={municipality.url}>
                       <span className="text-theme-orange font-medium hover:text-orange-600 cursor-pointer transition-colors">
-                        {municipality.name} {municipality.type}
+                        {municipality.name}
                       </span>
                     </Link>
                   </div>
@@ -296,7 +295,7 @@ export default function NewAboutPage() {
         <section className="py-16 bg-theme-primary text-white">
           <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl font-bold mb-6">
-              Ready to Experience the Rehoboth Golf Carts Difference?
+              Ready to Experience the Raleigh Golf Carts Difference?
             </h2>
             <p className="text-xl mb-8">
               Join thousands of satisfied customers who trust us for their golf cart needs.
@@ -307,9 +306,9 @@ export default function NewAboutPage() {
                   Contact Us Today
                 </Button>
               </Link>
-              <a href="tel:609-929-0998">
+              <a href="tel:919-824-1433">
                 <Button size="lg" className="bg-white text-theme-primary hover:bg-gray-100">
-                  Call 609-929-0998
+                  Call 919-824-1433
                 </Button>
               </a>
             </div>
@@ -326,7 +325,7 @@ export default function NewAboutPage() {
                   <CardTitle>Call Us</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-2xl font-bold text-theme-orange mb-2">609-929-0998</p>
+                  <p className="text-2xl font-bold text-theme-orange mb-2">919-824-1433</p>
                   <p className="text-gray-600">Available 7 days a week</p>
                 </CardContent>
               </Card>
@@ -337,8 +336,8 @@ export default function NewAboutPage() {
                   <CardTitle>Email Us</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-lg font-medium text-theme-orange mb-2">info@bayvillegolfcarts.com</p>
-                  <p className="text-sm text-theme-orange">bayvillegolfcarts@gmail.com</p>
+                  <p className="text-lg font-medium text-theme-orange mb-2">info@raleighgolfcarts.com</p>
+                  <p className="text-sm text-theme-orange">raleighgolfcarts@gmail.com</p>
                   <p className="text-gray-600">Quick response guaranteed</p>
                 </CardContent>
               </Card>
@@ -363,7 +362,7 @@ export default function NewAboutPage() {
                   <CardTitle>Service Area</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-600">All 24 Luzerne County municipalities plus delivery service</p>
+                  <p className="text-gray-600">All Wake County areas plus 40-mile radius delivery service</p>
                 </CardContent>
               </Card>
             </div>

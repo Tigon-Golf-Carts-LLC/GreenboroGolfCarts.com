@@ -6,8 +6,8 @@ export default function RentalPolicyPage() {
     <>
       <SEOHead 
         title="Rental Policy"
-        description="Complete golf cart rental policy for Bayville Golf Carts with requirements, responsibilities, insurance and terms for New Jersey golf cart rentals. Call 1-844-844-6638."
-        keywords="rental policy, golf cart rental, Bayville NJ rentals, New Jersey golf cart rental policy"
+        description="Complete golf cart rental policy for Raleigh Golf Carts with requirements, responsibilities, insurance and terms for North Carolina golf cart rentals. Call 919-824-1433."
+        keywords="rental policy, golf cart rental, Raleigh NC rentals, North Carolina golf cart rental policy"
         heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 3_1756238390939.jpeg"
       />
       
@@ -18,7 +18,7 @@ export default function RentalPolicyPage() {
             Rental Policy
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Complete golf cart rental terms, requirements, and responsibilities for Bayville, New Jersey.
+            Complete golf cart rental terms, requirements, and responsibilities for Raleigh, North Carolina.
           </p>
         </div>
       </section>

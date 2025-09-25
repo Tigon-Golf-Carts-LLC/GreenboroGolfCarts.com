@@ -5,9 +5,9 @@ export default function FeedbackPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Feedback Policy | Lackawanna County Golf Carts"
-        description="Learn how to provide feedback to Lackawanna County Golf Carts. Our commitment to customer feedback, review process, and continuous improvement in Pennsylvania."
-        keywords="feedback policy, customer feedback, Lackawanna County golf carts, customer service policy"
+        title="Feedback Policy | Raleigh Golf Carts"
+        description="Learn how to provide feedback to Raleigh Golf Carts. Our commitment to customer feedback, review process, and continuous improvement in North Carolina."
+        keywords="feedback policy, customer feedback, Raleigh golf carts, customer service policy"
       />
       
       {/* Hero Section */}
@@ -17,7 +17,7 @@ export default function FeedbackPolicyPage() {
             Feedback Policy
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Your feedback drives our continuous improvement and helps us provide exceptional service throughout Pennsylvania.
+            Your feedback drives our continuous improvement and helps us provide exceptional service throughout North Carolina.
           </p>
         </div>
       </section>
@@ -33,9 +33,9 @@ export default function FeedbackPolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Our Commitment to Customer Feedback</h2>
               <p className="mb-6">
-                At Lackawanna County Golf Carts, we value every customer's voice. Your feedback drives our 
+                At Raleigh Golf Carts, we value every customer's voice. Your feedback drives our 
                 continuous improvement efforts and helps us provide exceptional service throughout 
-                Pennsylvania. This policy outlines how we collect, process, and act on customer feedback.
+                North Carolina. This policy outlines how we collect, process, and act on customer feedback.
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Types of Feedback We Welcome</h2>
@@ -69,9 +69,9 @@ export default function FeedbackPolicyPage() {
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">How to Provide Feedback</h2>
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Direct Communication Channels</h3>
               <ul className="list-disc pl-6 mb-6">
-                <li><strong>Email:</strong> info@lackawannagolfcarts.com</li>
-                <li><strong>Phone:</strong> 609-929-0998</li>
-                <li><strong>In-Person:</strong> Any TIGON Golf Carts location</li>
+                <li><strong>Email:</strong> info@raleighgolfcarts.com</li>
+                <li><strong>Phone:</strong> 919-824-1433</li>
+                <li><strong>In-Person:</strong> Our Raleigh location</li>
                 <li><strong>Mail:</strong> Written feedback to our business addresses</li>
                 <li><strong>Website:</strong> Contact form and feedback sections</li>
               </ul>

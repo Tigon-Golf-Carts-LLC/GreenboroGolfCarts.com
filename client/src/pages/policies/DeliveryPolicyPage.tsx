@@ -6,8 +6,8 @@ export default function DeliveryPolicyPage() {
     <>
       <SEOHead 
         title="Delivery Policy"
-        description="Learn about comprehensive delivery options, fees and policies for golf cart purchases and rentals in Bayville, New Jersey with professional service. Call 1-844-844-6638."
-        keywords="delivery policy, golf cart delivery, Bayville NJ delivery, New Jersey golf cart shipping"
+        description="Learn about comprehensive delivery options, fees and policies for golf cart purchases and rentals in Raleigh, North Carolina with professional service. Call 919-824-1433."
+        keywords="delivery policy, golf cart delivery, Raleigh NC delivery, North Carolina golf cart shipping"
         heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 5_1756238390939.jpeg"
       />
       
@@ -18,7 +18,7 @@ export default function DeliveryPolicyPage() {
             Delivery Policy
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Comprehensive delivery services throughout New Jersey and surrounding areas for golf cart sales and rentals.
+            Comprehensive delivery services throughout North Carolina and surrounding areas for golf cart sales and rentals.
           </p>
         </div>
       </section>
@@ -34,7 +34,7 @@ export default function DeliveryPolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Delivery Overview</h2>
               <p className="mb-6">
-                Bayville Golf Carts offers comprehensive delivery services throughout New Jersey 
+                Raleigh Golf Carts offers comprehensive delivery services throughout North Carolina 
                 and surrounding areas. Our delivery policy ensures safe, timely, and professional 
                 transport of your golf cart purchase or rental.
               </p>
@@ -43,9 +43,9 @@ export default function DeliveryPolicyPage() {
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Free Delivery Zone</h3>
               <p className="mb-4">Complimentary delivery within:</p>
               <ul className="list-disc pl-6 mb-6">
-                <li>All Lackawanna County municipalities (39 locations)</li>
-                <li>20-mile radius from TIGON Golf Carts Pocono location</li>
-                <li>15-mile radius from TIGON Golf Carts Scranton location</li>
+                <li>All Wake County municipalities</li>
+                <li>40-mile radius from Raleigh Golf Carts location</li>
+                <li>Raleigh, Durham, Cary, Apex, and surrounding areas</li>
                 <li>Minimum purchase of $5,000 for golf cart sales</li>
                 <li>All rental deliveries within city limits</li>
               </ul>
@@ -53,10 +53,10 @@ export default function DeliveryPolicyPage() {
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Extended Delivery Zone</h3>
               <p className="mb-4">Delivery available with fees to:</p>
               <ul className="list-disc pl-6 mb-6">
-                <li>Philadelphia and surrounding counties</li>
-                <li>Lancaster County</li>
-                <li>Lehigh Valley region</li>
-                <li>Central Pennsylvania locations</li>
+                <li>Research Triangle Park region</li>
+                <li>Charlotte and surrounding areas</li>
+                <li>Greensboro and Triad region</li>
+                <li>Eastern North Carolina locations</li>
                 <li>Fee: $6 per mile beyond free delivery zone</li>
               </ul>
 

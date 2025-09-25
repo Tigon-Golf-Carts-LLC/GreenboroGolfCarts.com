@@ -5,9 +5,9 @@ export default function DiversityPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Diversity Policy | Lackawanna County Golf Carts"
-        description="Learn about Lackawanna County Golf Carts' commitment to diversity, equity, and inclusion in our Pennsylvania workplace and customer service practices."
-        keywords="diversity policy, equity inclusion, Lackawanna County golf carts, workplace diversity Pennsylvania"
+        title="Diversity Policy | Raleigh Golf Carts"
+        description="Learn about Raleigh Golf Carts' commitment to diversity, equity, and inclusion in our North Carolina workplace and customer service practices."
+        keywords="diversity policy, equity inclusion, Raleigh golf carts, workplace diversity North Carolina"
       />
       
       {/* Hero Section */}
@@ -33,10 +33,10 @@ export default function DiversityPolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Our Commitment to Diversity</h2>
               <p className="mb-6">
-                Lackawanna County Golf Carts is committed to fostering a diverse, equitable, and inclusive 
+                Raleigh Golf Carts is committed to fostering a diverse, equitable, and inclusive 
                 environment for all employees, customers, and business partners. We believe that 
                 diversity strengthens our organization and enhances our ability to serve the 
-                Pennsylvania community effectively.
+                North Carolina community effectively.
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Core Values and Principles</h2>
@@ -59,7 +59,7 @@ export default function DiversityPolicyPage() {
               </ul>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Protected Characteristics</h2>
-              <p className="mb-4">Lackawanna County Golf Carts prohibits discrimination based on:</p>
+              <p className="mb-4">Raleigh Golf Carts prohibits discrimination based on:</p>
               <ul className="list-disc pl-6 mb-6">
                 <li>Race, color, and ethnicity</li>
                 <li>National origin and ancestry</li>

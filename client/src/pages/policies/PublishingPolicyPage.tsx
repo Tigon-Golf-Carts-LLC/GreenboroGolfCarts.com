@@ -5,9 +5,9 @@ export default function PublishingPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Publishing Policy | Lackawanna County Golf Carts"
-        description="Learn about Lackawanna County Golf Carts' content publishing standards, guidelines for user-generated content, and editorial policies for our Pennsylvania website."
-        keywords="publishing policy, content policy, Lackawanna County golf carts, editorial guidelines"
+        title="Publishing Policy | Raleigh Golf Carts"
+        description="Learn about Raleigh Golf Carts' content publishing standards, guidelines for user-generated content, and editorial policies for our North Carolina website."
+        keywords="publishing policy, content policy, Raleigh golf carts, editorial guidelines"
       />
       
       {/* Hero Section */}
@@ -33,9 +33,9 @@ export default function PublishingPolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Content Publishing Standards</h2>
               <p className="mb-6">
-                Lackawanna County Golf Carts maintains high standards for all content published on our website, 
+                Raleigh Golf Carts maintains high standards for all content published on our website, 
                 social media channels, and marketing materials. This policy ensures accuracy, professionalism, 
-                and compliance with Pennsylvania business regulations.
+                and compliance with North Carolina business regulations.
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Editorial Guidelines</h2>

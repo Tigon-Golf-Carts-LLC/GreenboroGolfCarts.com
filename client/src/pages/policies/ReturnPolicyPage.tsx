@@ -6,8 +6,8 @@ export default function ReturnPolicyPage() {
     <>
       <SEOHead 
         title="Return Policy"
-        description="Learn about Bayville Golf Carts return policy for golf cart purchases, accessories and parts with clear conditions, timelines and procedures. Call 1-844-844-6638."
-        keywords="return policy, golf cart returns, Bayville golf carts, refund policy New Jersey"
+        description="Learn about Raleigh Golf Carts return policy for golf cart purchases, accessories and parts with clear conditions, timelines and procedures. Call 919-824-1433."
+        keywords="return policy, golf cart returns, Raleigh golf carts, refund policy North Carolina"
         heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 2_1756238390939.jpeg"
       />
       
@@ -18,7 +18,7 @@ export default function ReturnPolicyPage() {
             Return Policy
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Learn about our return policy for golf carts, parts, and accessories purchased from Lackawanna County Golf Carts.
+            Learn about our return policy for golf carts, parts, and accessories purchased from Raleigh Golf Carts.
           </p>
         </div>
       </section>
@@ -34,9 +34,9 @@ export default function ReturnPolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">General Return Policy</h2>
               <p className="mb-6">
-                At Lackawanna County Golf Carts, we strive for complete customer satisfaction. This return policy 
+                At Raleigh Golf Carts, we strive for complete customer satisfaction. This return policy 
                 outlines the conditions and procedures for returns on golf carts, parts, and accessories 
-                purchased from our Pennsylvania locations.
+                purchased from our North Carolina location.
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Golf Cart Returns</h2>
