@@ -2,7 +2,7 @@ import { useEffect } from 'react';
 
 interface LocationSchemaProps {
   municipalityName: string;
-  municipalityType: 'Borough' | 'Township';
+  municipalityType: 'Borough' | 'Township' | 'Town' | 'City' | 'Area';
   pageType?: 'location' | 'rental';
   latitude?: string;
   longitude?: string;
@@ -12,24 +12,24 @@ export default function LocationSchema({
   municipalityName, 
   municipalityType, 
   pageType = 'location',
-  latitude = "39.9106",
-  longitude = "-74.1569"
+  latitude = "35.7796",
+  longitude = "-78.6382"
 }: LocationSchemaProps) {
   useEffect(() => {
     const baseStructuredData = {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
-      "name": `Bayville Golf Carts - ${municipalityName} ${municipalityType}`,
-      "description": `Professional golf cart sales, service, and rentals serving ${municipalityName} ${municipalityType}, New Jersey. Premium DENAGO and Evolution electric golf carts available.`,
-      "url": `https://bayvillegolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
-      "logo": "https://bayvillegolfcarts.com/attached_assets/Bayville_Golf_Carts_logo.png",
-      "image": "https://bayvillegolfcarts.com/attached_assets/Bayville_Golf_Carts_logo.png",
-      "telephone": "609-929-0998",
-      "email": "info@bayvillegolfcarts.com",
+      "name": `Raleigh Golf Carts - ${municipalityName} ${municipalityType}`,
+      "description": `Professional golf cart sales, service, and rentals serving ${municipalityName} ${municipalityType}, North Carolina. Premium DENAGO and Evolution electric golf carts available.`,
+      "url": `https://raleighgolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
+      "logo": "https://raleighgolfcarts.com/attached_assets/Raleigh_Golf_Carts_logo.png",
+      "image": "https://raleighgolfcarts.com/attached_assets/Raleigh_Golf_Carts_logo.png",
+      "telephone": "919-803-4500",
+      "email": "info@raleighgolfcarts.com",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": municipalityName,
-        "addressRegion": "NJ",
+        "addressRegion": "NC",
         "addressCountry": "US"
       },
       "geo": {
@@ -42,10 +42,10 @@ export default function LocationSchema({
         "name": `${municipalityName} ${municipalityType}`,
         "containedInPlace": {
           "@type": "AdministrativeArea",
-          "name": "Ocean County",
+          "name": "Wake County",
           "containedInPlace": {
             "@type": "State",
-            "name": "New Jersey"
+            "name": "North Carolina"
           }
         }
       },
@@ -96,8 +96,8 @@ export default function LocationSchema({
         ...baseStructuredData,
         "@type": ["LocalBusiness", "RentalCarAgency"],
         "name": `Golf Cart Rentals - ${municipalityName} ${municipalityType}`,
-        "description": `Professional golf cart rentals in ${municipalityName} ${municipalityType}, Bayville area. Daily, weekly, and monthly rental options available for events, recreation, and personal use.`,
-        "url": `https://bayvillegolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-rentals`,
+        "description": `Professional golf cart rentals in ${municipalityName} ${municipalityType}, Raleigh area. Daily, weekly, and monthly rental options available for events, recreation, and personal use.`,
+        "url": `https://raleighgolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-rentals`,
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
           "name": `Golf Cart Rental Services in ${municipalityName} ${municipalityType}`,

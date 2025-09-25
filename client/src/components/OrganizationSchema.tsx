@@ -9,25 +9,25 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
     const baseStructuredData = {
       "@context": "https://schema.org",
       "@type": "Organization",
-      "name": "Bayville Golf Carts",
-      "description": "Premier golf cart dealership in Bayville, New Jersey specializing in electric golf carts, sales, service, rentals, and financing serving Bayville, Toms River, Seaside Heights, and all Bayville area communities.",
-      "url": "https://bayvillegolfcarts.com",
-      "logo": "https://bayvillegolfcarts.com/attached_assets/Bayville_Golf_Carts_logo.png",
-      "image": "https://bayvillegolfcarts.com/attached_assets/Bayville_Golf_Carts_logo.png",
-      "telephone": "609-929-0998",
-      "email": "info@bayvillegolfcarts.com",
+      "name": "Raleigh Golf Carts",
+      "description": "Premier golf cart dealership in Raleigh, North Carolina specializing in electric golf carts, sales, service, rentals, and financing serving Raleigh, Wake County, Durham, and all Raleigh area communities.",
+      "url": "https://raleighgolfcarts.com",
+      "logo": "https://raleighgolfcarts.com/attached_assets/Raleigh_Golf_Carts_logo.png",
+      "image": "https://raleighgolfcarts.com/attached_assets/Raleigh_Golf_Carts_logo.png",
+      "telephone": "919-803-4500",
+      "email": "info@raleighgolfcarts.com",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "385 Atlantic City Blvd",
-        "addressLocality": "Bayville",
-        "addressRegion": "NJ",
-        "postalCode": "08721",
+        "streetAddress": "Serving Wake County",
+        "addressLocality": "Raleigh",
+        "addressRegion": "NC",
+        "postalCode": "27601",
         "addressCountry": "US"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "39.9090",
-        "longitude": "-74.1521"
+        "latitude": "35.7796",
+        "longitude": "-78.6382"
       },
       "openingHours": [
         "Mo-Fr 09:00-18:00",
@@ -35,7 +35,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
       ],
       "serviceArea": {
         "@type": "AdministrativeArea",
-        "name": "Bayville, New Jersey"
+        "name": "Raleigh, North Carolina"
       },
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
@@ -99,9 +99,9 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
         "worstRating": "1"
       },
       "sameAs": [
-        "https://www.facebook.com/bayvillegolfcarts",
-        "https://www.instagram.com/bayvillegolfcarts",
-        "https://www.linkedin.com/company/bayvillegolfcarts"
+        "https://www.facebook.com/raleighgolfcarts",
+        "https://www.instagram.com/raleighgolfcarts",
+        "https://www.linkedin.com/company/raleighgolfcarts"
       ]
     };
 
@@ -121,7 +121,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
         "@type": "Organization",
         "contactPoint": {
           "@type": "ContactPoint",
-          "telephone": "609-929-0998",
+          "telephone": "919-803-4500",
           "contactType": "customer service",
           "availableLanguage": "English"
         }
@@ -132,7 +132,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
         "@type": "Organization",
         "provider": {
           "@type": "Organization",
-          "name": "Bayville Golf Carts"
+          "name": "Raleigh Golf Carts"
         }
       } as any;
     }

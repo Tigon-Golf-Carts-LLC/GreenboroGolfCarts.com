@@ -24,22 +24,22 @@ interface LocalBusinessSchemaProps {
 }
 
 export default function LocalBusinessSchema({
-  name = "Bayville Golf Carts",
-  description = "Premier golf cart dealership in Bayville, New Jersey specializing in electric golf carts, sales, service, rentals, and financing.",
+  name = "Raleigh Golf Carts",
+  description = "Premier golf cart dealership in Raleigh, North Carolina specializing in electric golf carts, sales, service, rentals, and financing.",
   address = {
-    streetAddress: "Serving Ocean County",
-    addressLocality: "Bayville",
-    addressRegion: "NJ",
-    postalCode: "08721",
+    streetAddress: "Serving Wake County",
+    addressLocality: "Raleigh",
+    addressRegion: "NC",
+    postalCode: "27601",
     addressCountry: "US"
   },
   geo = {
-    latitude: "39.9106",
-    longitude: "-74.1569"
+    latitude: "35.7796",
+    longitude: "-78.6382"
   },
-  telephone = "1-844-844-6638",
-  email = "info@bayvillegolfcarts.com",
-  url = "https://bayvillegolfcarts.com",
+  telephone = "919-803-4500",
+  email = "info@raleighgolfcarts.com",
+  url = "https://raleighgolfcarts.com",
   openingHours = [
     "Mo-Fr 09:00-18:00",
     "Sa 09:00-17:00",
@@ -47,7 +47,7 @@ export default function LocalBusinessSchema({
   ],
   paymentAccepted = ["Cash", "Credit Card", "Debit Card", "Check", "Financing"],
   businessType = "Golf Cart Dealership",
-  areaServed = "Ocean County, NJ"
+  areaServed = "Wake County, NC"
 }: LocalBusinessSchemaProps) {
   useEffect(() => {
     const structuredData = {
@@ -57,13 +57,13 @@ export default function LocalBusinessSchema({
       "description": description,
       "image": {
         "@type": "ImageObject",
-        "url": "https://lackawannagolfcarts.com/logo.png",
+        "url": "https://raleighgolfcarts.com/logo.png",
         "width": 400,
         "height": 400
       },
       "logo": {
         "@type": "ImageObject",
-        "url": "https://lackawannagolfcarts.com/logo.png",
+        "url": "https://raleighgolfcarts.com/logo.png",
         "width": 400,
         "height": 400
       },
@@ -106,9 +106,9 @@ export default function LocalBusinessSchema({
         "name": areaServed
       },
       "sameAs": [
-        "https://www.facebook.com/lehighgolfcarts",
-        "https://twitter.com/lehighgolfcarts",
-        "https://www.instagram.com/lehighgolfcarts"
+        "https://www.facebook.com/raleighgolfcarts",
+        "https://twitter.com/raleighgolfcarts",
+        "https://www.instagram.com/raleighgolfcarts"
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",

@@ -7,9 +7,9 @@ interface WebsiteSchemaProps {
 }
 
 export default function WebsiteSchema({ 
-  url = "https://bayvillegolfcarts.com",
-  name = "Bayville Golf Carts",
-  description = "Premier golf cart dealership in Bayville, New Jersey"
+  url = "https://raleighgolfcarts.com",
+  name = "Raleigh Golf Carts",
+  description = "Premier golf cart dealership in Raleigh, North Carolina"
 }: WebsiteSchemaProps) {
   useEffect(() => {
     const structuredData = {
@@ -20,10 +20,10 @@ export default function WebsiteSchema({
       "url": url,
       "publisher": {
         "@type": "Organization",
-        "name": "Bayville Golf Carts",
+        "name": "Raleigh Golf Carts",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://bayvillegolfcarts.com/logo.png",
+          "url": "https://raleighgolfcarts.com/logo.png",
           "width": 400,
           "height": 400
         }
@@ -37,9 +37,9 @@ export default function WebsiteSchema({
         "query-input": "required name=search_term_string"
       },
       "sameAs": [
-        "https://www.facebook.com/carbongolfcarts",
-        "https://twitter.com/carbongolfcarts",
-        "https://www.instagram.com/carbongolfcarts"
+        "https://www.facebook.com/raleighgolfcarts",
+        "https://twitter.com/raleighgolfcarts",
+        "https://www.instagram.com/raleighgolfcarts"
       ]
     };
     
