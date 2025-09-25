@@ -365,7 +365,7 @@ export default function HomePage() {
             <div className="relative order-1 lg:order-2">
               <div className="rounded-lg overflow-hidden shadow-lg">
                 <iframe 
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12192!2d-74.1569!3d39.9106!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zQmF5dmlsbGUlMkMlMjBOZXclMjBKZXJzZXklMjAwODcyMQ!5e0!3m2!1sen!2sus!4v${Date.now()}!5m2!1sen!2sus" 
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12192!2d-78.6382!3d35.7796!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zUmFsZWlnaCUyQyUyME5vcnRoJTIwQ2Fyb2xpbmElMjAyNzYwMQ!5e0!3m2!1sen!2sus!4v${Date.now()}!5m2!1sen!2sus" 
                   className="w-full h-64 md:h-80 lg:h-96"
                   style={{border: 0}} 
                   allowFullScreen={true} 
@@ -379,7 +379,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Ocean County Municipalities Section */}
+      {/* Wake County Municipalities Section */}
       <section className="py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
@@ -389,7 +389,7 @@ export default function HomePage() {
             Professional golf cart services delivered to your town or city throughout Raleigh, North Carolina
           </p>
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-3 mb-12">
-            {/* Complete Ocean County Municipality List - dynamically generated */}
+            {/* Complete Wake County Municipality List - dynamically generated */}
             {RALEIGH_AREA_LOCATIONS.slice(0, 24).map((municipality: Municipality) => (
               <Link 
                 key={municipality.slug} 
@@ -422,23 +422,23 @@ export default function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
               <MapPin className="w-8 h-8 text-theme-orange mx-auto mb-3" />
-              <h3 className="font-semibold text-gray-900 mb-2">Toms River Area</h3>
-              <p className="text-sm text-gray-600 mb-2">Toms River, Beachwood, Pine Beach and surrounding areas</p>
+              <h3 className="font-semibold text-gray-900 mb-2">Central Raleigh Area</h3>
+              <p className="text-sm text-gray-600 mb-2">Downtown Raleigh, Midtown, and surrounding areas</p>
               <p className="text-theme-orange font-semibold">Central Raleigh area</p>
             </div>
             
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
               <MapPin className="w-8 h-8 text-theme-orange mx-auto mb-3" />
-              <h3 className="font-semibold text-gray-900 mb-2">Seaside Area</h3>
-              <p className="text-sm text-gray-600 mb-2">Seaside Heights, Seaside Park, and coastal communities</p>
-              <p className="text-theme-orange font-semibold">Shore Communities</p>
+              <h3 className="font-semibold text-gray-900 mb-2">North Raleigh Area</h3>
+              <p className="text-sm text-gray-600 mb-2">Wake Forest, Rolesville, and northern communities</p>
+              <p className="text-theme-orange font-semibold">North Wake County</p>
             </div>
 
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
               <MapPin className="w-8 h-8 text-theme-orange mx-auto mb-3" />
-              <h3 className="font-semibold text-gray-900 mb-2">Barnegat Bay Area</h3>
-              <p className="text-sm text-gray-600 mb-2">Durham, Apex, and southern Raleigh area</p>
-              <p className="text-theme-orange font-semibold">Southern Raleigh area</p>
+              <h3 className="font-semibold text-gray-900 mb-2">South Wake County</h3>
+              <p className="text-sm text-gray-600 mb-2">Apex, Cary, Holly Springs, and southern areas</p>
+              <p className="text-theme-orange font-semibold">Southern Wake County</p>
             </div>
           </div>
 
@@ -446,7 +446,7 @@ export default function HomePage() {
             <h3 className="text-2xl font-bold text-gray-900 mb-4">Main Contact</h3>
             <p className="text-gray-600 mb-4">For general inquiries and support throughout Raleigh, North Carolina</p>
             <div className="flex flex-col md:flex-row justify-center items-center gap-4">
-              <a href="tel:1-844-844-6638" className="text-2xl font-bold text-theme-orange hover:underline">1-844-844-6638</a>
+              <a href="tel:919-824-1433" className="text-2xl font-bold text-theme-orange hover:underline">919-824-1433</a>
               <Link href="/contact">
                 <Button className="bg-theme-orange hover:bg-orange-600 text-white">
                   Contact Us

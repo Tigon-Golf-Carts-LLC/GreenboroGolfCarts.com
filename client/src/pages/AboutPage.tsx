@@ -46,7 +46,7 @@ export default function AboutPage() {
         description="Learn about Raleigh Golf Carts, your trusted North Carolina golf cart dealership with expert team, authorized Denago and Evolution dealer services. Call 919-824-1433."
         keywords="about Raleigh Golf Carts, golf cart dealership North Carolina, Denago Evolution dealer, golf cart service team"
         canonicalUrl="https://raleighgolfcarts.com/about"
-        heroBackgroundImage="/attached_assets/Raleigh Golf Carts - Golf Carts In Raleigh North Carolina 5_1756238390939.jpeg"
+        heroBackgroundImage="/attached_assets/EVOLUTIOND5MAVERICK4PLUS_1751893115781_1753135231312.jpg"
       />
       <AllSchemas 
         pageType="about" 
@@ -63,19 +63,19 @@ export default function AboutPage() {
               name: "Mike Johnson",
               jobTitle: "General Manager",
               description: "Leading our team with passion for customer service and golf cart expertise with 15+ years experience",
-              image: "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png"
+              image: "/attached_assets/D6-XT6-4wd-color-PORTIMAO-BLUE_1753135231312.png"
             },
             {
               name: "Sarah Davis",
               jobTitle: "Service Manager", 
               description: "Certified technician ensuring quality service and customer satisfaction with 12+ years experience",
-              image: "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png"
+              image: "/attached_assets/D6-XT6-4wd-color-PORTIMAO-BLUE_1753135231312.png"
             },
             {
               name: "Tom Wilson",
               jobTitle: "Sales Director",
               description: "Helping customers find the perfect golf cart for their needs with 10+ years experience",
-              image: "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png"
+              image: "/attached_assets/D6-XT6-4wd-color-PORTIMAO-BLUE_1753135231312.png"
             }
           ]
         }}
@@ -124,8 +124,8 @@ export default function AboutPage() {
                 combine cutting-edge technology with personalized customer care.
               </p>
               <p className="text-lg text-gray-600 mb-8">
-                Today, we're proud to serve the diverse communities across Lackawanna County's 39 municipalities, from Scranton 
-                to Carbondale, from Dunmore to Archbald, as authorized dealers for EVOLUTION and DENAGO electric golf carts.
+                Today, we're proud to serve the diverse communities across Wake County's municipalities, from Raleigh 
+                to Wake Forest, from Apex to Garner, as authorized dealers for EVOLUTION and DENAGO electric golf carts.
               </p>
               <Button className="bg-theme-orange hover:bg-orange-600 text-white w-full sm:w-auto">
                 Learn More About Our Services
@@ -143,8 +143,8 @@ export default function AboutPage() {
                     <div className="text-gray-700">Years Experience</div>
                   </div>
                   <div>
-                    <div className="text-4xl font-bold text-theme-orange mb-2">39</div>
-                    <div className="text-gray-700">Municipalities Served</div>
+                    <div className="text-4xl font-bold text-theme-orange mb-2">45</div>
+                    <div className="text-gray-700">Locations Served</div>
                   </div>
                   <div>
                     <div className="text-4xl font-bold text-theme-orange mb-2">100+</div>
@@ -257,24 +257,24 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-start">
             <div>
-              <h2 className="text-4xl font-bold mb-6 text-gray-900">Serving Luzerne County</h2>
+              <h2 className="text-4xl font-bold mb-6 text-gray-900">Serving Wake County</h2>
               <p className="text-lg text-gray-600 mb-6">
-                From our locations serving Luzerne County and beyond, we proudly serve customers throughout 
-                the Pocono Mountains region. Our commitment to quality service extends across our 
+                From our locations serving Wake County and beyond, we proudly serve customers throughout 
+                the Raleigh metropolitan region. Our commitment to quality service extends across our 
                 entire service area with multiple convenient locations.
               </p>
               <div className="space-y-4 mb-6">
                 <div className="flex items-center gap-4">
                   <MapPin className="w-6 h-6 text-theme-orange" />
-                  <span className="text-gray-700 font-medium">Lackawanna County Golf Carts - Jim Thorpe</span>
+                  <span className="text-gray-700 font-medium">Raleigh Golf Carts - Downtown Raleigh</span>
                 </div>
                 <div className="flex items-center gap-4">
                   <MapPin className="w-6 h-6 text-theme-orange" />
-                  <span className="text-gray-700 font-medium">Lackawanna County Golf Carts - Lehighton</span>
+                  <span className="text-gray-700 font-medium">Raleigh Golf Carts - Wake County Service</span>
                 </div>
                 <div className="flex items-center gap-4">
                   <MapPin className="w-6 h-6 text-theme-orange" />
-                  <span className="text-gray-700 font-medium">Lackawanna County Golf Carts - Palmerton</span>
+                  <span className="text-gray-700 font-medium">Raleigh Golf Carts - North Raleigh</span>
                 </div>
               </div>
               <div className="flex items-center gap-4 mb-6">
@@ -289,26 +289,26 @@ export default function AboutPage() {
             {/* Google Maps Embed - Mobile Responsive */}
             <div className="bg-gray-100 rounded-lg overflow-hidden shadow-lg">
               <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12192!2d-74.1569!3d39.9106!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zQmF5dmlsbGUlMkMlMjBOZXclMjBKZXJzZXklMjAwODcyMQ!5e0!3m2!1sen!2sus!4v${Date.now()}!5m2!1sen!2sus" 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12192!2d-78.6382!3d35.7796!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zUmFsZWlnaCUyQyUyME5vcnRoJTIwQ2Fyb2xpbmElMjAyNzYwMQ!5e0!3m2!1sen!2sus!4v${Date.now()}!5m2!1sen!2sus" 
                 className="w-full h-64 sm:h-80 md:h-96"
                 style={{border:0}}
                 allowFullScreen 
                 loading="lazy" 
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Bayville, New Jersey Map"
+                title="Raleigh, North Carolina Map"
               />
             </div>
           </div>
 
           {/* Towns List Below Map */}
           <div className="mt-12 bg-blue-50 p-8 rounded-lg">
-            <h3 className="text-xl font-semibold mb-4 text-center">Luzerne County Municipalities We Serve</h3>
+            <h3 className="text-xl font-semibold mb-4 text-center">Wake County Municipalities We Serve</h3>
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 text-sm text-gray-700">
               {[
-                "Banks Township", "Beaver Meadows", "Bowmanstown", "East Side", "Hauto", "Jim Thorpe",
-                "Lansford", "Lehighton", "Nesquehoning", "New Ringgold", "Palmerton", "Parryville",
-                "Penn Forest Township", "Summit Hill", "Tresckow", "Weatherly", "Weissport", "Andreas",
-                "Ashfield", "Christmans", "Hickory Run", "Lake Harmony", "Penn Lake Park", "White Haven"
+                "Raleigh", "Cary", "Apex", "Durham", "Garner", "Wake Forest",
+                "Holly Springs", "Fuquay-Varina", "Morrisville", "Knightdale", "Rolesville", "Wendell",
+                "Zebulon", "Clayton", "Angier", "North Raleigh", "East Raleigh", "South Raleigh",
+                "West Raleigh", "Downtown Raleigh", "Midtown Raleigh", "RDU Area", "Brier Creek", "Research Triangle"
               ].map((town, index) => (
                 <div key={index} className="py-1">
                   {town}
@@ -326,15 +326,15 @@ export default function AboutPage() {
             Ready to Join Our Family?
           </h2>
           <p className="text-xl mb-8">
-            Experience the Lackawanna County Golf Carts difference in the Pocono Mountains
+            Experience the Raleigh Golf Carts difference in North Carolina
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
               Visit Our Showroom
             </Button>
-            <a href="tel:609-929-0998">
+            <a href="tel:919-824-1433">
               <Button size="lg" variant="outline" className="text-white border-white hover:bg-white hover:text-blue-600">
-                Call 609-929-0998
+                Call 919-824-1433
               </Button>
             </a>
           </div>

@@ -35,7 +35,7 @@ export default function Navigation() {
           <div className="flex items-center space-x-3">
             <div className="rounded-lg">
               <img 
-                src="/attached_assets/Raleigh_Golf_Carts_logo.png" 
+                src="/attached_assets/RALEIGH GOLF CARTS_1758815395107.png" 
                 alt="Raleigh Golf Carts Logo" 
                 className="h-20 w-20 object-contain"
               />
@@ -75,18 +75,18 @@ export default function Navigation() {
                 </DropdownMenuTrigger>
                 <DropdownMenuContent align="end">
                   <DropdownMenuItem asChild>
-                    <Link href="/toms-river-golf-carts" className="w-full">
-                      Toms River
+                    <Link href="/cary-golf-carts" className="w-full">
+                      Cary
                     </Link>
                   </DropdownMenuItem>
                   <DropdownMenuItem asChild>
-                    <Link href="/seaside-heights-golf-carts" className="w-full">
-                      Seaside Heights
+                    <Link href="/apex-golf-carts" className="w-full">
+                      Apex
                     </Link>
                   </DropdownMenuItem>
                   <DropdownMenuItem asChild>
-                    <Link href="/beachwood-golf-carts" className="w-full">
-                      Beachwood
+                    <Link href="/garner-golf-carts" className="w-full">
+                      Garner
                     </Link>
                   </DropdownMenuItem>
                 </DropdownMenuContent>
@@ -159,25 +159,25 @@ export default function Navigation() {
                       Areas
                     </div>
                     <Link
-                      href="/toms-river-golf-carts"
+                      href="/cary-golf-carts"
                       className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
-                      Toms River
+                      Cary
                     </Link>
                     <Link
-                      href="/seaside-heights-golf-carts"
+                      href="/apex-golf-carts"
                       className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
-                      Seaside Heights
+                      Apex
                     </Link>
                     <Link
-                      href="/beachwood-golf-carts"
+                      href="/garner-golf-carts"
                       className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
-                      Beachwood
+                      Garner
                     </Link>
                   </div>
                   

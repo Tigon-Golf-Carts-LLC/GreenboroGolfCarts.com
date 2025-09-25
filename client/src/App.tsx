@@ -23,9 +23,9 @@ import NewAboutPage from "@/pages/NewAboutPage";
 import EcoImpactPage from "@/pages/EcoImpactPage";
 import FinancingPage from "@/pages/FinancingPage";
 
-// Bayville area Pages
+// Raleigh area Pages
 
-// Bayville area Location Pages
+// Raleigh area Location Pages
 import {
   BayvillePage,
   TomsRiverPage,
@@ -71,8 +71,8 @@ import DiversityPolicyPage from "@/pages/policies/DiversityPolicyPage";
 import EthicsPolicyPage from "@/pages/policies/EthicsPolicyPage";
 import StaffingReportPage from "@/pages/policies/StaffingReportPage";
 
-// Sussex County Municipality Pages - All 27 location pages created
-// Complete coverage of every municipality in Sussex County, Delaware
+// Wake County Municipality Pages - All location pages created
+// Complete coverage of municipalities in Wake County, North Carolina
 
 // Note: Individual vehicle detail pages removed - using dynamic VehicleDetailPage instead
 
@@ -122,10 +122,10 @@ export default function App() {
             <Route path="/privacy" component={PrivacyPolicyPage} />
             <Route path="/terms" component={TermsOfServicePage} />
             
-            {/* Bayville area Pages */}
-            <Route path="/toms-river-golf-carts" component={TomsRiverPage} />
-            <Route path="/seaside-heights-golf-carts" component={SeasideHeightsPage} />
-            <Route path="/beachwood-golf-carts" component={BeachwoodPage} />
+            {/* Raleigh area Pages */}
+            <Route path="/cary-golf-carts" component={TomsRiverPage} />
+            <Route path="/apex-golf-carts" component={SeasideHeightsPage} />
+            <Route path="/garner-golf-carts" component={BeachwoodPage} />
 
             {/* Policy Pages */}
             <Route path="/policies/terms-conditions" component={TermsConditionsPage} />
@@ -140,31 +140,31 @@ export default function App() {
             <Route path="/policies/ethics-policy" component={EthicsPolicyPage} />
             <Route path="/policies/staffing-report" component={StaffingReportPage} />
 
-            {/* Bayville area Municipality Pages - All 24 locations */}
-            <Route path="/bayville-golf-carts" component={BayvillePage} />
-            <Route path="/toms-river-golf-carts" component={TomsRiverPage} />
-            <Route path="/beachwood-golf-carts" component={BeachwoodPage} />
-            <Route path="/ocean-gate-golf-carts" component={OceanGatePage} />
-            <Route path="/pine-beach-golf-carts" component={PineBeachPage} />
-            <Route path="/island-heights-golf-carts" component={IslandHeightsPage} />
-            <Route path="/south-toms-river-golf-carts" component={SouthTomsRiverPage} />
-            <Route path="/seaside-heights-golf-carts" component={SeasideHeightsPage} />
-            <Route path="/seaside-park-golf-carts" component={SeasideParkPage} />
-            <Route path="/lanoka-harbor-golf-carts" component={LanokaHarborPage} />
-            <Route path="/berkeley-shores-golf-carts" component={BerkeleyShoresPage} />
-            <Route path="/barnegat-golf-carts" component={BarnegatPage} />
-            <Route path="/lacey-township-golf-carts" component={LaceyTownshipPage} />
-            <Route path="/manchester-township-golf-carts" component={ManchesterTownshipPage} />
-            <Route path="/ocean-township-golf-carts" component={OceanTownshipPage} />
-            <Route path="/little-egg-harbor-golf-carts" component={LittleEggHarborPage} />
-            <Route path="/tuckerton-golf-carts" component={TuckertonPage} />
-            <Route path="/barnegat-light-golf-carts" component={BarnegatLightPage} />
-            <Route path="/beach-haven-golf-carts" component={BeachHavenPage} />
-            <Route path="/surf-city-golf-carts" component={SurfCityPage} />
-            <Route path="/ship-bottom-golf-carts" component={ShipBottomPage} />
-            <Route path="/long-beach-township-golf-carts" component={LongBeachTownshipPage} />
-            <Route path="/stafford-township-golf-carts" component={StaffordTownshipPage} />
-            <Route path="/berkeley-township-golf-carts" component={BerkeleyTownshipPage} />
+            {/* Raleigh area Municipality Pages - All locations */}
+            <Route path="/raleigh-golf-carts" component={BayvillePage} />
+            <Route path="/cary-golf-carts" component={TomsRiverPage} />
+            <Route path="/apex-golf-carts" component={BeachwoodPage} />
+            <Route path="/durham-golf-carts" component={OceanGatePage} />
+            <Route path="/garner-golf-carts" component={PineBeachPage} />
+            <Route path="/wake-forest-golf-carts" component={IslandHeightsPage} />
+            <Route path="/holly-springs-golf-carts" component={SouthTomsRiverPage} />
+            <Route path="/fuquay-varina-golf-carts" component={SeasideHeightsPage} />
+            <Route path="/morrisville-golf-carts" component={SeasideParkPage} />
+            <Route path="/knightdale-golf-carts" component={LanokaHarborPage} />
+            <Route path="/rolesville-golf-carts" component={BerkeleyShoresPage} />
+            <Route path="/wendell-golf-carts" component={BarnegatPage} />
+            <Route path="/zebulon-golf-carts" component={LaceyTownshipPage} />
+            <Route path="/clayton-golf-carts" component={ManchesterTownshipPage} />
+            <Route path="/angier-golf-carts" component={OceanTownshipPage} />
+            <Route path="/north-raleigh-golf-carts" component={LittleEggHarborPage} />
+            <Route path="/east-raleigh-golf-carts" component={TuckertonPage} />
+            <Route path="/south-raleigh-golf-carts" component={BarnegatLightPage} />
+            <Route path="/west-raleigh-golf-carts" component={BeachHavenPage} />
+            <Route path="/downtown-raleigh-golf-carts" component={SurfCityPage} />
+            <Route path="/midtown-raleigh-golf-carts" component={ShipBottomPage} />
+            <Route path="/rdu-brier-creek-golf-carts" component={LongBeachTownshipPage} />
+            <Route path="/morrisville-rtp-golf-carts" component={StaffordTownshipPage} />
+            <Route path="/sanford-golf-carts" component={BerkeleyTownshipPage} />
 
 
 

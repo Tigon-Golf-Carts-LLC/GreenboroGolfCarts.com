@@ -119,24 +119,24 @@ export default function ThankYouPage() {
           <Card className="bg-blue-50 border-blue-200 mb-12">
             <CardContent className="p-8 text-center">
               <h2 className="text-2xl font-bold text-gray-900 mb-4">
-                Serving All of Ocean County
+                Serving All of Wake County
               </h2>
               <p className="text-lg text-gray-600 mb-6">
-                Professional golf cart sales, rentals, and service delivered to all 33 Ocean County municipalities - 
-                from Raleigh to Toms River and throughout North Carolina shore communities.
+                Professional golf cart sales, rentals, and service delivered to all Wake County municipalities - 
+                from Raleigh to Wake Forest and throughout North Carolina communities.
               </p>
               <div className="grid md:grid-cols-2 gap-6 text-left">
                 <div>
                   <h3 className="font-semibold text-gray-900 mb-2">Raleigh Golf Carts</h3>
-                  <p className="text-gray-600 text-sm mb-1">Serving Ocean County</p>
-                  <p className="text-gray-600 text-sm mb-1">Raleigh, NJ 08721</p>
+                  <p className="text-gray-600 text-sm mb-1">Serving Wake County</p>
+                  <p className="text-gray-600 text-sm mb-1">Raleigh, NC 27601</p>
                   <p className="text-theme-orange font-semibold">919-824-1433</p>
                 </div>
                 <div>
                   <h3 className="font-semibold text-gray-900 mb-2">Service Area Coverage</h3>
-                  <p className="text-gray-600 text-sm mb-1">Complete Ocean County</p>
-                  <p className="text-gray-600 text-sm mb-1">Raleigh to Seaside Heights</p>
-                  <p className="text-theme-orange font-semibold">Toms River • Beachwood • Berkeley</p>
+                  <p className="text-gray-600 text-sm mb-1">Complete Wake County</p>
+                  <p className="text-gray-600 text-sm mb-1">Raleigh to Wake Forest</p>
+                  <p className="text-theme-orange font-semibold">Cary • Apex • Garner</p>
                 </div>
               </div>
             </CardContent>

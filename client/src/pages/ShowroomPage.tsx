@@ -5,6 +5,7 @@ import { MapPin, Phone, Clock, Star, Facebook, ExternalLink, Youtube } from "luc
 import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
+import { RALEIGH_AREA_LOCATIONS } from "@/data/raleighAreaLocations";
 
 export default function ShowroomPage() {
   const locations = [
@@ -54,7 +55,7 @@ export default function ShowroomPage() {
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
             Visit our premier North Carolina showroom featuring the complete lineup of DENAGO and EVOLUTION electric vehicles. 
-            Serving all Raleigh area municipalities from Raleigh to Seaside Heights.
+            Serving all Raleigh area municipalities from Raleigh to Wake Forest.
           </p>
           <div className="flex justify-center">
             <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
@@ -234,11 +235,11 @@ export default function ShowroomPage() {
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">Areas We Serve</h2>
           <p className="text-xl text-gray-600 mb-8">
-            We proudly serve customers throughout all Sussex County municipalities and surrounding Delaware areas
+            We proudly serve customers throughout all Wake County municipalities and surrounding Raleigh areas
           </p>
 
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 text-gray-700">
-            {SUSSEX_COUNTY_MUNICIPALITIES.map((municipality, index) => (
+            {RALEIGH_AREA_LOCATIONS.map((municipality, index) => (
               <Link key={index} href={municipality.url}>
                 <div className="bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-gray-200 hover:border-theme-orange">
                   <div className="font-medium text-theme-primary hover:text-theme-orange transition-colors">
@@ -254,7 +255,7 @@ export default function ShowroomPage() {
 
           <div className="mt-8 text-center">
             <p className="text-gray-600 mb-4">
-              Serving all of Sussex County including towns, cities, and surrounding Delaware communities
+              Serving all of Wake County including towns, cities, and surrounding North Carolina communities
             </p>
             <Link href="/contact">
               <Button className="bg-theme-orange hover:bg-orange-600 text-white">
