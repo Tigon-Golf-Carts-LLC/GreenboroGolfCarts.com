@@ -92,7 +92,7 @@ export default function ContactPage() {
     {
       icon: Mail,
       label: "Email",
-      value: "info@raleighgolfcarts.com | raleighgolfcarts@gmail.com",
+      value: "info@raleighgolfcarts.com | raleighgolfcarts.com@gmail.com",
     },
     {
       icon: Globe,
