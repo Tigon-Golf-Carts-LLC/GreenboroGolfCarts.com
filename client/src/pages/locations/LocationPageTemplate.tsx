@@ -5,8 +5,8 @@ import { MapPin, Phone, Mail, Clock, Star, Shield, Truck, ArrowRight } from "luc
 import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
-import { generateSimpleBayvilleMapsEmbed } from "@/utils/bayvilleGoogleMaps";
-import type { Municipality } from "@/data/bayvilleAreaLocations";
+import { generateSimpleRaleighMapsEmbed } from "@/utils/raleighGoogleMaps";
+import type { Municipality } from "@/data/raleighAreaLocations";
 
 interface LocationPageProps {
   municipality: Municipality;
@@ -48,10 +48,10 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
     <>
       <SEOHead 
         title={`${name} Golf Carts`}
-        description={`Get professional golf cart sales, rentals and service in ${name}, New Jersey with DENAGO and EVOLUTION electric vehicles from Bayville area specialists. Call 1-844-844-6638.`}
-        keywords={`${name} golf carts, ${slug} golf cart sales, Bayville area golf cart rentals, DENAGO ${name}, EVOLUTION ${name}, New Jersey golf carts`}
-        canonicalUrl={`https://bayvillegolfcarts.com${municipality.url}`}
-        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 4_1756238390939.jpeg"
+        description={`Get professional golf cart sales, rentals and service in ${name}, North Carolina with DENAGO and EVOLUTION electric vehicles from Raleigh area specialists. Call 919-803-4500.`}
+        keywords={`${name} golf carts, ${slug} golf cart sales, Raleigh area golf cart rentals, DENAGO ${name}, EVOLUTION ${name}, North Carolina golf carts`}
+        canonicalUrl={`https://raleighgolfcarts.com${municipality.url}`}
+        heroBackgroundImage="/attached_assets/Raleigh Golf Carts - Golf Carts In Raleigh North Carolina 4_1756238390939.jpeg"
         ogType="website"
       />
 
@@ -70,13 +70,13 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-4xl mx-auto">
               Premium DENAGO and EVOLUTION electric golf cart sales, rentals, and service 
-              in {name}, New Jersey. Your trusted Bayville area golf cart specialists.
+              in {name}, North Carolina. Your trusted Raleigh area golf cart specialists.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:609-929-0998">
+              <a href="tel:919-803-4500">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call 609-929-0998
+                  Call 919-803-4500
                 </Button>
               </a>
               <Link href="/inventory">
@@ -146,14 +146,14 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                       <Phone className="w-5 h-5 text-theme-orange mr-3" />
                       <div>
                         <p className="font-semibold">Phone</p>
-                        <p className="text-gray-600">609-929-0998</p>
+                        <p className="text-gray-600">919-803-4500</p>
                       </div>
                     </div>
                     <div className="flex items-center">
                       <Mail className="w-5 h-5 text-theme-orange mr-3" />
                       <div>
                         <p className="font-semibold">Email</p>
-                        <p className="text-gray-600">info@bayvillegolfcarts.com</p>
+                        <p className="text-gray-600">info@raleighgolfcarts.com</p>
                       </div>
                     </div>
                     <div className="flex items-center">
@@ -225,7 +225,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
               
               <div className="w-full h-96 rounded-lg shadow-lg overflow-hidden">
                 <iframe
-                  src={generateSimpleBayvilleMapsEmbed(name, municipality.coordinates)}
+                  src={generateSimpleRaleighMapsEmbed(name, municipality.coordinates)}
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
@@ -250,10 +250,10 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
               throughout {name} and all of Bayville area.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:609-929-0998">
+              <a href="tel:919-803-4500">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call Now: 609-929-0998
+                  Call Now: 919-803-4500
                 </Button>
               </a>
               <Link href="/contact">

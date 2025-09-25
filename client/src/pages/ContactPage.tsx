@@ -74,31 +74,31 @@ export default function ContactPage() {
   const contactInfo = [
     {
       icon: MapPin,
-      label: "Bayville Golf Carts - Main Location",
-      value: "Serving Ocean County, Bayville, NJ 08721",
-      phone: "1-844-844-6638",
+      label: "Raleigh Golf Carts - Main Location",
+      value: "Serving Wake County, Raleigh, NC 27601",
+      phone: "919-803-4500",
     },
     {
       icon: MapPin,
-      label: "Bayville area Service Area",
-      value: "Serving all Ocean County municipalities and communities",
-      phone: "1-844-844-6638",
+      label: "Raleigh area Service Area",
+      value: "Serving all Wake County municipalities and communities",
+      phone: "919-803-4500",
     },
     {
       icon: Phone,
       label: "Main Phone Line",
-      value: "609-929-0998",
+      value: "919-803-4500",
     },
     {
       icon: Mail,
       label: "Email",
-      value: "info@bayvillegolfcarts.com | bayvillegolfcarts@gmail.com",
+      value: "info@raleighgolfcarts.com | raleighgolfcarts@gmail.com",
     },
     {
       icon: Globe,
       label: "Website",
-      value: "bayvillegolfcarts.com",
-      link: "https://bayvillegolfcarts.com",
+      value: "raleighgolfcarts.com",
+      link: "https://raleighgolfcarts.com",
     },
   ];
 
@@ -111,11 +111,11 @@ export default function ContactPage() {
   return (
     <>
       <SEOHead 
-        title="Contact Bayville Golf Carts"
-        description="Connect with Bayville Golf Carts for premier sales, service, and support throughout New Jersey with expert assistance at 385 Atlantic City Blvd. Call 1-844-844-6638."
-        keywords="contact Bayville golf carts, golf cart sales New Jersey, Bayville area golf cart service, Bayville showroom"
-        canonicalUrl="https://bayvillegolfcarts.com/contact"
-        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 6_1756238390940.jpeg"
+        title="Contact Raleigh Golf Carts"
+        description="Connect with Raleigh Golf Carts for premier sales, service, and support throughout North Carolina with expert assistance in Wake County. Call 919-803-4500."
+        keywords="contact Raleigh golf carts, golf cart sales North Carolina, Raleigh area golf cart service, Raleigh showroom"
+        canonicalUrl="https://raleighgolfcarts.com/contact"
+        heroBackgroundImage="/attached_assets/Raleigh Golf Carts - Golf Carts In Raleigh North Carolina 6_1756238390940.jpeg"
         ogType="website"
       />
 
@@ -124,20 +124,20 @@ export default function ContactPage() {
         <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("contact")}>
           <div className="max-w-7xl mx-auto text-center">
             <h1 className="text-5xl font-bold mb-6">
-              Contact Bayville Golf Carts
+              Contact Raleigh Golf Carts
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
-              Get in touch with our team for sales, service, and support throughout Bayville area, NJ. 
-              Located at 385 Atlantic City Blvd, Bayville, NJ 08721. Call us today.
+              Get in touch with our team for sales, service, and support throughout Raleigh area, NC. 
+              Serving Wake County and surrounding areas. Call us today.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:609-929-0998">
+              <a href="tel:919-803-4500">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call 609-929-0998
+                  Call 919-803-4500
                 </Button>
               </a>
-              <a href="mailto:info@bayvillegolfcarts.com">
+              <a href="mailto:info@raleighgolfcarts.com">
                 <Button size="lg" className="bg-white text-theme-primary hover:bg-gray-100">
                   <Mail className="w-5 h-5 mr-2" />
                   Email Us

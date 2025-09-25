@@ -5,9 +5,9 @@ export function TermsOfServicePage() {
     <>
       <SEOHead 
         title="Terms of Service"
-        description="Review comprehensive Terms of Service for Bayville Golf Carts covering golf cart purchasing, rental services and website usage. Call 1-844-844-6638."
-        keywords="terms of service, terms and conditions, golf cart purchase, rental agreement, Bayville Golf Carts"
-        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 3_1756238390939.jpeg"
+        description="Review comprehensive Terms of Service for Raleigh Golf Carts covering golf cart purchasing, rental services and website usage. Call 919-803-4500."
+        keywords="terms of service, terms and conditions, golf cart purchase, rental agreement, Raleigh Golf Carts"
+        heroBackgroundImage="/attached_assets/Raleigh Golf Carts - Golf Carts In Raleigh North Carolina 3_1756238390939.jpeg"
       />
       <div className="min-h-screen bg-gray-50 py-12">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -20,7 +20,7 @@ export function TermsOfServicePage() {
               </p>
               
               <p className="mb-6">
-                Welcome to Bayville Golf Carts. These Terms of Service ("Terms") govern your use of our website bayvillegolfcarts.com and your relationship with us regarding the purchase, rental, and servicing of golf carts. By accessing our website or engaging our services, you agree to be bound by these Terms.
+                Welcome to Raleigh Golf Carts. These Terms of Service ("Terms") govern your use of our website raleighgolfcarts.com and your relationship with us regarding the purchase, rental, and servicing of golf carts. By accessing our website or engaging our services, you agree to be bound by these Terms.
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Acceptance of Terms</h2>
@@ -29,13 +29,13 @@ export function TermsOfServicePage() {
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">About Our Services</h2>
-              <p className="mb-4">Bayville Golf Carts provides:</p>
+              <p className="mb-4">Raleigh Golf Carts provides:</p>
               <ul className="list-disc pl-6 mb-6">
                 <li>New and used golf cart sales</li>
                 <li>Golf cart rentals for various durations</li>
                 <li>Maintenance and repair services</li>
                 <li>Parts and accessories</li>
-                <li>Delivery and pickup services throughout Bayville, New Jersey</li>
+                <li>Delivery and pickup services throughout Raleigh, North Carolina</li>
               </ul>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Website Use and Restrictions</h2>
@@ -115,12 +115,12 @@ export function TermsOfServicePage() {
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Limitation of Liability</h2>
               <p className="mb-6">
-                To the fullest extent permitted by law, Bayville Golf Carts shall not be liable for any indirect, incidental, special, or consequential damages arising from your use of our services or products. Our total liability shall not exceed the amount you paid for the specific product or service.
+                To the fullest extent permitted by law, Raleigh Golf Carts shall not be liable for any indirect, incidental, special, or consequential damages arising from your use of our services or products. Our total liability shall not exceed the amount you paid for the specific product or service.
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Indemnification</h2>
               <p className="mb-6">
-                You agree to indemnify and hold harmless Bayville Golf Carts from any claims, damages, or expenses arising from your use of our products or services, violation of these Terms, or violation of any rights of another party.
+                You agree to indemnify and hold harmless Raleigh Golf Carts from any claims, damages, or expenses arising from your use of our products or services, violation of these Terms, or violation of any rights of another party.
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Privacy Policy</h2>
@@ -130,7 +130,7 @@ export function TermsOfServicePage() {
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Governing Law</h2>
               <p className="mb-6">
-                These Terms are governed by the laws of the State of New Jersey. Any disputes shall be resolved in the courts of Bayville, New Jersey.
+                These Terms are governed by the laws of the State of North Carolina. Any disputes shall be resolved in the courts of Raleigh, North Carolina.
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Changes to Terms</h2>
@@ -146,11 +146,11 @@ export function TermsOfServicePage() {
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Contact Information</h2>
               <p className="mb-4">If you have questions about these Terms of Service, please contact us:</p>
               <div className="bg-gray-50 p-6 rounded-lg">
-                <p className="mb-2"><strong>Bayville Golf Carts</strong></p>
-                <p className="mb-2">Email: info@bayvillegolfcarts.com</p>
-                <p className="mb-2">Phone: 1-844-844-6638</p>
-                <p className="mb-2">Serving Bayville, New Jersey - All 24 municipalities</p>
-                <p>Website: bayvillegolfcarts.com</p>
+                <p className="mb-2"><strong>Raleigh Golf Carts</strong></p>
+                <p className="mb-2">Email: info@raleighgolfcarts.com</p>
+                <p className="mb-2">Phone: 919-803-4500</p>
+                <p className="mb-2">Serving Raleigh, North Carolina - All Wake County municipalities</p>
+                <p>Website: raleighgolfcarts.com</p>
               </div>
 
               <p className="mt-8 text-sm text-gray-600">
