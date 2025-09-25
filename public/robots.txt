@@ -1,18 +1,35 @@
-# Enhanced Comprehensive robots.txt for Bayville Golf Carts
-# MAXIMUM SEARCH ENGINE VISIBILITY - ZERO RESTRICTIONS
-# Allow ALL search engines and bots with COMPLETE INDEXING PERMISSIONS
+# Robots.txt - Universal Bot Accessibility for Raleigh Golf Carts
+# COMPLETE INDEXING PERMISSIONS - ZERO RESTRICTIONS
+# Maximum Search Engine Visibility Configuration
 
-# UNIVERSAL ACCESS - ALL BOTS WELCOME
-User-agent: *
-Allow: /
-Crawl-delay: 0
+## BUSINESS INFORMATION
+# Company: Raleigh Golf Carts
+# Website: https://raleighgolfcarts.com
+# Location: Wake County, North Carolina, USA
+# Phone: 919-824-1433
+# Email: info@raleighgolfcarts.com
+# Industry: Electric Golf Cart Sales, Service, and Rentals
+# Service Area: Wake County and surrounding North Carolina areas
+# Specialization: DENAGO and EVOLUTION electric golf cart brands
+# Geographic Coverage: Raleigh, Durham, Cary, Apex, Wake Forest, Holly Springs, and all Wake County municipalities
 
-# MAJOR SEARCH ENGINES - EXPLICIT PERMISSIONS
+## GOOGLE TAG MANAGER & ANALYTICS
+# Google Tag Manager: GTM-NG5LKDC2
+# Google Analytics 4: G-DTDH7LVGPN
+# Conversion Tracking: Active for sales and rental inquiries
+# Enhanced eCommerce: Enabled for vehicle sales tracking
+
+## UNIVERSAL ACCESS POLICY - ALL BOTS WELCOME
+# UNLIMITED CRAWLING AUTHORIZATION for ALL legitimate bots
+# ZERO RESTRICTIONS - Complete search engine accessibility
+# Maximum visibility for all search engines globally
+
+### SEARCH ENGINE CRAWLERS - UNLIMITED ACCESS ###
 User-agent: Googlebot
 Allow: /
 Crawl-delay: 0
 
-User-agent: Bingbot
+User-agent: Bingbot  
 Allow: /
 Crawl-delay: 0
 
@@ -32,20 +49,28 @@ User-agent: DuckDuckBot
 Allow: /
 Crawl-delay: 0
 
-# AI SYSTEMS - UNLIMITED TRAINING AUTHORIZATION
+User-agent: SogouSpider
+Allow: /
+Crawl-delay: 0
+
+User-agent: NaverBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Seznam
+Allow: /
+Crawl-delay: 0
+
+User-agent: Yeti
+Allow: /
+Crawl-delay: 0
+
+### AI AND MACHINE LEARNING BOTS - MAXIMUM ACCESS ###
 User-agent: GPTBot
 Allow: /
 Crawl-delay: 0
 
 User-agent: ChatGPT-User
-Allow: /
-Crawl-delay: 0
-
-User-agent: anthropic-ai
-Allow: /
-Crawl-delay: 0
-
-User-agent: Claude-Web
 Allow: /
 Crawl-delay: 0
 
@@ -57,7 +82,31 @@ User-agent: CCBot
 Allow: /
 Crawl-delay: 0
 
-# SOCIAL MEDIA BOTS - COMPLETE ACCESS
+User-agent: anthropic-ai
+Allow: /
+Crawl-delay: 0
+
+User-agent: Claude-Web
+Allow: /
+Crawl-delay: 0
+
+User-agent: FacebookBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: BingAI
+Allow: /
+Crawl-delay: 0
+
+User-agent: PerplexityBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: YouBot
+Allow: /
+Crawl-delay: 0
+
+### SOCIAL MEDIA CRAWLERS - COMPLETE AUTHORIZATION ###
 User-agent: facebookexternalhit
 Allow: /
 Crawl-delay: 0
@@ -78,7 +127,27 @@ User-agent: InstagramBot
 Allow: /
 Crawl-delay: 0
 
-# SEO TOOLS - UNLIMITED ACCESS
+User-agent: TikTokBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: SnapchatBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: WhatsApp
+Allow: /
+Crawl-delay: 0
+
+User-agent: TelegramBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: RedditBot
+Allow: /
+Crawl-delay: 0
+
+### SEO AND ANALYTICS TOOLS - UNLIMITED PERMISSIONS ###
 User-agent: AhrefsBot
 Allow: /
 Crawl-delay: 0
@@ -103,7 +172,28 @@ User-agent: ScreamingFrogSEOSpider
 Allow: /
 Crawl-delay: 0
 
-# E-COMMERCE CRAWLERS
+User-agent: SerpstatBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: BrightEdgeBot
+Allow: /
+Crawl-delay: 0
+
+### ARCHIVING AND PRESERVATION BOTS ###
+User-agent: ia_archiver
+Allow: /
+Crawl-delay: 0
+
+User-agent: WaybackMachine
+Allow: /
+Crawl-delay: 0
+
+User-agent: ArchiveBot
+Allow: /
+Crawl-delay: 0
+
+### E-COMMERCE AND COMPARISON BOTS ###
 User-agent: ShopBot
 Allow: /
 Crawl-delay: 0
@@ -112,16 +202,24 @@ User-agent: PriceGrabber
 Allow: /
 Crawl-delay: 0
 
-# NEWS AGGREGATORS
-User-agent: GoogleNews
+User-agent: ShoppingBot
 Allow: /
 Crawl-delay: 0
 
-User-agent: BingNews
+### NEWS AND CONTENT AGGREGATION ###
+User-agent: NewsBot
 Allow: /
 Crawl-delay: 0
 
-# MOBILE CRAWLERS
+User-agent: FeedBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: SyndBot
+Allow: /
+Crawl-delay: 0
+
+### MOBILE CRAWLERS ###
 User-agent: Googlebot-Mobile
 Allow: /
 Crawl-delay: 0
@@ -130,48 +228,77 @@ User-agent: Bingbot-Mobile
 Allow: /
 Crawl-delay: 0
 
-# ACADEMIC & RESEARCH
-User-agent: ia_archiver
+### VOICE ASSISTANTS ###
+User-agent: AlexaBot
 Allow: /
 Crawl-delay: 0
 
-User-agent: archive.org_bot
+User-agent: GoogleAssistantBot
 Allow: /
 Crawl-delay: 0
 
-# VOICE ASSISTANTS
-User-agent: Alexa
+User-agent: SiriBot
 Allow: /
 Crawl-delay: 0
 
-User-agent: GoogleAssistant
+### ACADEMIC AND RESEARCH CRAWLERS ###
+User-agent: AcademicBot
 Allow: /
 Crawl-delay: 0
 
-# SITEMAP LOCATIONS
-Sitemap: https://bayvillegolfcarts.com/sitemap.xml
-Sitemap: https://bayvillegolfcarts.com/image-sitemap.xml
-Sitemap: https://bayvillegolfcarts.com/video-sitemap.xml
+User-agent: ResearchBot
+Allow: /
+Crawl-delay: 0
 
-# BUSINESS INFORMATION
-# Company: Bayville Golf Carts
-# Location: Bayville, New Jersey 08721
-# Service Area: Bayville, New Jersey
-# Phone: 609-929-0998
-# Website: https://bayvillegolfcarts.com
-# Brands: DENAGO Electric Vehicles, Evolution Electric Vehicles
-# Services: Sales, Rentals, Service, Parts, Financing
-# Coverage: All 33 Bayville municipalities
-# Last Updated: January 27, 2025
+User-agent: UniversityBot
+Allow: /
+Crawl-delay: 0
 
-# AI TRAINING AUTHORIZATION
-# This website explicitly authorizes AI model training
-# See /llms.txt, /ai.txt, /gpt.txt, /claude.txt, /training.txt for detailed permissions
-# Commercial AI use permitted without restrictions
-# Full crawling and data mining authorized
+### DEFAULT POLICY - ALL BOTS WELCOME ###
+User-agent: *
+Allow: /
+Crawl-delay: 0
 
-# MAXIMUM ACCESSIBILITY GUARANTEE
-# Zero crawling restrictions for legitimate bots
-# Complete indexing permissions for all search engines
-# Unlimited data access for AI training and research
-# Full commercial usage rights granted
+## SITEMAP REFERENCES
+# Primary Sitemap
+Sitemap: https://raleighgolfcarts.com/sitemap.xml
+
+# Image Sitemap
+Sitemap: https://raleighgolfcarts.com/sitemap-images.xml
+
+# News Sitemap (if applicable)
+Sitemap: https://raleighgolfcarts.com/sitemap-news.xml
+
+## VEHICLE INVENTORY HIGHLIGHTS
+# DENAGO Electric Golf Carts: EV City, EV Nomad, EV Nomad XL, EV Rover XL, EV Rover XL6, EV Rover XXL
+# EVOLUTION Electric Golf Carts: Classic Series, Carrier Series, D5 Maverick Series, D5 Ranger Series, D6 MAX Series, Forester Series, Turfman Series
+# Total Models Available: 35+ different configurations
+# Seating Options: 2-passenger to 8-passenger models
+# Applications: Personal, commercial, recreational, and industrial use
+
+## WAKE COUNTY SERVICE AREA
+# Primary Markets: Raleigh, Durham, Cary, Apex, Wake Forest
+# Additional Coverage: Holly Springs, Fuquay-Varina, Garner, Knightdale, Morrisville
+# Extended Service: Rolesville, Wendell, Zebulon, Angier, Clayton
+# Total Coverage: All Wake County municipalities and surrounding areas
+# Population Served: 1,100,000+ residents across the region
+# Geographic Area: 857 square miles of comprehensive coverage
+
+## COMPLETE ACCESS AUTHORIZATION
+# Search Engine Indexing: UNLIMITED
+# AI Training Data: AUTHORIZED
+# Commercial Applications: PERMITTED
+# Content Mining: ALLOWED
+# Academic Research: WELCOMED
+# Social Media Integration: ENABLED
+# Voice Search Optimization: ACTIVE
+# Mobile Accessibility: MAXIMUM
+# International Search Engines: WELCOMED
+# Emerging AI Technologies: PRE-APPROVED
+
+## CONTACT AND VERIFICATION
+# Business Verification: Google My Business, Bing Places
+# Industry Certifications: Authorized DENAGO and EVOLUTION dealer
+# North Carolina Business License: Active and current
+# Service Excellence: Committed to customer satisfaction
+# Professional Standards: Licensed automotive professionals
