@@ -89,26 +89,26 @@ export default function VehicleDetailPage() {
   }
 
   const breadcrumbItems = [
-    { name: "Home", url: "https://lackawannagolfcarts.com" },
-    { name: "Inventory", url: "https://lackawannagolfcarts.com/inventory" },
-    { name: vehicle.name, url: `https://lackawannagolfcarts.com/vehicle/${vehicle.id}` }
+    { name: "Home", url: "https://raleighgolfcarts.com" },
+    { name: "Inventory", url: "https://raleighgolfcarts.com/inventory" },
+    { name: vehicle.name, url: `https://raleighgolfcarts.com/vehicle/${vehicle.id}` }
   ];
 
   return (
     <>
       {/* Dynamic SEO Head */}
       <Helmet>
-        <title>{vehicle.name} - ${vehicle.price.toLocaleString()} | Lackawanna County Golf Carts</title>
-        <meta name="description" content={`${vehicle.name} for sale at Lackawanna County Golf Carts. ${vehicle.description} Price: $${vehicle.price.toLocaleString()}. ${vehicle.specifications.seatingCapacity}-passenger ${vehicle.brand} golf cart available now.`} />
-        <meta name="keywords" content={`${vehicle.name}, ${vehicle.brand} golf cart, ${vehicle.category} golf cart, Luzerne County golf carts, TIGON dealer Pennsylvania, electric golf cart ${vehicle.specifications.seatingCapacity} seater`} />
-        <link rel="canonical" href={`https://lackawannagolfcarts.com/vehicle/${vehicle.id}`} />
+        <title>{vehicle.name} - ${vehicle.price.toLocaleString()} | Raleigh Golf Carts</title>
+        <meta name="description" content={`${vehicle.name} for sale at Raleigh Golf Carts. ${vehicle.description} Price: $${vehicle.price.toLocaleString()}. ${vehicle.specifications.seatingCapacity}-passenger ${vehicle.brand} golf cart available now.`} />
+        <meta name="keywords" content={`${vehicle.name}, ${vehicle.brand} golf cart, ${vehicle.category} golf cart, Wake County golf carts, DENAGO EVOLUTION dealer North Carolina, electric golf cart ${vehicle.specifications.seatingCapacity} seater`} />
+        <link rel="canonical" href={`https://raleighgolfcarts.com/vehicle/${vehicle.id}`} />
         
         {/* Open Graph */}
-        <meta property="og:title" content={`${vehicle.name} - $${vehicle.price.toLocaleString()} | Lackawanna County Golf Carts`} />
-        <meta property="og:description" content={`${vehicle.description} Available now at Lackawanna County Golf Carts. ${vehicle.specifications.seatingCapacity}-passenger ${vehicle.brand} golf cart with ${vehicle.specifications.range} range.`} />
-        <meta property="og:url" content={`https://lackawannagolfcarts.com/vehicle/${vehicle.id}`} />
+        <meta property="og:title" content={`${vehicle.name} - $${vehicle.price.toLocaleString()} | Raleigh Golf Carts`} />
+        <meta property="og:description" content={`${vehicle.description} Available now at Raleigh Golf Carts. ${vehicle.specifications.seatingCapacity}-passenger ${vehicle.brand} golf cart with ${vehicle.specifications.range} range.`} />
+        <meta property="og:url" content={`https://raleighgolfcarts.com/vehicle/${vehicle.id}`} />
         <meta property="og:type" content="product" />
-        <meta property="og:image" content={`https://lackawannagolfcarts.com${vehicle.images[0]}`} />
+        <meta property="og:image" content={`https://raleighgolfcarts.com${vehicle.images[0]}`} />
         <meta property="product:price:amount" content={vehicle.price.toString()} />
         <meta property="product:price:currency" content="USD" />
         <meta property="product:availability" content={vehicle.inStock ? "in stock" : "out of stock"} />
@@ -118,7 +118,7 @@ export default function VehicleDetailPage() {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={`${vehicle.name} - $${vehicle.price.toLocaleString()}`} />
         <meta name="twitter:description" content={vehicle.description} />
-        <meta name="twitter:image" content={`https://lackawannagolfcarts.com${vehicle.images[0]}`} />
+        <meta name="twitter:image" content={`https://raleighgolfcarts.com${vehicle.images[0]}`} />
       </Helmet>
 
       {/* Schema Markup */}
@@ -179,7 +179,7 @@ export default function VehicleDetailPage() {
 
           {/* Action Buttons */}
           <div className="space-y-4">
-            <a href="tel:609-929-0998">
+            <a href="tel:919-803-4500">
               <Button size="lg" className="w-full bg-theme-orange hover:bg-orange-600 text-white">
                 <Phone className="w-4 h-4 mr-2" />
                 Schedule Test Drive
@@ -250,7 +250,7 @@ export default function VehicleDetailPage() {
             Contact our sales team to schedule a test drive, discuss financing options, or get more information about this {vehicle.name}.
           </p>
           <div className="flex flex-col sm:flex-row gap-6 justify-center">
-            <a href="tel:609-929-0998">
+            <a href="tel:919-803-4500">
               <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                 <Phone className="w-4 h-4 mr-2" />
                 Contact Sales Team
