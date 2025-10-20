@@ -10,7 +10,7 @@ export default function Footer() {
           {/* Company Description */}
           <div className="md:hidden">
             <p className="text-gray-600 text-sm leading-relaxed">
-              North Carolina's premier golf cart dealership serving Raleigh area at Serving Wake County, Raleigh, NC 27601 with quality carts and expert service.
+              North Carolina's premier golf cart dealership serving Raleigh area at 8821 Midway West Rd, Raleigh, NC 27617 with quality carts and expert service.
             </p>
           </div>
 
@@ -51,7 +51,7 @@ export default function Footer() {
             <div className="space-y-2">
               <p className="text-gray-900 font-semibold text-sm">Phone: <a href="tel:919-824-1433" className="hover:text-blue-600">919-824-1433</a></p>
               <p className="text-gray-600 text-sm">Email: info@raleighgolfcarts.com | raleighgolfcarts@gmail.com</p>
-              <p className="text-gray-600 text-sm">Address: Serving Wake County, Raleigh, NC 27601</p>
+              <p className="text-gray-600 text-sm">Address: 8821 Midway West Rd, Raleigh, NC 27617</p>
               <div className="text-gray-600 text-sm">
                 <p>Mon-Fri: 9AM-5PM</p>
                 <p>Sat: 9AM-5PM</p>
@@ -65,7 +65,7 @@ export default function Footer() {
             {/* Company Description */}
             <div className="md:col-span-1">
               <p className="text-gray-600 text-sm leading-relaxed">
-                North Carolina's premier golf cart dealership serving Raleigh area at Serving Wake County, Raleigh, NC 27601 with quality carts and expert service.
+                North Carolina's premier golf cart dealership serving Raleigh area at 8821 Midway West Rd, Raleigh, NC 27617 with quality carts and expert service.
               </p>
             </div>
 
@@ -126,7 +126,7 @@ export default function Footer() {
               <div className="space-y-2">
                 <p className="text-gray-900 font-semibold text-sm">Phone: <a href="tel:919-824-1433" className="hover:text-blue-600">919-824-1433</a></p>
                 <p className="text-gray-600 text-sm">Email: info@raleighgolfcarts.com | raleighgolfcarts.com@gmail.com</p>
-                <p className="text-gray-600 text-sm">Address: Serving Wake County, Raleigh, NC 27601</p>
+                <p className="text-gray-600 text-sm">Address: 8821 Midway West Rd, Raleigh, NC 27617</p>
                 <div className="text-gray-600 text-sm">
                   <p>Mon-Fri: 9AM-5PM</p>
                   <p>Sat: 9AM-5PM</p>

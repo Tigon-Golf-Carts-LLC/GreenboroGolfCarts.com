@@ -4,10 +4,10 @@ export const BUSINESS_INFO = {
   phone: "919-824-1433",
   email: "info@raleighgolfcarts.com",
   address: {
-    street: "123 Main Street",
+    street: "8821 Midway West Rd",
     city: "Raleigh",
     state: "North Carolina",
-    zip: "27601",
+    zip: "27617",
     county: "Wake County"
   },
   coordinates: {

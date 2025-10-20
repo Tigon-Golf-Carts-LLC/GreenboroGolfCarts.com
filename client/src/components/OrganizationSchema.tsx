@@ -18,10 +18,10 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
       "email": "info@raleighgolfcarts.com",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Serving Wake County",
+        "streetAddress": "8821 Midway West Rd",
         "addressLocality": "Raleigh",
         "addressRegion": "NC",
-        "postalCode": "27601",
+        "postalCode": "27617",
         "addressCountry": "US"
       },
       "geo": {

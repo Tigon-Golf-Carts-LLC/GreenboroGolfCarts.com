@@ -27,10 +27,10 @@ export default function LocalBusinessSchema({
   name = "Raleigh Golf Carts",
   description = "Premier golf cart dealership in Raleigh, North Carolina specializing in electric golf carts, sales, service, rentals, and financing.",
   address = {
-    streetAddress: "Serving Wake County",
+    streetAddress: "8821 Midway West Rd",
     addressLocality: "Raleigh",
     addressRegion: "NC",
-    postalCode: "27601",
+    postalCode: "27617",
     addressCountry: "US"
   },
   geo = {

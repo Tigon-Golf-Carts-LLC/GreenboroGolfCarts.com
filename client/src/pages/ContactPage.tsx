@@ -75,7 +75,7 @@ export default function ContactPage() {
     {
       icon: MapPin,
       label: "Raleigh Golf Carts - Main Location",
-      value: "Serving Wake County, Raleigh, NC 27601",
+      value: "8821 Midway West Rd, Raleigh, NC 27617",
       phone: "919-824-1433",
     },
     {

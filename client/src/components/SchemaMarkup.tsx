@@ -28,10 +28,11 @@ export const generateOrganizationSchema = () => ({
   "email": "sales@raleighgolfcarts.com",
   "address": {
     "@type": "PostalAddress",
+    "streetAddress": "8821 Midway West Rd",
     "addressRegion": "NC",
     "addressCountry": "US",
     "addressLocality": "Raleigh",
-    "postalCode": "27601"
+    "postalCode": "27617"
   },
   "areaServed": {
     "@type": "State",

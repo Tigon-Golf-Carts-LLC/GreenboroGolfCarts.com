@@ -11,7 +11,7 @@ export default function ShowroomPage() {
   const locations = [
     {
       name: "Raleigh Golf Carts",
-      address: "Raleigh, NC 27601",
+      address: "8821 Midway West Rd, Raleigh, NC 27617",
       phone: "919-824-1433",
       coordinates: "35.7796,-78.6382",
       googleMapsUrl: "https://www.google.com/maps/search/Raleigh+Golf+Carts+NC",

@@ -128,8 +128,8 @@ export default function ThankYouPage() {
               <div className="grid md:grid-cols-2 gap-6 text-left">
                 <div>
                   <h3 className="font-semibold text-gray-900 mb-2">Raleigh Golf Carts</h3>
-                  <p className="text-gray-600 text-sm mb-1">Serving Wake County</p>
-                  <p className="text-gray-600 text-sm mb-1">Raleigh, NC 27601</p>
+                  <p className="text-gray-600 text-sm mb-1">8821 Midway West Rd</p>
+                  <p className="text-gray-600 text-sm mb-1">Raleigh, NC 27617</p>
                   <p className="text-theme-orange font-semibold">919-824-1433</p>
                 </div>
                 <div>
