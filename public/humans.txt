@@ -59,7 +59,7 @@ Company: Raleigh Golf Carts
 Industry: Electric Golf Cart & Low Speed Vehicle Dealership
 Established: Premier North Carolina golf cart dealership
 Location: Raleigh, NC 27617
-Service Area: Raleigh, North Carolina (All 33 municipalities)
+Service Area: Raleigh, North Carolina (All 12 municipalities)
 Phone: 919-824-1433
 Email: info@raleighgolfcarts.com | raleighgolfcarts.com@gmail.com
 Website: https://raleighgolfcarts.com
@@ -186,7 +186,7 @@ Raleigh Municipalities Served:
 Barnegat, Raleigh, Beach Haven, Beachwood, Berkeley, Cary,
 Eagleswood, Harvey Cedars, Island Heights, Jackson, Lacey,
 Lakehurst, Durham, Lavallette, Little Egg Harbor, Long Beach,
-Manchester, Mantoloking, Ocean Gate, Ocean Township, Pine Beach,
+Manchester, Mantoloking, Wake County municipalities, Pine Beach,
 Plumsted, Holly Springs, Holly Springs Beach, Wake Forest,
 Seaside Park, Ship Bottom, South Raleigh, Stafford, Surf City,
 Raleigh, Tuckerton, Waretown

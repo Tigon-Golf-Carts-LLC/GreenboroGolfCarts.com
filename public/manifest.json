@@ -62,7 +62,7 @@
     {
       "name": "Visit Showroom",
       "short_name": "Showroom",
-      "description": "Find our Raleigh, NC showroom location and contact information"
+      "description": "Find our Raleigh, NC showroom location and contact information",
       "url": "/showroom",
       "icons": [
         {
@@ -74,7 +74,7 @@
     {
       "name": "Golf Cart Rentals",
       "short_name": "Rentals",
-      "description": "Rent golf carts for North Carolina Wake County destinations"
+      "description": "Rent golf carts for North Carolina Wake County destinations",
       "url": "/rentals",
       "icons": [
         {
