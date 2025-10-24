@@ -1,11 +1,11 @@
-# Security Policy - Bayville Golf Carts
+# Security Policy - Raleigh Golf Carts
 # Web Security Information and Contact Details
 
 # Contact Information for Security Issues
-Contact: security@bayvillegolfcarts.com
-Contact: 609-929-0998
+Contact: security@raleighgolfcarts.com
+Contact: 919-824-1433
 Preferred-Languages: en
-Location: 385 Atlantic City Blvd, Bayville, New Jersey 08721, USA
+Location: 8821 Midway West Rd, Raleigh, NC 27617, USA
 
 # Security Team Response Commitment
 Acknowledgment: 24 hours (business days)
@@ -14,7 +14,7 @@ Resolution-Target: 72 hours (critical issues)
 Escalation: 1 week (complex issues)
 
 # Website Security Information
-Canonical: https://bayvillegolfcarts.com/.well-known/security.txt
+Canonical: https://raleighgolfcarts.com/.well-known/security.txt
 Expires: 2025-12-31T23:59:59Z
 
 # Encryption and Security Measures
@@ -34,8 +34,8 @@ Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
 
 # Scope of Security Policy
 In-Scope:
-- https://bayvillegolfcarts.com/*
-- All subdomains of bayvillegolfcarts.com
+- https://raleighgolfcarts.com/*
+- All subdomains of raleighgolfcarts.com
 - Customer data handling systems
 - Contact form processing
 - Database systems (development environment)
@@ -135,11 +135,11 @@ Low Priority:
 - Security awareness training
 
 # Business Context Security
-Company: Bayville Golf Carts
+Company: Raleigh Golf Carts
 Industry: Electric Golf Cart Dealership
 Data Types: Customer contacts, inquiries, business information
 Compliance: General business security practices
-Location: New Jersey, USA (state privacy laws apply)
+Location: North Carolina, USA (state privacy laws apply)
 
 # Customer Data Protection
 Personal Information Handled:
@@ -172,7 +172,7 @@ Update Frequency: Semi-annual or after significant changes
 
 # Emergency Security Contact
 For urgent security issues outside business hours:
-Emergency Email: security@bayvillegolfcarts.com
+Emergency Email: security@raleighgolfcarts.com
 Subject Line: [URGENT SECURITY] - Brief description
 Response Time: Within 4 hours for critical issues
 
@@ -230,15 +230,15 @@ Industry Standards: General business security practices
 Accessibility: WCAG 2.1 AA compliance (security-related)
 
 # Contact Information Summary
-Primary Security Contact: security@bayvillegolfcarts.com
-Business Phone: 609-929-0998
-Business Address: Bayville, New Jersey 08721
-Website: https://bayvillegolfcarts.com
+Primary Security Contact: security@raleighgolfcarts.com
+Business Phone: 919-824-1433
+Business Address: Raleigh, NC 27617
+Website: https://raleighgolfcarts.com
 
 # Additional Resources
-Privacy Policy: https://bayvillegolfcarts.com/privacy-policy
-Terms of Service: https://bayvillegolfcarts.com/terms-of-service
-Accessibility Statement: https://bayvillegolfcarts.com/accessibility.txt
+Privacy Policy: https://raleighgolfcarts.com/privacy-policy
+Terms of Service: https://raleighgolfcarts.com/terms-of-service
+Accessibility Statement: https://raleighgolfcarts.com/accessibility.txt
 
 # Security Policy Scope
 This security policy applies to:
@@ -257,4 +257,4 @@ This policy does not cover:
 
 Last Updated: January 27, 2025
 Next Scheduled Review: July 27, 2025
-Contact: security@bayvillegolfcarts.com
+Contact: security@raleighgolfcarts.com

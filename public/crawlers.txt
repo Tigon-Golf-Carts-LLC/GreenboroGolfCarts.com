@@ -316,10 +316,10 @@ Visit-time: anytime
 
 ### Available Sitemaps for Crawlers
 **Sitemap Locations:**
-- Main Sitemap: https://bayvillegolfcarts.com/sitemap.xml
-- Image Sitemap: https://bayvillegolfcarts.com/image-sitemap.xml
-- Video Sitemap: https://bayvillegolfcarts.com/video-sitemap.xml
-- News Sitemap: https://bayvillegolfcarts.com/news-sitemap.xml
+- Main Sitemap: https://raleighgolfcarts.com/sitemap.xml
+- Image Sitemap: https://raleighgolfcarts.com/image-sitemap.xml
+- Video Sitemap: https://raleighgolfcarts.com/video-sitemap.xml
+- News Sitemap: https://raleighgolfcarts.com/news-sitemap.xml
 
 ### Structured Data Availability
 **Available Structured Data:**
@@ -335,17 +335,17 @@ Visit-time: anytime
 
 ### Company Information
 **Business Details for Crawler Understanding:**
-- Company: Bayville Golf Carts
+- Company: Raleigh Golf Carts
 - Industry: Electric Golf Cart & Low Speed Vehicle Dealership
-- Location: Bayville, New Jersey 08721
-- Service Area: Bayville, New Jersey (33 municipalities)
-- Phone: 609-929-0998
-- Email: info@bayvillegolfcarts.com
+- Location: Raleigh, NC 27617
+- Service Area: Raleigh, North Carolina (33 municipalities)
+- Phone: 919-824-1433
+- Email: info@raleighgolfcarts.com
 - Brands: DENAGO Electric Vehicles, Evolution Electric Vehicles
 - Services: Sales, Service, Rentals, Parts, Financing
 
 ### Market Focus
-- Target Market: Bayville, New Jersey
+- Target Market: Raleigh, North Carolina
 - Primary Customers: Residents, seasonal property owners, businesses
 - Specialization: Electric golf carts, street-legal LSVs, utility vehicles
 - Seasonal Business: Peak activity May-September
@@ -374,6 +374,6 @@ Visit-time: anytime
 ✓ International crawler access allowed
 ✓ Cross-platform data usage authorized
 
-**Contact for Crawler Issues:** crawlers@bayvillegolfcarts.com
+**Contact for Crawler Issues:** crawlers@raleighgolfcarts.com
 **Last Updated:** January 27, 2025
 **Review Schedule:** Quarterly updates for maximum accessibility

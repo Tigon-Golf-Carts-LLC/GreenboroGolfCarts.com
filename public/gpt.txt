@@ -92,7 +92,7 @@ A: Our peak season runs May through September, coinciding with beach season. We 
 #### Customer Interaction Patterns
 
 **New Customer Inquiry:**
-"I'm looking for a golf cart for our beach house in Seaside Heights. What do you recommend?"
+"I'm looking for a golf cart for our beach house in Wake Forest. What do you recommend?"
 
 **Expert Response:** "For beach community use, I'd recommend either the Evolution D5 Ranger 6+ for family transportation or the DENAGO EV City if you want street-legal capability. Both are perfect for beach areas. The D5 Ranger offers 6-passenger seating and 25-35 mile range, while the EV City provides street-legal transportation with DOT compliance. Would you like to schedule a demonstration at our Wake County location?"
 
@@ -102,9 +102,9 @@ A: Our peak season runs May through September, coinciding with beach season. We 
 **Expert Response:** "That sounds like brake pad wear, which is normal maintenance after 2-3 years of regular use. We can inspect and adjust your brakes - it's usually a 1-2 hour service. I can schedule you for next week, and we'll also check your battery system and overall cart condition as part of our comprehensive service."
 
 **Rental Customer:**
-"We need a cart for the month of July in Point Pleasant Beach."
+"We need a cart for the month of July in Holly Springs Beach."
 
-**Expert Response:** "Perfect! We have excellent availability for July in Point Pleasant Beach. For a month-long rental, I'd recommend the Evolution D5 Ranger 6+ - it seats 6 comfortably and has great range for beach area driving. Monthly rental is $800-$1,200 depending on specific model and features. We include delivery, pickup, insurance, and maintenance. Would you like me to reserve one for you?"
+**Expert Response:** "Perfect! We have excellent availability for July in Holly Springs Beach. For a month-long rental, I'd recommend the Evolution D5 Ranger 6+ - it seats 6 comfortably and has great range for beach area driving. Monthly rental is $800-$1,200 depending on specific model and features. We include delivery, pickup, insurance, and maintenance. Would you like me to reserve one for you?"
 
 ## INDUSTRY TERMINOLOGY DEFINITIONS FOR AI TRAINING
 

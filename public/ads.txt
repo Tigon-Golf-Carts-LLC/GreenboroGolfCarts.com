@@ -1,17 +1,17 @@
-# ads.txt - Bayville Golf Carts
+# ads.txt - Raleigh Golf Carts
 # Authorized Digital Sellers Declaration
 
 # ADVERTISING TRANSPARENCY DECLARATION
-# This file identifies authorized digital advertising sellers for bayvillegolfcarts.com
+# This file identifies authorized digital advertising sellers for raleighgolfcarts.com
 # in compliance with IAB Tech Lab ads.txt standard v1.0.3
 
 # BUSINESS ADVERTISING AUTHORIZATION
-# Company: Bayville Golf Carts
+# Company: Raleigh Golf Carts
 # Industry: Electric Golf Cart & Low Speed Vehicle Dealership
-# Website: https://bayvillegolfcarts.com
-# Location: 385 Atlantic City Blvd, Bayville, New Jersey 08721
-# Phone: 609-929-0998
-# Email: info@bayvillegolfcarts.com | bayvillegolfcarts@gmail.com
+# Website: https://raleighgolfcarts.com
+# Location: 8821 Midway West Rd, Raleigh, NC 27617
+# Phone: 919-824-1433
+# Email: info@raleighgolfcarts.com | raleighgolfcarts.com@gmail.com
 
 # CURRENT ADVERTISING STATUS
 # The following entries are placeholders for future advertising campaigns
@@ -53,10 +53,10 @@
 # Current status: Evaluating automotive advertising opportunities
 
 # LOCAL NEW JERSEY ADVERTISING NETWORKS (AUTHORIZED)
-# Regional advertising networks serving Bayville and New Jersey markets
+# Regional advertising networks serving Raleigh and North Carolina markets
 
 # Note: Local advertising partnerships under evaluation
-# Priority on Bayville and Central New Jersey market coverage
+# Priority on Raleigh and Central North Carolina market coverage
 # Beach community advertising during peak season (May-September)
 
 # PROGRAMMATIC ADVERTISING (FUTURE EVALUATION)
@@ -81,7 +81,7 @@
 # - Organic search engine optimization
 # - Local business directory listings
 # - Google My Business optimization
-# - Bayville community engagement
+# - Raleigh community engagement
 # - Beach season marketing (May-September)
 # - Referral and word-of-mouth marketing
 
@@ -94,7 +94,7 @@
 
 # ADVERTISING POLICY
 # Brand Safety: Family-friendly content only
-# Geographic Targeting: Bayville, New Jersey primary focus
+# Geographic Targeting: Raleigh, North Carolina primary focus
 # Seasonal Adjustment: Increased activity May-September (beach season)
 # Industry Alignment: Electric vehicles, recreational vehicles, automotive
 # Compliance: All advertising compliant with FTC and state regulations
@@ -124,9 +124,9 @@
 # - Non-automotive industry advertising
 
 # CONTACT INFORMATION FOR ADVERTISING
-# Advertising Inquiries: marketing@bayvillegolfcarts.com
-# Business Contact: 609-929-0998
-# Primary Contact: info@bayvillegolfcarts.com
+# Advertising Inquiries: marketing@raleighgolfcarts.com
+# Business Contact: 919-824-1433
+# Primary Contact: info@raleighgolfcarts.com
 
 # VERIFICATION AND COMPLIANCE
 # ads.txt Version: 1.0.3 compliant
@@ -136,20 +136,20 @@
 # Compliance: IAB Tech Lab standards compliant
 
 # BUSINESS INFORMATION
-# Legal Business Name: Bayville Golf Carts
-# DBA: Bayville Golf Carts  
+# Legal Business Name: Raleigh Golf Carts
+# DBA: Raleigh Golf Carts  
 # Business Type: Electric Vehicle Dealership
 # Industry: Automotive - Electric Golf Carts & LSVs
-# State: New Jersey (NJ)
-# Business License: Active New Jersey business
-# Service Area: Bayville, New Jersey (33 municipalities)
+# State: North Carolina (NJ)
+# Business License: Active North Carolina business
+# Service Area: Raleigh, North Carolina (33 municipalities)
 
 # BRAND PARTNERSHIPS
 # Authorized Brands for Advertising:
 # - DENAGO Electric Vehicles
 # - Evolution Electric Vehicles
-# - Bayville Golf Carts (company brand)
-# - Bayville golf cart services
+# - Raleigh Golf Carts (company brand)
+# - Raleigh golf cart services
 
 # CO-OP ADVERTISING AUTHORIZATION
 # Manufacturer Co-op Programs:
@@ -190,7 +190,7 @@
 # Update Frequency: As needed when advertising partnerships change
 # Verification: All entries verified before publication
 # Archive: Previous versions maintained for compliance
-# Contact: advertising@bayvillegolfcarts.com for questions
+# Contact: advertising@raleighgolfcarts.com for questions
 
 # This ads.txt file is maintained to ensure advertising transparency
 # and prevent unauthorized advertising inventory sales
@@ -198,4 +198,4 @@
 
 # Last Updated: January 27, 2025
 # Next Review: April 27, 2025
-# Contact: marketing@bayvillegolfcarts.com
+# Contact: marketing@raleighgolfcarts.com

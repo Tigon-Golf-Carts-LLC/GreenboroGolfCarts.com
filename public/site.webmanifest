@@ -1,7 +1,7 @@
 {
-  "name": "Bayville Golf Carts - New Jersey's Premier Electric Golf Cart Dealership",
-  "short_name": "Bayville Golf Carts",
-  "description": "New Jersey's premier electric golf cart dealership serving Ocean County. DENAGO & Evolution vehicles, sales, service, rentals, financing. Call 609-929-0998.",
+  "name": "Raleigh Golf Carts - North Carolina's Premier Electric Golf Cart Dealership",
+  "short_name": "Raleigh Golf Carts",
+  "description": "North Carolina's premier electric golf cart dealership serving Wake County. DENAGO & Evolution vehicles, sales, service, rentals, financing. Call 919-824-1433.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0e2e55",
@@ -88,8 +88,8 @@
   },
   
   "scope_extensions": [
-    {"origin": "https://www.bayvillegolfcarts.com"},
-    {"origin": "https://bayvillegolfcarts.com"}
+    {"origin": "https://www.raleighgolfcarts.com"},
+    {"origin": "https://raleighgolfcarts.com"}
   ],
   
   "protocol_handlers": [
@@ -127,9 +127,9 @@
       ]
     },
     {
-      "name": "Visit Bayville Showroom",
+      "name": "Visit Raleigh Showroom",
       "short_name": "Showroom",
-      "description": "TIGON Golf Carts Bayville, NJ location",
+      "description": "TIGON Golf Carts Raleigh, NJ location",
       "url": "/showroom",
       "icons": [
         {
@@ -153,7 +153,7 @@
     {
       "name": "Contact & Service",
       "short_name": "Contact",
-      "description": "Call 609-929-0998 for sales and service",
+      "description": "Call 919-824-1433 for sales and service",
       "url": "/contact",
       "icons": [
         {
@@ -170,7 +170,7 @@
       "sizes": "1920x1080",
       "type": "image/jpeg",
       "form_factor": "wide",
-      "label": "Bayville Golf Carts New Jersey Dealership Showroom"
+      "label": "Raleigh Golf Carts North Carolina Dealership Showroom"
     },
     {
       "src": "/attached_assets/a-photograph-of-a-modern-golf-cart-deale_BmkjJPKgRKmt_qykvK10yQ_qUKFPYosR52Nhi9vhPGJ5A_1755541056711.jpeg",

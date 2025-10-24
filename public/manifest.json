@@ -1,7 +1,7 @@
 {
-  "name": "Bayville Golf Carts",
-  "short_name": "Bayville Golf Carts",
-  "description": "New Jersey's premier electric golf cart dealership. DENAGO & Evolution vehicles, sales, service, rentals throughout Ocean County.",
+  "name": "Raleigh Golf Carts",
+  "short_name": "Raleigh Golf Carts",
+  "description": "North Carolina's premier electric golf cart dealership. DENAGO & Evolution vehicles, sales, service, rentals throughout Wake County.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0e2e55",
@@ -62,7 +62,7 @@
     {
       "name": "Visit Showroom",
       "short_name": "Showroom",
-      "description": "Find our Bayville, NJ showroom location and contact information"
+      "description": "Find our Raleigh, NC showroom location and contact information"
       "url": "/showroom",
       "icons": [
         {
@@ -74,7 +74,7 @@
     {
       "name": "Golf Cart Rentals",
       "short_name": "Rentals",
-      "description": "Rent golf carts for New Jersey beach destinations"
+      "description": "Rent golf carts for North Carolina Wake County destinations"
       "url": "/rentals",
       "icons": [
         {
@@ -86,7 +86,7 @@
     {
       "name": "Contact Us",
       "short_name": "Contact",
-      "description": "Call 609-929-0998 or contact us for sales and service",
+      "description": "Call 919-824-1433 or contact us for sales and service",
       "url": "/contact",
       "icons": [
         {
@@ -118,8 +118,8 @@
   },
   
   "scope_extensions": [
-    {"origin": "https://www.bayvillegolfcarts.com"},
-    {"origin": "https://bayvillegolfcarts.com"}
+    {"origin": "https://www.raleighgolfcarts.com"},
+    {"origin": "https://raleighgolfcarts.com"}
   ],
   
   "protocol_handlers": [
@@ -145,7 +145,7 @@
       "sizes": "1920x1080",
       "type": "image/jpeg",
       "form_factor": "wide",
-      "label": "Bayville Golf Carts Showroom"
+      "label": "Raleigh Golf Carts Showroom"
     },
     {
       "src": "/attached_assets/a-photograph-of-a-modern-golf-cart-deale_BmkjJPKgRKmt_qykvK10yQ_qUKFPYosR52Nhi9vhPGJ5A_1755541056711.jpeg",

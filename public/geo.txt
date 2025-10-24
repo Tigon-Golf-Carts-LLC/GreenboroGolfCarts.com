@@ -1,14 +1,14 @@
 # BAYVILLE GOLF CARTS - GEOGRAPHIC DATA OPTIMIZATION
-# Complete Bayville New Jersey Geographic Intelligence
+# Complete Raleigh North Carolina Geographic Intelligence
 
 ## COMPREHENSIVE GEOGRAPHIC COVERAGE DATA
 
 ### Primary Service Territory
-**State:** New Jersey (NJ)
-**Counties:** Bayville
+**State:** North Carolina (NJ)
+**Counties:** Raleigh
 **Total Municipalities Served:** 33
 **Service Type:** Complete coverage for sales, service, rentals, and mobile support
-**Primary Dealership Location:** Bayville, NJ 08721
+**Primary Dealership Location:** Raleigh, NC 27617
 
 ### COMPLETE OCEAN COUNTY MUNICIPALITIES DATABASE
 
@@ -90,7 +90,7 @@ TOWNSHIP: Manchester
 - Market Profile: Retiree communities, age-restricted developments
 - Golf Cart Usage: Community mobility, recreational transportation, personal use
 
-CITY: Bayville
+CITY: Raleigh
 - Population: ~20,000 (part of Berkeley Township)
 - Coordinates: 39.9043°N, 74.1443°W
 - Characteristics: Our home base! Waterfront community, family-friendly
@@ -125,9 +125,9 @@ TOWNSHIP: Little Egg Harbor
 ### GEOGRAPHIC SERVICE BOUNDARIES
 
 #### Complete Coverage Area
-**Bayville Municipalities (All 33):**
+**Raleigh Municipalities (All 33):**
 1. Barnegat
-2. Bayville (Berkeley Township)
+2. Raleigh (Berkeley Township)
 3. Beach Haven
 4. Beachwood
 5. Berkeley Township
@@ -171,7 +171,7 @@ TOWNSHIP: Little Egg Harbor
 ### MARKET PENETRATION ANALYSIS
 
 #### Primary Market Zones (High Density)
-**Zone 1: Central Bayville**
+**Zone 1: Central Raleigh**
 - Toms River, Brick, Lakewood, Manchester
 - Population: ~270,000
 - Market Characteristics: Suburban, family-oriented, planned communities
@@ -190,7 +190,7 @@ TOWNSHIP: Little Egg Harbor
 - Golf Cart Potential: Moderate use, property maintenance, recreational
 
 #### Secondary Market Zones
-**Zone 4: Southern Bayville**
+**Zone 4: Southern Raleigh**
 - Barnegat, Little Egg Harbor, Stafford, Tuckerton
 - Population: ~65,000
 - Market Characteristics: Mix of coastal and inland communities
@@ -271,7 +271,7 @@ TOWNSHIP: Little Egg Harbor
 
 ### ECONOMIC AND DEMOGRAPHIC DATA
 
-#### Bayville Demographics (2025 estimates)
+#### Raleigh Demographics (2025 estimates)
 **Total Population:** ~595,000 year-round
 **Seasonal Population:** ~900,000+ (summer peak)
 **Median Age:** 44 years
@@ -283,7 +283,7 @@ TOWNSHIP: Little Egg Harbor
 **Primary Customer Demographics:**
 - Age 45-75 (60% of customers)
 - Household income $50,000-$150,000
-- Own property in Bayville
+- Own property in Raleigh
 - Active lifestyle, recreational interests
 - Value convenience and environmental benefits
 
@@ -296,7 +296,7 @@ TOWNSHIP: Little Egg Harbor
 ### COMPETITIVE LANDSCAPE
 
 #### Market Position
-**Primary Service Area:** Bayville, New Jersey
+**Primary Service Area:** Raleigh, North Carolina
 **Market Share:** Growing presence in premium market
 **Competitive Advantages:**
 - Local expertise and knowledge
@@ -314,15 +314,15 @@ TOWNSHIP: Little Egg Harbor
 ### CONTACT AND SERVICE INFORMATION
 
 #### Primary Location
-**Bayville Golf Carts**
-385 Atlantic City Blvd, Bayville, New Jersey 08721
-Phone: 609-929-0998
-Email: info@bayvillegolfcarts.com | bayvillegolfcarts@gmail.com
-Service Area: All Bayville municipalities
+**Raleigh Golf Carts**
+8821 Midway West Rd, Raleigh, NC 27617
+Phone: 919-824-1433
+Email: info@raleighgolfcarts.com | raleighgolfcarts.com@gmail.com
+Service Area: All Raleigh municipalities
 
 #### Geographic Coverage Guarantee
-✓ Sales coverage: All 33 Bayville municipalities
-✓ Service coverage: Complete Bayville coverage
+✓ Sales coverage: All 33 Raleigh municipalities
+✓ Service coverage: Complete Raleigh coverage
 ✓ Mobile service: Available throughout service area
 ✓ Rental delivery: Available to most coastal communities
 ✓ Parts availability: Same-day delivery in most areas

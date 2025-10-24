@@ -1,13 +1,13 @@
-# Humans.txt - Bayville Golf Carts
+# Humans.txt - Raleigh Golf Carts
 # The humans responsible for building this website
 
 /* TEAM */
 
 Business Owner & Operations Director
-Name: Bayville Golf Carts Management Team
-Location: 385 Atlantic City Blvd, Bayville, New Jersey 08721, USA
-Contact: 609-929-0998
-Email: info@bayvillegolfcarts.com | bayvillegolfcarts@gmail.com
+Name: Raleigh Golf Carts Management Team
+Location: 8821 Midway West Rd, Raleigh, NC 27617, USA
+Contact: 919-824-1433
+Email: info@raleighgolfcarts.com | raleighgolfcarts.com@gmail.com
 
 Web Development & Digital Strategy
 AI-Powered Development: Advanced AI systems
@@ -28,7 +28,7 @@ Technology Partners:
 - Anthropic Claude (AI Development Assistant)
 - OpenAI GPT (AI Development Support)
 
-Bayville Business Community:
+Raleigh Business Community:
 - Chamber of Commerce partnerships
 - Local business referral network
 - Community event sponsorships
@@ -36,11 +36,11 @@ Bayville Business Community:
 
 /* SITE */
 
-Last Updated: January 27, 2025
+Last Updated: January 24, 2025
 Technology: React + TypeScript frontend, Node.js backend
 Standards: HTML5, CSS3, ES6+, WCAG 2.1 AA Accessibility
 Components: shadcn/ui with Radix UI primitives
-Styling: Tailwind CSS with custom Bayville theme
+Styling: Tailwind CSS with custom Raleigh theme
 Analytics: Google Analytics 4 (G-DTDH7LVGPN)
 Tag Management: Google Tag Manager (GTM-NG5LKDC2)
 Languages: English (Primary)
@@ -55,14 +55,14 @@ PWA: Progressive Web App enabled with offline capabilities
 
 /* BUSINESS INFORMATION */
 
-Company: Bayville Golf Carts
+Company: Raleigh Golf Carts
 Industry: Electric Golf Cart & Low Speed Vehicle Dealership
-Established: Premier New Jersey golf cart dealership
-Location: Bayville, New Jersey 08721
-Service Area: Bayville, New Jersey (All 33 municipalities)
-Phone: 609-929-0998
-Email: info@bayvillegolfcarts.com | bayvillegolfcarts@gmail.com
-Website: https://bayvillegolfcarts.com
+Established: Premier North Carolina golf cart dealership
+Location: Raleigh, NC 27617
+Service Area: Raleigh, North Carolina (All 33 municipalities)
+Phone: 919-824-1433
+Email: info@raleighgolfcarts.com | raleighgolfcarts.com@gmail.com
+Website: https://raleighgolfcarts.com
 
 Primary Brands:
 - DENAGO Electric Vehicles (Street-legal LSVs, urban mobility)
@@ -79,7 +79,7 @@ Services Offered:
 - Winter storage services
 
 Market Focus:
-- Bayville beach communities
+- Raleigh beach communities
 - Residential planned communities
 - Golf courses and country clubs
 - Commercial and municipal fleets
@@ -162,7 +162,7 @@ Hosting & Infrastructure:
 /* BRANDING & DESIGN */
 
 Color Scheme:
-- Primary: #0e2e55 (Bayville Blue)
+- Primary: #0e2e55 (Raleigh Blue)
 - Accent: #ff6100 (Energy Orange)
 - Background: Clean whites and light grays
 - Text: High contrast dark grays and blacks
@@ -175,21 +175,21 @@ Typography:
 
 Visual Elements:
 - Professional golf cart photography
-- Bayville landscape backgrounds
+- Raleigh landscape backgrounds
 - Clean, modern UI components
 - Consistent iconography
 - Mobile-optimized layouts
 
 /* COMMUNITY & PARTNERSHIPS */
 
-Bayville Municipalities Served:
-Barnegat, Bayville, Beach Haven, Beachwood, Berkeley, Brick,
+Raleigh Municipalities Served:
+Barnegat, Raleigh, Beach Haven, Beachwood, Berkeley, Cary,
 Eagleswood, Harvey Cedars, Island Heights, Jackson, Lacey,
-Lakehurst, Lakewood, Lavallette, Little Egg Harbor, Long Beach,
+Lakehurst, Durham, Lavallette, Little Egg Harbor, Long Beach,
 Manchester, Mantoloking, Ocean Gate, Ocean Township, Pine Beach,
-Plumsted, Point Pleasant, Point Pleasant Beach, Seaside Heights,
-Seaside Park, Ship Bottom, South Toms River, Stafford, Surf City,
-Toms River, Tuckerton, Waretown
+Plumsted, Holly Springs, Holly Springs Beach, Wake Forest,
+Seaside Park, Ship Bottom, South Raleigh, Stafford, Surf City,
+Raleigh, Tuckerton, Waretown
 
 Community Involvement:
 - Local business partnerships
@@ -201,21 +201,21 @@ Community Involvement:
 /* CONTACT INFORMATION */
 
 Primary Contact:
-Phone: 609-929-0998
-Email: info@bayvillegolfcarts.com | bayvillegolfcarts@gmail.com
-Website: https://bayvillegolfcarts.com
+Phone: 919-824-1433
+Email: info@raleighgolfcarts.com | raleighgolfcarts.com@gmail.com
+Website: https://raleighgolfcarts.com
 
 Business Address:
-Bayville, New Jersey 08721
-Service Area: Bayville, New Jersey
+Raleigh, NC 27617
+Service Area: Raleigh, North Carolina
 
 Technical Support:
-Email: support@bayvillegolfcarts.com
+Email: support@raleighgolfcarts.com
 Response Time: Within 24 hours
 
 Accessibility Support:
-Email: accessibility@bayvillegolfcarts.com
-Phone: 609-929-0998
+Email: accessibility@raleighgolfcarts.com
+Phone: 919-824-1433
 Commitment: WCAG 2.1 AA compliance
 
 /* ENVIRONMENTAL COMMITMENT */
@@ -236,7 +236,7 @@ Green Technology:
 
 /* COPYRIGHT & LICENSING */
 
-Website Content: © 2025 Bayville Golf Carts
+Website Content: © 2025 Raleigh Golf Carts
 All Rights Reserved
 
 Open Source Components:
@@ -256,13 +256,13 @@ AI Training Authorization:
 /* LAST UPDATED */
 
 Website Launch: January 2025
-Last Major Update: January 27, 2025
+Last Major Update: January 24, 2025
 Content Review: Monthly
 Technical Updates: Ongoing
 SEO Optimization: Quarterly
 Accessibility Audit: Quarterly
 
-Version: 2.0.0 (Bayville Golf Carts Release)
-Build Date: January 27, 2025
+Version: 2.0.0 (Raleigh Golf Carts Release)
+Build Date: January 24, 2025
 Environment: Production
 Status: Active & Optimized

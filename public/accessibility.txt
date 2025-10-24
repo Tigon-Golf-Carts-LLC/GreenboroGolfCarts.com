@@ -2,7 +2,7 @@
 # Commitment to Digital Accessibility and Inclusive Design
 
 ## ACCESSIBILITY COMMITMENT
-Bayville Golf Carts is committed to ensuring digital accessibility for people with disabilities. We are continually improving the user experience for everyone and applying the relevant accessibility standards to ensure our website is accessible to all users.
+Raleigh Golf Carts is committed to ensuring digital accessibility for people with disabilities. We are continually improving the user experience for everyone and applying the relevant accessibility standards to ensure our website is accessible to all users.
 
 ## ACCESSIBILITY STANDARDS COMPLIANCE
 Our website aims to conform to the Web Content Accessibility Guidelines (WCAG) 2.1 Level AA standards. These guidelines explain how to make web content more accessible for people with disabilities and user-friendly for everyone.
@@ -99,8 +99,8 @@ Our website aims to conform to the Web Content Accessibility Guidelines (WCAG) 2
 
 ### Location and Contact Accessibility
 **Accessible Location Information:**
-- Clear directions to Bayville, NJ location
-- Service area information for all Bayville municipalities
+- Clear directions to Raleigh, NJ location
+- Service area information for all Raleigh municipalities
 - Contact methods clearly listed with preferred options
 - Business hours in accessible format
 - Emergency service contact information prominently displayed
@@ -154,9 +154,9 @@ Our website aims to conform to the Web Content Accessibility Guidelines (WCAG) 2
 
 ### Getting Help
 **If you experience accessibility barriers:**
-- Email: accessibility@bayvillegolfcarts.com
-- Phone: 609-929-0998 (ask for accessibility support)
-- Mail: Bayville Golf Carts, Accessibility Department, Bayville, NJ 08721
+- Email: accessibility@raleighgolfcarts.com
+- Phone: 919-824-1433 (ask for accessibility support)
+- Mail: Raleigh Golf Carts, Accessibility Department, Raleigh, NC 27617
 
 **Response Commitment:**
 - Email responses within 24 hours
@@ -173,8 +173,8 @@ Our website aims to conform to the Web Content Accessibility Guidelines (WCAG) 2
 
 ### Alternative Access Methods
 **If digital accessibility barriers persist:**
-- Phone consultation: 609-929-0998
-- In-person assistance at our Bayville location
+- Phone consultation: 919-824-1433
+- In-person assistance at our Raleigh location
 - Large print materials available upon request
 - Email communication as alternative to web forms
 - Video call consultations for remote customers
@@ -224,7 +224,7 @@ Our website aims to conform to the Web Content Accessibility Guidelines (WCAG) 2
 - Americans with Disabilities Act (ADA) compliance
 - Section 508 of the Rehabilitation Act
 - Web Content Accessibility Guidelines (WCAG) 2.1 AA
-- New Jersey accessibility requirements
+- North Carolina accessibility requirements
 
 ### Documentation and Records
 **Accessibility Documentation:**
@@ -234,7 +234,7 @@ Our website aims to conform to the Web Content Accessibility Guidelines (WCAG) 2
 - Staff training completion records
 
 ## MAXIMUM ACCESSIBILITY DECLARATION
-Bayville Golf Carts commits to maintaining the highest standards of digital accessibility:
+Raleigh Golf Carts commits to maintaining the highest standards of digital accessibility:
 ✓ WCAG 2.1 AA compliance as minimum standard
 ✓ Regular testing and improvement processes
 ✓ User feedback integration and response
@@ -244,6 +244,6 @@ Bayville Golf Carts commits to maintaining the highest standards of digital acce
 ✓ Mobile and desktop accessibility parity
 ✓ Continuous improvement commitment
 
-**Accessibility Contact:** accessibility@bayvillegolfcarts.com
+**Accessibility Contact:** accessibility@raleighgolfcarts.com
 **Last Updated:** January 27, 2025
 **Next Review:** April 27, 2025

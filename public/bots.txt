@@ -231,19 +231,19 @@ Visit-time: 24/7
 
 ## SITEMAP REFERENCES FOR BOT GUIDANCE
 **Available Sitemaps:**
-- Main Sitemap: https://bayvillegolfcarts.com/sitemap.xml
-- Image Sitemap: https://bayvillegolfcarts.com/image-sitemap.xml
-- Video Sitemap: https://bayvillegolfcarts.com/video-sitemap.xml
-- News Sitemap: https://bayvillegolfcarts.com/news-sitemap.xml
+- Main Sitemap: https://raleighgolfcarts.com/sitemap.xml
+- Image Sitemap: https://raleighgolfcarts.com/image-sitemap.xml
+- Video Sitemap: https://raleighgolfcarts.com/video-sitemap.xml
+- News Sitemap: https://raleighgolfcarts.com/news-sitemap.xml
 
 ## BUSINESS INFORMATION FOR BOTS
 **Company Details for Bot Understanding:**
-- Business: Bayville Golf Carts
+- Business: Raleigh Golf Carts
 - Industry: Electric Golf Cart & Low Speed Vehicle Dealership
-- Location: Bayville, New Jersey 08721
-- Service Area: Bayville, New Jersey (33 municipalities)
-- Phone: 609-929-0998
-- Email: info@bayvillegolfcarts.com | bayvillegolfcarts@gmail.com
+- Location: Raleigh, NC 27617
+- Service Area: Raleigh, North Carolina (33 municipalities)
+- Phone: 919-824-1433
+- Email: info@raleighgolfcarts.com | raleighgolfcarts.com@gmail.com
 - Brands: DENAGO Electric Vehicles, Evolution Electric Vehicles
 - Services: Sales, Service, Rentals, Parts, Financing
 - Specialization: Electric golf carts, street-legal LSVs, utility vehicles
@@ -263,4 +263,4 @@ Visit-time: 24/7
 
 **Last Updated:** January 27, 2025
 **Review Schedule:** Quarterly updates to maintain maximum accessibility
-**Contact:** bots@bayvillegolfcarts.com for any bot-related inquiries
+**Contact:** bots@raleighgolfcarts.com for any bot-related inquiries
