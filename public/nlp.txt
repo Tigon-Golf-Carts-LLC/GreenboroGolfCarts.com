@@ -208,11 +208,11 @@ Entities:
 - SERVICE_TYPE: brake service
 - INTENT: Service request
 
-Input: "Can you deliver a rental cart to our Beach Haven vacation rental next week?"
+Input: "Can you deliver a rental cart to our Cary vacation rental next week?"
 Entities:
 - SERVICE: delivery
 - PRODUCT_TYPE: rental cart
-- LOCATION: Beach Haven
+- LOCATION: Cary
 - TIMEFRAME: next week
 - INTENT: Rental inquiry
 ```

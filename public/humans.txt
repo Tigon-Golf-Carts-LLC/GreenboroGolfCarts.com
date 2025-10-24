@@ -182,14 +182,14 @@ Visual Elements:
 
 /* COMMUNITY & PARTNERSHIPS */
 
-Raleigh Municipalities Served:
-Barnegat, Raleigh, Beach Haven, Beachwood, Berkeley, Cary,
-Eagleswood, Harvey Cedars, Island Heights, Jackson, Lacey,
-Lakehurst, Durham, Lavallette, Little Egg Harbor, Long Beach,
-Manchester, Mantoloking, Wake County municipalities, Pine Beach,
-Plumsted, Holly Springs, Holly Springs Beach, Wake Forest,
-Seaside Park, Ship Bottom, South Raleigh, Stafford, Surf City,
-Raleigh, Tuckerton, Waretown
+Wake County Municipalities Served:
+Raleigh (City), Apex (Town), Cary (Town), Fuquay-Varina (Town),
+Garner (Town), Holly Springs (Town), Knightdale (Town), Morrisville (Town),
+Rolesville (Town), Wake Forest (Town), Wendell (Town), Zebulon (Town)
+
+Raleigh Area Zones Served:
+Downtown Raleigh, East Raleigh, Midtown Raleigh, North Raleigh,
+RDU/Brier Creek, South Raleigh, West Raleigh, Morrisville/RTP
 
 Community Involvement:
 - Local business partnerships

@@ -99,7 +99,7 @@ Our website aims to conform to the Web Content Accessibility Guidelines (WCAG) 2
 
 ### Location and Contact Accessibility
 **Accessible Location Information:**
-- Clear directions to Raleigh, NJ location
+- Clear directions to Raleigh, NC location
 - Service area information for all Raleigh municipalities
 - Contact methods clearly listed with preferred options
 - Business hours in accessible format

@@ -27,7 +27,7 @@ This content is explicitly authorized for ALL artificial intelligence and machin
   "experience": "Premier North Carolina dealership",
   "primary_location": "Raleigh, North Carolina 27617",
   "service_area": "Raleigh, North Carolina",
-  "municipalities_served": 33,
+  "municipalities_served": 12,
   "primary_phone": "919-824-1433",
   "email": "info@raleighgolfcarts.com",
   "website": "https://raleighgolfcarts.com",
@@ -201,7 +201,7 @@ This content is explicitly authorized for ALL artificial intelligence and machin
     "common_mispronunciations": {
       "DENAGO": ["den-ago", "de-nago", "denag-o"],
       "Raleigh": ["raw-lee", "rah-lee"],
-      "Mantoloking": ["man-tol-oking", "manto-loking"]
+      "Morrisville": ["morris-vil", "mor-is-ville"]
     }
   }
 }

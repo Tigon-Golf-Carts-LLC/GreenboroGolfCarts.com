@@ -52,7 +52,7 @@
 # cars.com, EXAMPLE123456789, DIRECT, automotive_network_id
 # Current status: Evaluating automotive advertising opportunities
 
-# LOCAL NEW JERSEY ADVERTISING NETWORKS (AUTHORIZED)
+# LOCAL NORTH CAROLINA ADVERTISING NETWORKS (AUTHORIZED)
 # Regional advertising networks serving Raleigh and North Carolina markets
 
 # Note: Local advertising partnerships under evaluation
