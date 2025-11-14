@@ -5,33 +5,33 @@ import { MapPin, Phone, Clock, Star, Facebook, ExternalLink, Youtube } from "luc
 import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
-import { RALEIGH_AREA_LOCATIONS } from "@/data/raleighAreaLocations";
+import { GREENSBORO_AREA_LOCATIONS } from "@/data/greensboroAreaLocations";
 
 export default function ShowroomPage() {
   const locations = [
     {
-      name: "Raleigh Golf Carts",
-      address: "8821 Midway West Rd, Raleigh, NC 27617",
+      name: "Greenboro Golf Carts",
+      address: "2850 W Gate City Blvd, Greensboro, NC 27403",
       phone: "919-824-1433",
-      coordinates: "35.7796,-78.6382",
-      googleMapsUrl: "https://www.google.com/maps/search/Raleigh+Golf+Carts+NC",
+      coordinates: "36.0726,-79.7920",
+      googleMapsUrl: "https://www.google.com/maps/search/Greenboro+Golf+Carts+NC",
       facebookUrl: "#",
       youtubeUrl: "#",
-      websiteUrl: "https://raleighgolfcarts.com",
+      websiteUrl: "https://greenborogolfcarts.com",
       reviewUrl: "#",
-      city: "Raleigh",
+      city: "Greensboro",
       type: "physical"
     },
     {
-      name: "Raleigh Golf Carts Service Center",
-      address: "Wake County, NC",
+      name: "Greenboro Golf Carts Service Center",
+      address: "Guilford County, NC",
       phone: "919-824-1433",
-      coordinates: "35.7796,-78.6382",
-      googleMapsUrl: "https://www.google.com/maps/search/Wake+County+Golf+Cart+Service+NC",
+      coordinates: "36.0726,-79.7920",
+      googleMapsUrl: "https://www.google.com/maps/search/Guilford+County+Golf+Cart+Service+NC",
       youtubeUrl: "#",
-      websiteUrl: "https://raleighgolfcarts.com/services",
+      websiteUrl: "https://greenborogolfcarts.com/services",
       reviewUrl: "#",
-      city: "Wake County",
+      city: "Guilford County",
       type: "service"
     }
   ];
@@ -39,10 +39,10 @@ export default function ShowroomPage() {
   return (
     <>
       <SEOHead 
-        title="Raleigh Golf Carts North Carolina Showroom"
-        description="Visit Raleigh Golf Carts, North Carolina's premier golf cart showroom with complete DENAGO and EVOLUTION lineup serving all Raleigh area municipalities. Call 919-824-1433."
-        keywords="Raleigh golf carts showroom, golf cart dealership North Carolina, DENAGO EVOLUTION Raleigh, North Carolina golf cart sales, Raleigh NC"
-        canonicalUrl="https://raleighgolfcarts.com/showroom"
+        title="Greenboro Golf Carts North Carolina Showroom"
+        description="Visit Greenboro Golf Carts, North Carolina's premier golf cart showroom with complete DENAGO and EVOLUTION lineup serving all Greensboro area municipalities. Call 919-824-1433."
+        keywords="Greensboro golf carts showroom, golf cart dealership North Carolina, DENAGO EVOLUTION Greensboro, North Carolina golf cart sales, Greensboro NC"
+        canonicalUrl="https://greenborogolfcarts.com/showroom"
         heroBackgroundImage="/attached_assets/Raleigh Golf Carts - Golf Carts In Raleigh North Carolina 1_1756238390938.jpeg"
         ogType="website"
       />
@@ -51,11 +51,11 @@ export default function ShowroomPage() {
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("showroom")}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">
-            Raleigh Golf Carts North Carolina Showroom
+            Greenboro Golf Carts North Carolina Showroom
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
             Visit our premier North Carolina showroom featuring the complete lineup of DENAGO and EVOLUTION electric vehicles. 
-            Serving all Raleigh area municipalities from Raleigh to Wake Forest.
+            Serving all Greensboro area municipalities from Greensboro to High Point.
           </p>
           <div className="flex justify-center">
             <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
@@ -71,7 +71,7 @@ export default function ShowroomPage() {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4 text-theme-primary">Our Locations</h2>
-            <p className="text-xl text-gray-600">Serving all of Raleigh area with expert golf cart sales and service</p>
+            <p className="text-xl text-gray-600">Serving all of Greensboro area with expert golf cart sales and service</p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-8">

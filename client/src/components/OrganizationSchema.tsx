@@ -9,25 +9,25 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
     const baseStructuredData = {
       "@context": "https://schema.org",
       "@type": "Organization",
-      "name": "Raleigh Golf Carts",
-      "description": "Premier golf cart dealership in Raleigh, North Carolina specializing in electric golf carts, sales, service, rentals, and financing serving Raleigh, Wake County, Durham, and all Raleigh area communities.",
-      "url": "https://raleighgolfcarts.com",
-      "logo": "https://raleighgolfcarts.com/attached_assets/Raleigh_Golf_Carts_logo.png",
-      "image": "https://raleighgolfcarts.com/attached_assets/Raleigh_Golf_Carts_logo.png",
+      "name": "Greenboro Golf Carts",
+      "description": "Premier golf cart dealership in Greensboro, North Carolina specializing in electric golf carts, sales, service, rentals, and financing serving Greensboro, Guilford County, High Point, and all Greensboro area communities.",
+      "url": "https://greenborogolfcarts.com",
+      "logo": "https://greenborogolfcarts.com/attached_assets/Raleigh_Golf_Carts_logo.png",
+      "image": "https://greenborogolfcarts.com/attached_assets/Raleigh_Golf_Carts_logo.png",
       "telephone": "919-824-1433",
-      "email": "info@raleighgolfcarts.com",
+      "email": "info@greenborogolfcarts.com",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "8821 Midway West Rd",
-        "addressLocality": "Raleigh",
+        "streetAddress": "2850 W Gate City Blvd",
+        "addressLocality": "Greensboro",
         "addressRegion": "NC",
-        "postalCode": "27617",
+        "postalCode": "27403",
         "addressCountry": "US"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "35.7796",
-        "longitude": "-78.6382"
+        "latitude": "36.0726",
+        "longitude": "-79.7920"
       },
       "openingHours": [
         "Mo-Fr 09:00-18:00",
@@ -35,7 +35,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
       ],
       "serviceArea": {
         "@type": "AdministrativeArea",
-        "name": "Raleigh, North Carolina"
+        "name": "Greensboro, North Carolina"
       },
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
@@ -99,9 +99,9 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
         "worstRating": "1"
       },
       "sameAs": [
-        "https://www.facebook.com/raleighgolfcarts",
-        "https://www.instagram.com/raleighgolfcarts",
-        "https://www.linkedin.com/company/raleighgolfcarts"
+        "https://www.facebook.com/greenborogolfcarts",
+        "https://www.instagram.com/greenborogolfcarts",
+        "https://www.linkedin.com/company/greenborogolfcarts"
       ]
     };
 

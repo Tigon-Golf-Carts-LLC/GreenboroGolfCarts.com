@@ -12,20 +12,20 @@ export default function LocationSchema({
   municipalityName, 
   municipalityType, 
   pageType = 'location',
-  latitude = "35.7796",
-  longitude = "-78.6382"
+  latitude = "36.0726",
+  longitude = "-79.7920"
 }: LocationSchemaProps) {
   useEffect(() => {
     const baseStructuredData = {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
-      "name": `Raleigh Golf Carts - ${municipalityName} ${municipalityType}`,
+      "name": `Greenboro Golf Carts - ${municipalityName} ${municipalityType}`,
       "description": `Professional golf cart sales, service, and rentals serving ${municipalityName} ${municipalityType}, North Carolina. Premium DENAGO and Evolution electric golf carts available.`,
-      "url": `https://raleighgolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
-      "logo": "https://raleighgolfcarts.com/attached_assets/Raleigh_Golf_Carts_logo.png",
-      "image": "https://raleighgolfcarts.com/attached_assets/Raleigh_Golf_Carts_logo.png",
-      "telephone": "919-803-4500",
-      "email": "info@raleighgolfcarts.com",
+      "url": `https://greenborogolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
+      "logo": "https://greenborogolfcarts.com/attached_assets/Raleigh_Golf_Carts_logo.png",
+      "image": "https://greenborogolfcarts.com/attached_assets/Raleigh_Golf_Carts_logo.png",
+      "telephone": "919-824-1433",
+      "email": "info@greenborogolfcarts.com",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": municipalityName,
@@ -42,7 +42,7 @@ export default function LocationSchema({
         "name": `${municipalityName} ${municipalityType}`,
         "containedInPlace": {
           "@type": "AdministrativeArea",
-          "name": "Wake County",
+          "name": "Guilford County",
           "containedInPlace": {
             "@type": "State",
             "name": "North Carolina"
@@ -96,8 +96,8 @@ export default function LocationSchema({
         ...baseStructuredData,
         "@type": ["LocalBusiness", "RentalCarAgency"],
         "name": `Golf Cart Rentals - ${municipalityName} ${municipalityType}`,
-        "description": `Professional golf cart rentals in ${municipalityName} ${municipalityType}, Raleigh area. Daily, weekly, and monthly rental options available for events, recreation, and personal use.`,
-        "url": `https://raleighgolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-rentals`,
+        "description": `Professional golf cart rentals in ${municipalityName} ${municipalityType}, Greensboro area. Daily, weekly, and monthly rental options available for events, recreation, and personal use.`,
+        "url": `https://greenborogolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-rentals`,
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
           "name": `Golf Cart Rental Services in ${municipalityName} ${municipalityType}`,

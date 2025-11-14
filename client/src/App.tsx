@@ -23,35 +23,33 @@ import NewAboutPage from "@/pages/NewAboutPage";
 import EcoImpactPage from "@/pages/EcoImpactPage";
 import FinancingPage from "@/pages/FinancingPage";
 
-// Raleigh area Pages
+// Greensboro area Pages
 
-// Wake County Location Pages
+// Guilford County Location Pages
 import {
-  RaleighPage,
-  DowntownRaleighPage,
-  EastRaleighPage,
-  MidtownRaleighPage,
-  NorthRaleighPage,
-  RDUBrierCreekPage,
-  SouthRaleighPage,
-  WestRaleighPage,
-  ApexPage,
-  CaryPage,
-  FuquayVarinaPage,
-  GarnerPage,
-  HollySpringsPage,
-  KnightdalePage,
-  MorrisvillePage,
-  RolesvillePage,
-  WakeForestPage,
-  WendellPage,
-  ZebulonPage,
-  AngierPage,
-  DurhamPage,
-  ClaytonPage,
-  SanfordPage,
-  MorrisvilleRTPPage
-} from "@/pages/locations/WakeCountyLocationPages";
+  GreensboroPage,
+  DowntownGreensboroPage,
+  EastGreensboroPage,
+  NorthGreensboroPage,
+  SouthGreensboroPage,
+  WestGreensboroPage,
+  HighPointPage,
+  JamestownPage,
+  KernersvillePage,
+  OakRidgePage,
+  ArchdalePage,
+  GibsonvillePage,
+  PleasantGardenPage,
+  StokesdalePage,
+  SummerfieldPage,
+  WhitsettPage,
+  SedaliaPage,
+  WinstonSalemPage,
+  BurlingtonPage,
+  ElonPage,
+  ForestOaksPage,
+  McLeansvillePage
+} from "@/pages/locations/GreensboroLocationPages";
 
 
 
@@ -122,10 +120,10 @@ export default function App() {
             <Route path="/privacy" component={PrivacyPolicyPage} />
             <Route path="/terms" component={TermsOfServicePage} />
             
-            {/* Wake County Pages - Top Routes */}
-            <Route path="/cary-golf-carts" component={CaryPage} />
-            <Route path="/apex-golf-carts" component={ApexPage} />
-            <Route path="/garner-golf-carts" component={GarnerPage} />
+            {/* Guilford County Pages - Top Routes */}
+            <Route path="/high-point-golf-carts" component={HighPointPage} />
+            <Route path="/winston-salem-golf-carts" component={WinstonSalemPage} />
+            <Route path="/burlington-golf-carts" component={BurlingtonPage} />
 
             {/* Policy Pages */}
             <Route path="/policies/terms-conditions" component={TermsConditionsPage} />
@@ -140,28 +138,29 @@ export default function App() {
             <Route path="/policies/ethics-policy" component={EthicsPolicyPage} />
             <Route path="/policies/staffing-report" component={StaffingReportPage} />
 
-            {/* Wake County Municipality Pages - All locations */}
-            <Route path="/raleigh-golf-carts" component={RaleighPage} />
-            <Route path="/durham-golf-carts" component={DurhamPage} />
-            <Route path="/wake-forest-golf-carts" component={WakeForestPage} />
-            <Route path="/holly-springs-golf-carts" component={HollySpringsPage} />
-            <Route path="/fuquay-varina-golf-carts" component={FuquayVarinaPage} />
-            <Route path="/morrisville-golf-carts" component={MorrisvillePage} />
-            <Route path="/knightdale-golf-carts" component={KnightdalePage} />
-            <Route path="/rolesville-golf-carts" component={RolesvillePage} />
-            <Route path="/wendell-golf-carts" component={WendellPage} />
-            <Route path="/zebulon-golf-carts" component={ZebulonPage} />
-            <Route path="/clayton-golf-carts" component={ClaytonPage} />
-            <Route path="/angier-golf-carts" component={AngierPage} />
-            <Route path="/north-raleigh-golf-carts" component={NorthRaleighPage} />
-            <Route path="/east-raleigh-golf-carts" component={EastRaleighPage} />
-            <Route path="/south-raleigh-golf-carts" component={SouthRaleighPage} />
-            <Route path="/west-raleigh-golf-carts" component={WestRaleighPage} />
-            <Route path="/downtown-raleigh-golf-carts" component={DowntownRaleighPage} />
-            <Route path="/midtown-raleigh-golf-carts" component={MidtownRaleighPage} />
-            <Route path="/rdu-brier-creek-golf-carts" component={RDUBrierCreekPage} />
-            <Route path="/morrisville-rtp-golf-carts" component={MorrisvilleRTPPage} />
-            <Route path="/sanford-golf-carts" component={SanfordPage} />
+            {/* Guilford County Municipality Pages - All locations */}
+            <Route path="/greensboro-golf-carts" component={GreensboroPage} />
+            <Route path="/downtown-greensboro-golf-carts" component={DowntownGreensboroPage} />
+            <Route path="/east-greensboro-golf-carts" component={EastGreensboroPage} />
+            <Route path="/north-greensboro-golf-carts" component={NorthGreensboroPage} />
+            <Route path="/south-greensboro-golf-carts" component={SouthGreensboroPage} />
+            <Route path="/west-greensboro-golf-carts" component={WestGreensboroPage} />
+            <Route path="/high-point-golf-carts" component={HighPointPage} />
+            <Route path="/jamestown-golf-carts" component={JamestownPage} />
+            <Route path="/kernersville-golf-carts" component={KernersvillePage} />
+            <Route path="/oak-ridge-golf-carts" component={OakRidgePage} />
+            <Route path="/archdale-golf-carts" component={ArchdalePage} />
+            <Route path="/gibsonville-golf-carts" component={GibsonvillePage} />
+            <Route path="/pleasant-garden-golf-carts" component={PleasantGardenPage} />
+            <Route path="/stokesdale-golf-carts" component={StokesdalePage} />
+            <Route path="/summerfield-golf-carts" component={SummerfieldPage} />
+            <Route path="/whitsett-golf-carts" component={WhitsettPage} />
+            <Route path="/sedalia-golf-carts" component={SedaliaPage} />
+            <Route path="/winston-salem-golf-carts" component={WinstonSalemPage} />
+            <Route path="/burlington-golf-carts" component={BurlingtonPage} />
+            <Route path="/elon-golf-carts" component={ElonPage} />
+            <Route path="/forest-oaks-golf-carts" component={ForestOaksPage} />
+            <Route path="/mcleansville-golf-carts" component={McLeansvillePage} />
 
 
 

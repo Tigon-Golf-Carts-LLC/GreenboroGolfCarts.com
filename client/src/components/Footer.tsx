@@ -1,5 +1,5 @@
 import { Link } from "wouter";
-import { RALEIGH_AREA_LOCATIONS } from "@/data/raleighAreaLocations";
+import { GREENSBORO_AREA_LOCATIONS } from "@/data/greensboroAreaLocations";
 
 export default function Footer() {
   return (
@@ -10,7 +10,7 @@ export default function Footer() {
           {/* Company Description */}
           <div className="md:hidden">
             <p className="text-gray-600 text-sm leading-relaxed">
-              North Carolina's premier golf cart dealership serving Raleigh area at 8821 Midway West Rd, Raleigh, NC 27617 with quality carts and expert service.
+              North Carolina's premier golf cart dealership serving Greensboro area at 2850 W Gate City Blvd, Greensboro, NC 27403 with quality carts and expert service.
             </p>
           </div>
 
@@ -50,8 +50,8 @@ export default function Footer() {
           <div className="md:hidden">
             <div className="space-y-2">
               <p className="text-gray-900 font-semibold text-sm">Phone: <a href="tel:919-824-1433" className="hover:text-blue-600">919-824-1433</a></p>
-              <p className="text-gray-600 text-sm">Email: info@raleighgolfcarts.com | raleighgolfcarts@gmail.com</p>
-              <p className="text-gray-600 text-sm">Address: 8821 Midway West Rd, Raleigh, NC 27617</p>
+              <p className="text-gray-600 text-sm">Email: info@greenborogolfcarts.com | greenborogolfcarts@gmail.com</p>
+              <p className="text-gray-600 text-sm">Address: 2850 W Gate City Blvd, Greensboro, NC 27403</p>
               <div className="text-gray-600 text-sm">
                 <p>Mon-Fri: 9AM-5PM</p>
                 <p>Sat: 9AM-5PM</p>
@@ -65,7 +65,7 @@ export default function Footer() {
             {/* Company Description */}
             <div className="md:col-span-1">
               <p className="text-gray-600 text-sm leading-relaxed">
-                North Carolina's premier golf cart dealership serving Raleigh area at 8821 Midway West Rd, Raleigh, NC 27617 with quality carts and expert service.
+                North Carolina's premier golf cart dealership serving Greensboro area at 2850 W Gate City Blvd, Greensboro, NC 27403 with quality carts and expert service.
               </p>
             </div>
 
@@ -125,8 +125,8 @@ export default function Footer() {
               </ul>
               <div className="space-y-2">
                 <p className="text-gray-900 font-semibold text-sm">Phone: <a href="tel:919-824-1433" className="hover:text-blue-600">919-824-1433</a></p>
-                <p className="text-gray-600 text-sm">Email: info@raleighgolfcarts.com | raleighgolfcarts.com@gmail.com</p>
-                <p className="text-gray-600 text-sm">Address: 8821 Midway West Rd, Raleigh, NC 27617</p>
+                <p className="text-gray-600 text-sm">Email: info@greenborogolfcarts.com | greenborogolfcarts@gmail.com</p>
+                <p className="text-gray-600 text-sm">Address: 2850 W Gate City Blvd, Greensboro, NC 27403</p>
                 <div className="text-gray-600 text-sm">
                   <p>Mon-Fri: 9AM-5PM</p>
                   <p>Sat: 9AM-5PM</p>
@@ -137,13 +137,13 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Towns Served - Wake County */}
+        {/* Towns Served - Guilford County */}
         <div className="border-t border-gray-200 pt-8 mb-8">
           <h3 className="text-lg font-semibold text-gray-900 mb-6 text-center">
-            Raleigh area Locations We Serve
+            Greensboro area Locations We Serve
           </h3>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-center">
-            {RALEIGH_AREA_LOCATIONS.map((municipality, index) => (
+            {GREENSBORO_AREA_LOCATIONS.map((municipality, index) => (
               <Link 
                 key={`${municipality.slug}-${index}`}
                 href={municipality.url} 
@@ -159,12 +159,12 @@ export default function Footer() {
         <div className="border-t border-gray-200 pt-6">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <div className="text-gray-600 text-sm">
-              © 2025 Raleigh Golf Carts. All rights reserved. | 
+              © 2025 Greenboro Golf Carts. All rights reserved. | 
               <Link href="/privacy-policy" className="hover:text-gray-900 ml-1">Privacy Policy</Link> | 
               <Link href="/terms-of-service" className="hover:text-gray-900 ml-1">Terms of Service</Link>
             </div>
             <div className="text-gray-600 text-sm">
-              Raleigh Golf Carts - Serving all Raleigh area locations with premium golf carts and exceptional service.
+              Greenboro Golf Carts - Serving all Greensboro area locations with premium golf carts and exceptional service.
             </div>
           </div>
         </div>

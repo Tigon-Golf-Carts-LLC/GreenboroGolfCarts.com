@@ -6,7 +6,7 @@ import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 import { generateSimpleRaleighMapsEmbed } from "@/utils/raleighGoogleMaps";
-import type { Municipality } from "@/data/raleighAreaLocations";
+import type { Municipality } from "@/data/greensboroAreaLocations";
 
 interface LocationPageProps {
   municipality: Municipality;
@@ -48,9 +48,9 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
     <>
       <SEOHead 
         title={`${name} Golf Carts`}
-        description={`Get professional golf cart sales, rentals and service in ${name}, North Carolina with DENAGO and EVOLUTION electric vehicles from Raleigh area specialists. Call 919-824-1433.`}
-        keywords={`${name} golf carts, ${slug} golf cart sales, Raleigh area golf cart rentals, DENAGO ${name}, EVOLUTION ${name}, North Carolina golf carts`}
-        canonicalUrl={`https://raleighgolfcarts.com${municipality.url}`}
+        description={`Get professional golf cart sales, rentals and service in ${name}, North Carolina with DENAGO and EVOLUTION electric vehicles from Greensboro area specialists. Call 919-824-1433.`}
+        keywords={`${name} golf carts, ${slug} golf cart sales, Greenboro Golf Carts, Greensboro area golf cart rentals, DENAGO ${name}, EVOLUTION ${name}, North Carolina golf carts, Golf Carts In Greensboro North Carolina`}
+        canonicalUrl={`https://greenborogolfcarts.com${municipality.url}`}
         heroBackgroundImage="/attached_assets/Raleigh Golf Carts - Golf Carts In Raleigh North Carolina 4_1756238390939.jpeg"
         ogType="website"
       />
@@ -70,7 +70,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-4xl mx-auto">
               Premium DENAGO and EVOLUTION electric golf cart sales, rentals, and service 
-              in {name}, North Carolina. Your trusted Raleigh area golf cart specialists.
+              in {name}, North Carolina. Your trusted Greensboro area golf cart specialists.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:919-824-1433">
@@ -97,7 +97,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
                 Comprehensive golf cart solutions for residents and businesses in {name}, North Carolina. 
-                From sales to service, we're your local Wake County area golf cart experts.
+                From sales to service, we're your local Guilford County area golf cart experts.
               </p>
             </div>
 
@@ -153,7 +153,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                       <Mail className="w-5 h-5 text-theme-orange mr-3" />
                       <div>
                         <p className="font-semibold">Email</p>
-                        <p className="text-gray-600">info@raleighgolfcarts.com</p>
+                        <p className="text-gray-600">info@greenborogolfcarts.com</p>
                       </div>
                     </div>
                     <div className="flex items-center">
@@ -167,7 +167,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                       <MapPin className="w-5 h-5 text-theme-orange mr-3" />
                       <div>
                         <p className="font-semibold">Service Area</p>
-                        <p className="text-gray-600">{name} & Wake County area</p>
+                        <p className="text-gray-600">{name} & Guilford County area</p>
                       </div>
                     </div>
                   </div>
@@ -185,7 +185,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                 Find Us in {name}
               </h2>
               <p className="text-xl text-gray-600">
-                We serve {name} and all surrounding areas in Wake County, North Carolina
+                We serve {name} and all surrounding areas in Guilford County, North Carolina
               </p>
             </div>
             
@@ -215,7 +215,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                         <Star className="w-5 h-5 text-theme-orange mr-3" />
                         <div>
                           <p className="font-semibold">Coverage Area</p>
-                          <p className="text-gray-600">Wake County and surrounding areas</p>
+                          <p className="text-gray-600">Guilford County and surrounding areas</p>
                         </div>
                       </div>
                     </div>
@@ -232,7 +232,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title={`Map of ${name}, North Carolina - Raleigh Golf Carts Service Area`}
+                  title={`Map of ${name}, North Carolina - Greenboro Golf Carts Service Area`}
                 />
               </div>
             </div>
@@ -246,8 +246,8 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
               Ready to Get Started in {name}?
             </h2>
             <p className="text-xl mb-8">
-              Contact Raleigh Golf Carts today for expert golf cart sales, rentals, and service 
-              throughout {name} and all of Wake County area.
+              Contact Greenboro Golf Carts today for expert golf cart sales, rentals, and service 
+              throughout {name} and all of Guilford County area.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:919-824-1433">

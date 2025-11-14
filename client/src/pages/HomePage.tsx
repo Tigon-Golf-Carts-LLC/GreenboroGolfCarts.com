@@ -10,7 +10,7 @@ import BrandsSection from "@/components/BrandsSection";
 import OrganizationSchema from "@/components/OrganizationSchema";
 import SEOHead from "@/components/SEOHead";
 import AllSchemas from "@/components/schema/AllSchemas";
-import { RALEIGH_AREA_LOCATIONS, type Municipality } from "@/data/raleighAreaLocations";
+import { GREENSBORO_AREA_LOCATIONS, type Municipality } from "@/data/greensboroAreaLocations";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 
 export default function HomePage() {
@@ -24,24 +24,24 @@ export default function HomePage() {
     <div className="min-h-screen">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Raleigh Golf Carts - Raleigh area Premier Dealership"
-        description="Get premium electric golf carts from Evolution and Denago at Raleigh's premier dealership with expert sales, service, and rental solutions. Call 919-824-1433."
-        keywords="golf carts Raleigh NC, electric golf carts Raleigh, Denago golf carts North Carolina, Evolution golf carts NC, Raleigh golf cart sales service rentals, Wake County Durham Apex"
-        canonicalUrl="https://raleighgolfcarts.com/"
+        title="Greenboro Golf Carts - Greensboro area Premier Dealership"
+        description="Get premium electric golf carts from Evolution and Denago at Greensboro's premier dealership with expert sales, service, and rental solutions. Call 919-824-1433."
+        keywords="golf carts Greensboro NC, electric golf carts Greensboro, Denago golf carts North Carolina, Evolution golf carts NC, Greensboro golf cart sales service rentals, Guilford County High Point Winston-Salem"
+        canonicalUrl="https://greenborogolfcarts.com/"
         heroBackgroundImage="/attached_assets/Raleigh Golf Carts - Golf Carts In Raleigh North Carolina_1756238390938.jpeg"
         ogType="website"
       />
       <AllSchemas 
         pageType="home" 
         pageData={{
-          title: "Raleigh Golf Carts - Raleigh area Premier Dealership",
-          description: "Get premium electric golf carts from Evolution and Denago at Raleigh's premier dealership with expert sales, service, and rental solutions.",
-          url: "https://raleighgolfcarts.com/",
-          breadcrumbs: [{ name: "Home", url: "https://raleighgolfcarts.com/" }],
+          title: "Greenboro Golf Carts - Greensboro area Premier Dealership",
+          description: "Get premium electric golf carts from Evolution and Denago at Greensboro's premier dealership with expert sales, service, and rental solutions.",
+          url: "https://greenborogolfcarts.com/",
+          breadcrumbs: [{ name: "Home", url: "https://greenborogolfcarts.com/" }],
           reviews: [
             {
               author: "John Smith",
-              reviewBody: "Excellent service and quality golf carts. The team at Raleigh Golf Carts helped me find the perfect cart for my needs in Raleigh area.",
+              reviewBody: "Excellent service and quality golf carts. The team at Greenboro Golf Carts helped me find the perfect cart for my needs in Greensboro area.",
               reviewRating: 5,
               datePublished: "2025-01-15",
               headline: "Outstanding service and selection"
@@ -69,11 +69,11 @@ export default function HomePage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h1 className="text-5xl font-bold mb-6 leading-tight">
-                Raleigh Golf Carts - Raleigh area Premier Dealership
+                Greenboro Golf Carts - Greensboro area Premier Dealership
               </h1>
               <p className="text-xl mb-8 text-gray-100">
-                Serving all Raleigh area communities with premium electric golf carts from Evolution and Denago. Professional sales, service, and rental solutions from Raleigh to Durham. 
-                Serving Apex, Cary, Garner, and all Raleigh area towns and communities throughout North Carolina.
+                Serving all Greensboro area communities with premium electric golf carts from Evolution and Denago. Professional sales, service, and rental solutions from Greensboro to High Point. 
+                Serving Jamestown, Kernersville, Winston-Salem, and all Greensboro area towns and communities throughout North Carolina.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/inventory" className="w-full sm:w-auto">
@@ -103,7 +103,7 @@ export default function HomePage() {
       <section className="py-16 px-4 bg-gray-50">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Why Choose Raleigh Golf Carts?
+            Why Choose Greenboro Golf Carts?
           </h2>
           <p className="text-xl text-gray-600 mb-12 max-w-3xl mx-auto">
             We're more than just a dealership - we're your partner in golf cart ownership 
@@ -338,10 +338,10 @@ export default function HomePage() {
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             <div className="order-2 lg:order-1">
               <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-4 md:mb-6 text-gray-900">
-                About Raleigh Golf Carts
+                About Greenboro Golf Carts
               </h2>
               <p className="text-base md:text-lg text-gray-600 mb-6 md:mb-8">
-                With over 15 years of experience in the golf cart industry, we've built our reputation on providing exceptional service and quality products to customers throughout Raleigh area and surrounding North Carolina areas.
+                With over 15 years of experience in the golf cart industry, we've built our reputation on providing exceptional service and quality products to customers throughout Greensboro area and surrounding North Carolina areas.
               </p>
               
               <div className="grid grid-cols-2 gap-4 md:gap-8 mb-6 md:mb-8">
@@ -371,7 +371,7 @@ export default function HomePage() {
                   allowFullScreen={true} 
                   loading="lazy" 
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Raleigh, North Carolina Map"
+                  title="Greensboro, North Carolina Map"
                 />
               </div>
             </div>
@@ -379,18 +379,18 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Wake County Municipalities Section */}
+      {/* Guilford County Municipalities Section */}
       <section className="py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Golf Carts for Every Raleigh area Municipality
+            Golf Carts for Every Greensboro area Municipality
           </h2>
           <p className="text-xl text-gray-600 mb-12">
-            Professional golf cart services delivered to your town or city throughout Raleigh, North Carolina
+            Professional golf cart services delivered to your town or city throughout Greensboro, North Carolina
           </p>
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-3 mb-12">
-            {/* Complete Wake County Municipality List - dynamically generated */}
-            {RALEIGH_AREA_LOCATIONS.slice(0, 24).map((municipality: Municipality) => (
+            {/* Complete Guilford County Municipality List - dynamically generated */}
+            {GREENSBORO_AREA_LOCATIONS.slice(0, 24).map((municipality: Municipality) => (
               <Link 
                 key={municipality.slug} 
                 href={municipality.url} 
@@ -404,7 +404,7 @@ export default function HomePage() {
           </div>
           
           <p className="text-gray-600 mb-8">
-            Serving all {RALEIGH_AREA_LOCATIONS.length} Raleigh area municipalities! Professional golf cart sales, service, and rentals delivered throughout Raleigh, North Carolina.
+            Serving all {GREENSBORO_AREA_LOCATIONS.length} Greensboro area municipalities! Professional golf cart sales, service, and rentals delivered throughout Greensboro, North Carolina.
           </p>
         </div>
       </section>
@@ -422,16 +422,16 @@ export default function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
               <MapPin className="w-8 h-8 text-theme-orange mx-auto mb-3" />
-              <h3 className="font-semibold text-gray-900 mb-2">Central Raleigh Area</h3>
-              <p className="text-sm text-gray-600 mb-2">Downtown Raleigh, Midtown, and surrounding areas</p>
-              <p className="text-theme-orange font-semibold">Central Raleigh area</p>
+              <h3 className="font-semibold text-gray-900 mb-2">Central Greensboro Area</h3>
+              <p className="text-sm text-gray-600 mb-2">Downtown Greensboro, High Point, and surrounding areas</p>
+              <p className="text-theme-orange font-semibold">Central Greensboro area</p>
             </div>
             
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
               <MapPin className="w-8 h-8 text-theme-orange mx-auto mb-3" />
-              <h3 className="font-semibold text-gray-900 mb-2">North Raleigh Area</h3>
-              <p className="text-sm text-gray-600 mb-2">Wake Forest, Rolesville, and northern communities</p>
-              <p className="text-theme-orange font-semibold">North Wake County</p>
+              <h3 className="font-semibold text-gray-900 mb-2">North Greensboro Area</h3>
+              <p className="text-sm text-gray-600 mb-2">Winston-Salem, Kernersville, and northern communities</p>
+              <p className="text-theme-orange font-semibold">North Guilford County</p>
             </div>
 
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
