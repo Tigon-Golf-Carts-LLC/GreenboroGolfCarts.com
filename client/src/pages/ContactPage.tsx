@@ -74,14 +74,14 @@ export default function ContactPage() {
   const contactInfo = [
     {
       icon: MapPin,
-      label: "Raleigh Golf Carts - Main Location",
-      value: "8821 Midway West Rd, Raleigh, NC 27617",
+      label: "Greenboro Golf Carts - Main Location",
+      value: "2850 W Gate City Blvd, Greensboro, NC 27403",
       phone: "919-824-1433",
     },
     {
       icon: MapPin,
-      label: "Raleigh area Service Area",
-      value: "Serving all Wake County municipalities and communities",
+      label: "Greensboro area Service Area",
+      value: "Serving all Guilford County municipalities and communities",
       phone: "919-824-1433",
     },
     {
@@ -92,13 +92,13 @@ export default function ContactPage() {
     {
       icon: Mail,
       label: "Email",
-      value: "info@raleighgolfcarts.com | raleighgolfcarts.com@gmail.com",
+      value: "info@greenborogolfcarts.com | greenborogolfcarts.com@gmail.com",
     },
     {
       icon: Globe,
       label: "Website",
-      value: "raleighgolfcarts.com",
-      link: "https://raleighgolfcarts.com",
+      value: "greenborogolfcarts.com",
+      link: "https://greenborogolfcarts.com",
     },
   ];
 
@@ -111,10 +111,10 @@ export default function ContactPage() {
   return (
     <>
       <SEOHead 
-        title="Contact Raleigh Golf Carts"
-        description="Connect with Raleigh Golf Carts for premier sales, service, and support throughout North Carolina with expert assistance in Wake County. Call 919-824-1433."
-        keywords="contact Raleigh golf carts, golf cart sales North Carolina, Raleigh area golf cart service, Raleigh showroom"
-        canonicalUrl="https://raleighgolfcarts.com/contact"
+        title="Contact Greenboro Golf Carts"
+        description="Connect with Greenboro Golf Carts for premier sales, service, and support throughout North Carolina with expert assistance in Guilford County. Call 919-824-1433."
+        keywords="contact Greenboro golf carts, golf cart sales North Carolina, Greensboro area golf cart service, Greensboro showroom"
+        canonicalUrl="https://greenborogolfcarts.com/contact"
         heroBackgroundImage="/attached_assets/Raleigh Golf Carts - Golf Carts In Raleigh North Carolina 6_1756238390940.jpeg"
         ogType="website"
       />
@@ -124,11 +124,11 @@ export default function ContactPage() {
         <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("contact")}>
           <div className="max-w-7xl mx-auto text-center">
             <h1 className="text-5xl font-bold mb-6">
-              Contact Raleigh Golf Carts
+              Contact Greenboro Golf Carts
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
-              Get in touch with our team for sales, service, and support throughout Raleigh area, NC. 
-              Serving Wake County and surrounding areas. Call us today.
+              Get in touch with our team for sales, service, and support throughout Greensboro area, NC. 
+              Serving Guilford County and surrounding areas. Call us today.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:919-824-1433">

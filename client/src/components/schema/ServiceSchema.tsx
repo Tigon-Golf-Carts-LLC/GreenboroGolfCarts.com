@@ -18,8 +18,8 @@ export default function ServiceSchema({
   serviceName,
   description,
   serviceType = "Golf Cart Service",
-  provider = "Raleigh Golf Carts",
-  areaServed = "Wake County, NC",
+  provider = "Greenboro Golf Carts",
+  areaServed = "Guilford County, NC",
   availableChannel = ["https://schema.org/OnlineChannel", "https://schema.org/InStoreChannel"],
   offers = []
 }: ServiceSchemaProps) {
@@ -34,16 +34,16 @@ export default function ServiceSchema({
         "@type": "LocalBusiness",
         "name": provider,
         "telephone": "919-824-1433",
-        "email": "info@raleighgolfcarts.com",
+        "email": "info@greenborogolfcarts.com",
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Raleigh",
+          "addressLocality": "Greensboro",
           "addressRegion": "NC",
           "addressCountry": "US"
         },
         "logo": {
           "@type": "ImageObject",
-          "url": "https://raleighgolfcarts.com/logo.png"
+          "url": "https://greenborogolfcarts.com/logo.png"
         }
       },
       "areaServed": {
@@ -52,7 +52,7 @@ export default function ServiceSchema({
       },
       "availableChannel": availableChannel.map(channel => ({
         "@type": "ServiceChannel",
-        "serviceUrl": channel === "https://schema.org/OnlineChannel" ? "https://raleighgolfcarts.com" : undefined,
+        "serviceUrl": channel === "https://schema.org/OnlineChannel" ? "https://greenborogolfcarts.com" : undefined,
         "serviceSmsNumber": channel === "https://schema.org/InStoreChannel" ? "919-824-1433" : undefined
       })),
       ...(offers.length > 0 && {

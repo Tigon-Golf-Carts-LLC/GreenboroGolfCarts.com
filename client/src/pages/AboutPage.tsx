@@ -30,11 +30,11 @@ export default function AboutPage() {
   ];
 
   const milestones = [
-    { year: "2008", event: "Raleigh Golf Carts founded in Wake County" },
+    { year: "2008", event: "Greenboro Golf Carts founded in Guilford County" },
     { year: "2010", event: "Became authorized EVOLUTION dealer" },
-    { year: "2013", event: "Expanded to serve all Wake County municipalities" },
+    { year: "2013", event: "Expanded to serve all Guilford County municipalities" },
     { year: "2016", event: "Added DENAGO to our brand portfolio" },
-    { year: "2019", event: "Opened expanded service center in Raleigh" },
+    { year: "2019", event: "Opened expanded service center in Greensboro" },
     { year: "2024", event: "Reached 750+ satisfied customers across North Carolina" }
   ];
 
@@ -42,21 +42,21 @@ export default function AboutPage() {
     <div className="min-h-screen bg-white">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="About Raleigh Golf Carts"
-        description="Learn about Raleigh Golf Carts, your trusted North Carolina golf cart dealership with expert team, authorized Denago and Evolution dealer services. Call 919-824-1433."
-        keywords="about Raleigh Golf Carts, golf cart dealership North Carolina, Denago Evolution dealer, golf cart service team"
-        canonicalUrl="https://raleighgolfcarts.com/about"
+        title="About Greenboro Golf Carts"
+        description="Learn about Greenboro Golf Carts, your trusted North Carolina golf cart dealership with expert team, authorized Denago and Evolution dealer services. Call 919-824-1433."
+        keywords="about Greenboro Golf Carts, golf cart dealership North Carolina, Denago Evolution dealer, golf cart service team"
+        canonicalUrl="https://greenborogolfcarts.com/about"
         heroBackgroundImage="/attached_assets/EVOLUTIOND5MAVERICK4PLUS_1751893115781_1753135231312.jpg"
       />
       <AllSchemas 
         pageType="about" 
         pageData={{
-          title: "About Raleigh Golf Carts",
-          description: "Learn about Raleigh Golf Carts, your trusted North Carolina golf cart dealership with expert team, authorized Denago and Evolution dealer services.",
-          url: "https://raleighgolfcarts.com/about",
+          title: "About Greenboro Golf Carts",
+          description: "Learn about Greenboro Golf Carts, your trusted North Carolina golf cart dealership with expert team, authorized Denago and Evolution dealer services.",
+          url: "https://greenborogolfcarts.com/about",
           breadcrumbs: [
-            { name: "Home", url: "https://raleighgolfcarts.com/" },
-            { name: "About", url: "https://raleighgolfcarts.com/about" }
+            { name: "Home", url: "https://greenborogolfcarts.com/" },
+            { name: "About", url: "https://greenborogolfcarts.com/about" }
           ],
           people: [
             {

@@ -36,14 +36,14 @@ export default function Navigation() {
             <div className="rounded-lg">
               <img 
                 src="/attached_assets/RALEIGH GOLF CARTS_1758815395107.png" 
-                alt="Raleigh Golf Carts Logo" 
+                alt="Greenboro Golf Carts Logo" 
                 className="h-20 w-20 object-contain"
               />
             </div>
             <Link href="/">
               <div className="cursor-pointer">
                 <div className="text-lg font-bold text-theme-primary" style={{lineHeight: '1.1'}}>
-                  RALEIGH<br />
+                  GREENBORO<br />
                   GOLF CARTS
                 </div>
               </div>
@@ -75,18 +75,33 @@ export default function Navigation() {
                 </DropdownMenuTrigger>
                 <DropdownMenuContent align="end">
                   <DropdownMenuItem asChild>
-                    <Link href="/cary-golf-carts" className="w-full">
-                      Cary
+                    <Link href="/greensboro-golf-carts" className="w-full">
+                      Greensboro
                     </Link>
                   </DropdownMenuItem>
                   <DropdownMenuItem asChild>
-                    <Link href="/apex-golf-carts" className="w-full">
-                      Apex
+                    <Link href="/high-point-golf-carts" className="w-full">
+                      High Point
                     </Link>
                   </DropdownMenuItem>
                   <DropdownMenuItem asChild>
-                    <Link href="/garner-golf-carts" className="w-full">
-                      Garner
+                    <Link href="/winston-salem-golf-carts" className="w-full">
+                      Winston-Salem
+                    </Link>
+                  </DropdownMenuItem>
+                  <DropdownMenuItem asChild>
+                    <Link href="/burlington-golf-carts" className="w-full">
+                      Burlington
+                    </Link>
+                  </DropdownMenuItem>
+                  <DropdownMenuItem asChild>
+                    <Link href="/jamestown-golf-carts" className="w-full">
+                      Jamestown
+                    </Link>
+                  </DropdownMenuItem>
+                  <DropdownMenuItem asChild>
+                    <Link href="/kernersville-golf-carts" className="w-full">
+                      Kernersville
                     </Link>
                   </DropdownMenuItem>
                 </DropdownMenuContent>
@@ -159,25 +174,46 @@ export default function Navigation() {
                       Areas
                     </div>
                     <Link
-                      href="/cary-golf-carts"
+                      href="/greensboro-golf-carts"
                       className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
-                      Cary
+                      Greensboro
                     </Link>
                     <Link
-                      href="/apex-golf-carts"
+                      href="/high-point-golf-carts"
                       className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
-                      Apex
+                      High Point
                     </Link>
                     <Link
-                      href="/garner-golf-carts"
+                      href="/winston-salem-golf-carts"
                       className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
-                      Garner
+                      Winston-Salem
+                    </Link>
+                    <Link
+                      href="/burlington-golf-carts"
+                      className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
+                      onClick={() => setIsMobileMenuOpen(false)}
+                    >
+                      Burlington
+                    </Link>
+                    <Link
+                      href="/jamestown-golf-carts"
+                      className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
+                      onClick={() => setIsMobileMenuOpen(false)}
+                    >
+                      Jamestown
+                    </Link>
+                    <Link
+                      href="/kernersville-golf-carts"
+                      className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
+                      onClick={() => setIsMobileMenuOpen(false)}
+                    >
+                      Kernersville
                     </Link>
                   </div>
                   

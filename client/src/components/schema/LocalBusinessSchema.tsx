@@ -24,22 +24,22 @@ interface LocalBusinessSchemaProps {
 }
 
 export default function LocalBusinessSchema({
-  name = "Raleigh Golf Carts",
-  description = "Premier golf cart dealership in Raleigh, North Carolina specializing in electric golf carts, sales, service, rentals, and financing.",
+  name = "Greenboro Golf Carts",
+  description = "Premier golf cart dealership in Greensboro, North Carolina specializing in electric golf carts, sales, service, rentals, and financing.",
   address = {
-    streetAddress: "8821 Midway West Rd",
-    addressLocality: "Raleigh",
+    streetAddress: "2850 W Gate City Blvd",
+    addressLocality: "Greensboro",
     addressRegion: "NC",
-    postalCode: "27617",
+    postalCode: "27403",
     addressCountry: "US"
   },
   geo = {
-    latitude: "35.7796",
-    longitude: "-78.6382"
+    latitude: "36.0726",
+    longitude: "-79.7920"
   },
   telephone = "919-824-1433",
-  email = "info@raleighgolfcarts.com",
-  url = "https://raleighgolfcarts.com",
+  email = "info@greenborogolfcarts.com",
+  url = "https://greenborogolfcarts.com",
   openingHours = [
     "Mo-Fr 09:00-18:00",
     "Sa 09:00-17:00",
@@ -47,7 +47,7 @@ export default function LocalBusinessSchema({
   ],
   paymentAccepted = ["Cash", "Credit Card", "Debit Card", "Check", "Financing"],
   businessType = "Golf Cart Dealership",
-  areaServed = "Wake County, NC"
+  areaServed = "Guilford County, NC"
 }: LocalBusinessSchemaProps) {
   useEffect(() => {
     const structuredData = {
@@ -57,13 +57,13 @@ export default function LocalBusinessSchema({
       "description": description,
       "image": {
         "@type": "ImageObject",
-        "url": "https://raleighgolfcarts.com/logo.png",
+        "url": "https://greenborogolfcarts.com/logo.png",
         "width": 400,
         "height": 400
       },
       "logo": {
         "@type": "ImageObject",
-        "url": "https://raleighgolfcarts.com/logo.png",
+        "url": "https://greenborogolfcarts.com/logo.png",
         "width": 400,
         "height": 400
       },
@@ -106,9 +106,9 @@ export default function LocalBusinessSchema({
         "name": areaServed
       },
       "sameAs": [
-        "https://www.facebook.com/raleighgolfcarts",
-        "https://twitter.com/raleighgolfcarts",
-        "https://www.instagram.com/raleighgolfcarts"
+        "https://www.facebook.com/greenborogolfcarts",
+        "https://twitter.com/greenborogolfcarts",
+        "https://www.instagram.com/greenborogolfcarts"
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",

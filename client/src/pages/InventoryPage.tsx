@@ -48,30 +48,30 @@ export default function InventoryPage() {
   }
 
   const breadcrumbItems = [
-    { name: "Home", url: "https://raleighgolfcarts.com" },
-    { name: "Inventory", url: "https://raleighgolfcarts.com/inventory" }
+    { name: "Home", url: "https://greenborogolfcarts.com" },
+    { name: "Inventory", url: "https://greenborogolfcarts.com/inventory" }
   ];
 
   return (
     <div className="min-h-screen">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Golf Cart Inventory - Raleigh Golf Carts"
-        description="Browse premium electric golf carts from DENAGO and Evolution at Raleigh Golf Carts with expert service throughout North Carolina. Call 919-824-1433."
-        keywords="golf cart inventory Raleigh NC, electric golf carts for sale, DENAGO golf carts, Evolution golf carts, new golf carts North Carolina"
-        canonicalUrl="https://raleighgolfcarts.com/inventory"
+        title="Golf Cart Inventory - Greenboro Golf Carts"
+        description="Browse premium electric golf carts from DENAGO and Evolution at Greenboro Golf Carts with expert service throughout North Carolina. Call 919-824-1433."
+        keywords="golf cart inventory Greensboro NC, electric golf carts for sale, DENAGO golf carts, Evolution golf carts, new golf carts North Carolina"
+        canonicalUrl="https://greenborogolfcarts.com/inventory"
         heroBackgroundImage="/attached_assets/Raleigh Golf Carts - Golf Carts In Raleigh North Carolina 2_1756238390939.jpeg"
       />
       <AllSchemas 
         pageType="inventory" 
         pageData={{
-          title: "Golf Cart Inventory - Raleigh Golf Carts",
-          description: "Browse premium electric golf carts from DENAGO and Evolution at Raleigh Golf Carts with expert service throughout North Carolina.",
-          url: "https://raleighgolfcarts.com/inventory",
+          title: "Golf Cart Inventory - Greenboro Golf Carts",
+          description: "Browse premium electric golf carts from DENAGO and Evolution at Greenboro Golf Carts with expert service throughout North Carolina.",
+          url: "https://greenborogolfcarts.com/inventory",
           breadcrumbs: breadcrumbItems,
           collectionItems: vehicles?.map(vehicle => ({
             name: vehicle.name,
-            url: `https://raleighgolfcarts.com/vehicle/${vehicle.id}`,
+            url: `https://greenborogolfcarts.com/vehicle/${vehicle.id}`,
             description: `${vehicle.brand} ${vehicle.name} electric golf cart`,
             image: vehicle.images[0]
           })) || [],
