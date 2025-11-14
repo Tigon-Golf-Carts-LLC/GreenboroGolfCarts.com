@@ -235,11 +235,11 @@ export default function ShowroomPage() {
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">Areas We Serve</h2>
           <p className="text-xl text-gray-600 mb-8">
-            We proudly serve customers throughout all Wake County municipalities and surrounding Raleigh areas
+            We proudly serve customers throughout all Guilford County municipalities and surrounding Greensboro areas
           </p>
 
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 text-gray-700">
-            {RALEIGH_AREA_LOCATIONS.map((municipality, index) => (
+            {GREENSBORO_AREA_LOCATIONS.map((municipality, index) => (
               <Link key={index} href={municipality.url}>
                 <div className="bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-gray-200 hover:border-theme-orange">
                   <div className="font-medium text-theme-primary hover:text-theme-orange transition-colors">
@@ -255,7 +255,7 @@ export default function ShowroomPage() {
 
           <div className="mt-8 text-center">
             <p className="text-gray-600 mb-4">
-              Serving all of Wake County including towns, cities, and surrounding North Carolina communities
+              Serving all of Guilford County including towns, cities, and surrounding North Carolina communities
             </p>
             <Link href="/contact">
               <Button className="bg-theme-orange hover:bg-orange-600 text-white">
@@ -273,7 +273,7 @@ export default function ShowroomPage() {
             Ready to Visit Our Showroom?
           </h2>
           <p className="text-xl mb-8">
-            Visit our TIGON Golf Carts showroom in Dover, DE, or call us to see our full inventory of DENAGO and EVOLUTION golf carts.
+            Visit our Greenboro Golf Carts showroom in Greensboro, NC, or call us to see our full inventory of DENAGO and EVOLUTION golf carts.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
