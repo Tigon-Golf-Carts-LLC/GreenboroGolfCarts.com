@@ -35,7 +35,7 @@ export default function Navigation() {
           <div className="flex items-center space-x-3">
             <div className="rounded-lg">
               <img 
-                src="/attached_assets/RALEIGH GOLF CARTS_1758815395107.png" 
+                src="/attached_assets/Greenboro Golf Carts_1763390532400.png" 
                 alt="Greenboro Golf Carts Logo" 
                 className="h-20 w-20 object-contain"
               />
